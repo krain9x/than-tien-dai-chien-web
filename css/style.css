@@ -1681,7 +1681,6 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 :root[data-theme="troi"] .hd-tabs button.on, :root[data-theme="troi"] .nt-tabs button.on, :root[data-theme="troi"] .sv-tabs button.on {
   background-image: url(../art/uikit/tab_on.webp); color: #fff; text-shadow: 0 1px 0 #0b4f9e, 0 -1px 0 #0b4f9e, 1px 0 0 #0b4f9e, -1px 0 0 #0b4f9e; }
 :root[data-theme="troi"] .h4-ic { filter: drop-shadow(0 3px 4px rgba(20,60,120,.35)); }
-:root[data-theme="troi"] .h4-ic::before { content: ''; position: absolute; inset: -4px; background: url(../art/uikit/btn_round.webp) center / contain no-repeat; z-index: -1; }
 :root[data-theme="troi"] .h4-av { background: none; border: 0; }
 :root[data-theme="troi"] .h4-av::after { content: ''; position: absolute; inset: -9px -8px -12px; background: url(../art/uikit/avatar_frame.webp) center / contain no-repeat; pointer-events: none; }
 :root[data-theme="troi"] .vc-q, :root[data-theme="troi"] .nt-i { background: rgba(255,255,255,.75); border-color: #f0c870; }
@@ -1695,3 +1694,9 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 :root[data-theme="troi"] .hd-tabs button { min-height: 40px; }
 :root[data-theme="troi"] .h4-main, :root[data-theme="troi"] .h4-c { border: 3px solid #f4c64a; border-radius: 16px; box-shadow: 0 0 0 2px #fff, 0 6px 14px rgba(20,70,140,.35); }
 :root[data-theme="troi"] .h4-track, :root[data-theme="troi"] .h4-who { background: linear-gradient(90deg, rgba(20,80,170,.85), rgba(40,130,220,.6)); border: 2px solid #f4c64a; border-radius: 18px; color: #fff; }
+
+/* 29/11 tinh chỉnh: chữ nút luôn giữa (ảnh nút có mây dưới đáy -> đẩy chữ xuống), icon chức năng không khung */
+:root[data-theme="troi"] .btn { display: inline-flex; align-items: center; justify-content: center; gap: 4px; line-height: 1.1; padding: 9px 26px 13px; min-height: 40px; }
+:root[data-theme="troi"] .btn.small { padding: 6px 18px 10px; min-height: 34px; }
+:root[data-theme="troi"] .btn.big { padding: 12px 48px 17px; }
+:root[data-theme="troi"] .lu-extra .btn.small { padding: 6px 16px 10px; min-height: 34px; font-size: 13px; }
