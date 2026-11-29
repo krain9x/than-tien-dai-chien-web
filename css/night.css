@@ -450,6 +450,12 @@
 :root[data-theme="troi"][data-night]:not([data-night]) .hd5 i { color: #c8d0f0 }
 :root[data-night] .cpo { background-color:#4b4e79 }
 :root[data-theme="troi"][data-night] .cpo { box-shadow: 0 0 0 1.5px #3a3f88, 0 2px 4px rgba(0,0,0,0.30) }
+:root[data-night] .kn-modal .kn-box h3 { color: #f2eeff }
+:root[data-theme="troi"][data-night] .kn-modal .kn-box { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 8px 16px rgba(0,0,0,0.30) }
+:root[data-night] .cpk-i { background-color:#626488 }
+:root[data-night] .cpk-i b { color: #f2eeff }
+:root[data-night] .cpk-i small { color: #c8d0f0 }
+:root[data-night] .cpk-need { color: #c8d0f0 }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
