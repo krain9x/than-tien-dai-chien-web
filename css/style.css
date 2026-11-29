@@ -2388,3 +2388,17 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .mp-ch b { bottom: 15px; font-size: 13.5px; } .mp-ch small { bottom: 1px; }
 .mp-pop { padding-top: 30px; }
 .mp-n.locked { filter: grayscale(.6) brightness(.97); opacity: .9; }
+
+/* ===== Ác Mộng (29/11) ===== */
+.mp-mode { position: absolute; right: 14px; bottom: 12px; z-index: 6; display: flex; gap: 0; border-radius: 22px; border: 2.5px solid #e8c060; background: #fffdf6; box-shadow: 0 0 0 2px #fff, 0 4px 8px rgba(0,0,0,.25); overflow: hidden; }
+.mp-mode button { border: 0; padding: 7px 16px 8px; background: none; font: 900 15px 'Baloo 2', sans-serif; color: #2a3a5a; cursor: pointer; white-space: nowrap; } .mp-mode button small { font-size: 11px; }
+.mp-mode button.on[data-mode="0"] { background: linear-gradient(#8fd0ff, #2a8ae0); color: #fff; } .mp-mode button.on[data-mode="1"] { background: linear-gradient(#ff6a5a, #8a0a1a); color: #fff3c8; }
+.mp-mode button.lock { color: #9a9aa8; }
+.mp6.nm .mp-map { filter: saturate(.75) hue-rotate(-18deg) brightness(.78) contrast(1.1); }
+.mp6.nm .mp-map::after { background: radial-gradient(ellipse at 50% 60%, rgba(120,0,30,.15), rgba(60,0,20,.55)) !important; }
+.mp6.nm .mp-road .r1 { stroke: #6a0a1a; } .mp6.nm .mp-road .r2 { stroke: #ff5a4a; }
+.mp6.nm .mp-n { border-color: #c81a2a; background: radial-gradient(circle at 50% 35%, #fff2f0, #f0b0a8); box-shadow: 0 0 0 2px #fff, 0 5px 0 #6a0a1a, 0 8px 10px rgba(0,0,0,.35); }
+.mp6.nm .mp-n.elite { border-color: #8a1ad0; } .mp6.nm .mp-n.boss { border-color: #ff3a3a; box-shadow: 0 0 0 3px #fff, 0 0 28px rgba(255,40,40,.9); }
+.mp6.nm .mp-n.cur { box-shadow: 0 0 0 3px #fff, 0 5px 0 #6a0a1a, 0 0 24px #ff5a4a; }
+.mp-nmx { margin: 2px 0 4px; padding: 3px 10px; border-radius: 10px; background: linear-gradient(90deg, #5a0a1a, #a01a2a); color: #fff3c8; font: 800 12px 'Baloo 2', sans-serif; } .mp-nmx .ic { width: 18px; height: 18px; vertical-align: -4px; }
+.mp-ph span { font-size: 15px; } .mp-ph > b { white-space: nowrap; }
