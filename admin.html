@@ -37,6 +37,19 @@ th { color: var(--mute); font-weight: 600; }
 #toast.show { opacity: 1; }
 .gate { text-align: center; padding: 60px 16px; }
 pre { white-space: pre-wrap; word-break: break-all; max-height: 360px; overflow: auto; background: var(--bg); padding: 8px; border-radius: 8px; font-size: 12px; }
+.rp { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin: 8px 0; }
+.rp label { display: flex; align-items: center; gap: 8px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); font-size: 13px; }
+.rp label.on { border-color: var(--acc); box-shadow: 0 0 0 1px var(--acc); }
+.rp input { width: 80px; padding: 4px 6px; }
+.ri { width: 30px; height: 30px; flex-shrink: 0; object-fit: contain; display: inline-block; }
+.ri.ngoc { background: linear-gradient(135deg, #b8f3ff, #3fb3ff 55%, #2a6fd8); transform: rotate(45deg) scale(.7); border: 2px solid #1a3f8a; border-radius: 4px; }
+.ri.vang { background: radial-gradient(circle at 35% 35%, #fff3a0, #ffc21a 55%, #c98a0a); border-radius: 50%; border: 2px solid #8a5a0a; transform: scale(.85); }
+.ri.univ { background: linear-gradient(135deg, #ffd1f0, #c86bff); border-radius: 4px 12px 4px 12px; border: 2px solid #5a2a8a; transform: scale(.8); }
+.hp { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.hp .hc { display: flex; align-items: center; gap: 4px; padding: 2px 8px 2px 2px; border-radius: 14px; background: var(--bg); border: 1px solid var(--line); font-size: 13px; }
+.hp .hc img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; }
+.hp .hc button { padding: 0 6px; border: 0; background: none; color: var(--bad); }
+.quick button { padding: 4px 10px; font-size: 13px; }
 </style>
 </head>
 <body>
@@ -44,6 +57,7 @@ pre { white-space: pre-wrap; word-break: break-all; max-height: 360px; overflow:
 <nav id="tabs"></nav>
 <main id="app"><div class="gate">Đang tải...</div></main>
 <div id="toast"></div>
+<script src="art/enemies/meta.js"></script><script src="js/data.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
@@ -171,10 +185,29 @@ async function viewPlayer(id) {
       <details><summary>Danh sách tướng</summary><pre>${esc(own.map(k => k + ' · cấp ' + (s.owned[k].lv || 1) + ' · ' + (s.owned[k].star || 1) + ' sao').join('\n'))}</pre></details></div>`;
   } catch (e) { box.innerHTML = `<div class="card bad">Lỗi: ${esc(e.message)}</div>`; }
 }
+// ---- BỘ CHỌN QUÀ bằng icon
+const RIMG = { tt: 'res_tinhthiet', tk: 'res_thelu', lt: 'res_linhthao', lq: 'res_linhqua', ttd: 'res_taytuy', pcd: 'res_thangtien', petsh: 'res_manhthu' };
+const ricon = k => RIMG[k] ? `<img class="ri" src="art/ui/${RIMG[k]}.webp" alt="">` : `<i class="ri ${k}"></i>`;
+const HERO_LIST = (() => { try { return Object.keys(HEROES).filter(id => !(typeof NO_ART !== 'undefined' && NO_ART.has(id))).map(id => ({ id, n: HEROES[id].name, t: HEROES[id].tier || HEROES[id].rar || '' })); } catch (e) { return []; } })();
+function rewPicker(boxId) {   // trả về hàm đọc phần thưởng đã chọn
+  const box = document.getElementById(boxId); let heroes = [];
+  const QUICK = [['Tân thủ', { ngoc: 500, vang: 20000, univ: 10 }], ['Đền bù bảo trì', { ngoc: 200, vang: 50000 }], ['Sự kiện', { ngoc: 1000, univ: 30, tt: 50 }]];
+  box.innerHTML = `<div class="row quick"><span class="mute">Mẫu nhanh:</span>${QUICK.map((q, i) => `<button type="button" data-q="${i}">${q[0]}</button>`).join('')}<button type="button" data-q="x">Xoá hết</button></div>
+    <div class="rp">${Object.keys(RW).map(k => `<label data-k="${k}">${ricon(k)}<span style="flex:1">${RW[k]}</span><input type="number" min="0" step="1" placeholder="0" data-r="${k}"></label>`).join('')}</div>
+    <div class="row"><input list="${boxId}_hl" placeholder="Tặng tướng: gõ tên tướng..." style="flex:1;min-width:220px" data-hin><datalist id="${boxId}_hl">${HERO_LIST.map(h => `<option value="${esc(h.n)} · ${esc(h.t)}" data-id="${h.id}"></option>`).join('')}</datalist><button type="button" data-hadd>+ Thêm tướng</button></div>
+    <div class="hp" data-hp></div><p class="mute">Tướng người chơi đã có sẽ đổi thành 30 mảnh.</p>`;
+  const sync = () => box.querySelectorAll('.rp label').forEach(l => l.classList.toggle('on', +l.querySelector('input').value > 0));
+  const drawH = () => { box.querySelector('[data-hp]').innerHTML = heroes.map((id, i) => `<span class="hc"><img src="art/portraits/${id}.webp" onerror="this.style.visibility='hidden'" alt="">${esc((HEROES[id] || {}).name || id)}<button type="button" data-hx="${i}">✕</button></span>`).join('');
+    box.querySelectorAll('[data-hx]').forEach(b => b.onclick = () => { heroes.splice(+b.dataset.hx, 1); drawH(); }); };
+  box.querySelectorAll('[data-r]').forEach(i => i.oninput = sync);
+  box.querySelectorAll('[data-q]').forEach(b => b.onclick = () => { const q = b.dataset.q === 'x' ? {} : QUICK[+b.dataset.q][1]; box.querySelectorAll('[data-r]').forEach(i => i.value = q[i.dataset.r] || ''); if (b.dataset.q === 'x') { heroes = []; drawH(); } sync(); });
+  box.querySelector('[data-hadd]').onclick = () => { const inp = box.querySelector('[data-hin]'), v = inp.value.trim(), name = v.split(' · ')[0]; const h = HERO_LIST.find(x => x.n === name || x.id === v); if (!h) { toast('Không tìm thấy tướng'); return; } if (!heroes.includes(h.id) && heroes.length < 10) heroes.push(h.id); inp.value = ''; drawH(); };
+  return () => { const o = {}; box.querySelectorAll('[data-r]').forEach(i => { const v = Math.floor(+i.value); if (v > 0) o[i.dataset.r] = v; }); if (heroes.length) o.heroes = heroes.slice(); return o; };
+}
 // ---- phần thưởng: nhập dạng "ngoc=500, vang=20000, univ=10, heroes=ngokhong;nata"
 const RW = { ngoc: 'Ngọc', vang: 'Vàng', univ: 'Mảnh vạn năng', tt: 'Tinh Thiết', tk: 'Thể lực', lt: 'Linh Thảo', lq: 'Linh Quả', ttd: 'Tẩy Tuỷ Đan', pcd: 'Thăng Tiên Đan', petsh: 'Mảnh Linh Thú' };
 function parseRew(t) { const o = {}; for (const part of t.split(',')) { const [k, v] = part.split('=').map(x => (x || '').trim()); if (!k) continue; if (k === 'heroes') o.heroes = v.split(';').map(x => x.trim()).filter(Boolean); else if (RW[k] && +v > 0) o[k] = Math.floor(+v); } return o; }
-const rewStr = r => Object.keys(r || {}).map(k => k === 'heroes' ? 'Tướng: ' + r.heroes.join(', ') : (RW[k] || k) + ' ' + fmt(r[k])).join(' · ') || '—';
+const rewStr = r => Object.keys(r || {}).map(k => k === 'heroes' ? 'Tướng: ' + r.heroes.map(id => (HEROES[id] || {}).name || id).join(', ') : (RW[k] || k) + ' ' + fmt(r[k])).join(' · ') || '—';
 const REW_HELP = `<p class="mute">Phần thưởng: <code>ngoc=500, vang=20000, univ=10, tt=50, heroes=ngokhong;nata</code>. Mã tài nguyên: ${Object.entries(RW).map(([k, v]) => `<code>${k}</code>=${v}`).join(', ')}.</p>`;
 async function renderNv() {
   app.innerHTML = '<div class="mute">Đang tải...</div>';
@@ -193,12 +226,13 @@ async function renderMa() {
   const q = await db.collection('codes').get(); const L = q.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => (b.ts || 0) - (a.ts || 0));
   app.innerHTML = `<div class="card"><h2>Tạo mã quà</h2>
       <div class="row"><input id="cC" placeholder="MÃ (4–20 chữ/số, VD: TANTHU2026)" style="text-transform:uppercase"><input id="cT" placeholder="Tên quà (người chơi thấy)"></div>
-      <div class="row"><input id="cR" style="flex:1;min-width:260px" placeholder="ngoc=500, vang=20000"></div>
+      <div id="cR"></div>
       <div class="row"><label>Số lượt tối đa <input id="cM" type="number" min="0" value="0" style="width:90px"></label><label>Hết hạn <input id="cE" type="date"></label><label>Chỉ máy chủ <input id="cS" type="number" min="0" value="0" style="width:70px"></label><button class="pri" id="cAdd">Tạo mã</button></div>
-      <p class="mute">Số lượt 0 = không giới hạn. Máy chủ 0 = mọi máy chủ. Mỗi người chơi chỉ nhận 1 lần.</p>${REW_HELP}</div>
+      <p class="mute">Số lượt 0 = không giới hạn. Máy chủ 0 = mọi máy chủ. Mỗi người chơi chỉ nhận 1 lần.</p></div>
     <div class="card"><h2>Mã đã tạo</h2><div class="tw"><table><tr><th>Mã</th><th>Quà</th><th>Đã dùng</th><th>Hết hạn</th><th></th></tr>
     ${L.map(c => `<tr><td><b>${esc(c.id)}</b> ${c.off ? '<span class="pill bad">Tắt</span>' : ''}<div class="mute">${esc(c.title || '')}${c.sv ? ' · S' + c.sv : ''}</div></td><td>${esc(rewStr(c.rew))}</td><td>${c.used || 0}${c.max ? '/' + c.max : ''}</td><td>${c.exp ? when(c.exp) : '—'}</td><td><button data-o="${esc(c.id)}">${c.off ? 'Bật' : 'Tắt'}</button></td></tr>`).join('') || '<tr><td colspan="5" class="mute">Chưa có mã</td></tr>'}</table></div></div>`;
-  $('#cAdd').onclick = async () => { const id = $('#cC').value.trim().toUpperCase(), rew = parseRew($('#cR').value); if (!/^[A-Z0-9]{4,20}$/.test(id)) { toast('Mã: 4–20 chữ/số, không dấu'); return; } if (!Object.keys(rew).length) { toast('Chưa nhập phần thưởng'); return; }
+  const getRew = rewPicker('cR');
+  $('#cAdd').onclick = async () => { const id = $('#cC').value.trim().toUpperCase(), rew = getRew(); if (!/^[A-Z0-9]{4,20}$/.test(id)) { toast('Mã: 4–20 chữ/số, không dấu'); return; } if (!Object.keys(rew).length) { toast('Chưa nhập phần thưởng'); return; }
     const e = $('#cE').value; try { const ref = db.collection('codes').doc(id); if ((await ref.get()).exists) { toast('Mã đã tồn tại'); return; }
       await ref.set({ title: $('#cT').value.trim() || id, rew, max: +$('#cM').value || 0, exp: e ? new Date(e + 'T23:59:59').getTime() : 0, sv: +$('#cS').value || 0, used: 0, off: false, ts: Date.now() }); toast('Đã tạo mã ' + id); renderMa(); } catch (er) { toast('Lỗi: ' + er.message); } };
   app.querySelectorAll('[data-o]').forEach(b => b.onclick = async () => { const c = L.find(x => x.id === b.dataset.o); await db.collection('codes').doc(c.id).update({ off: !c.off }); renderMa(); });
@@ -209,11 +243,12 @@ async function renderTh() {
   app.innerHTML = `<div class="card"><h2>Gửi thư quà</h2>
       <div class="row"><select id="mTo"><option value="all">Tất cả người chơi</option><option value="one">Một người chơi (nhập mã)</option></select><input id="mId" placeholder="Mã người chơi (xem ở tab Người chơi)" style="flex:1;min-width:220px"><label>Máy chủ <input id="mSv" type="number" min="0" value="0" style="width:70px"></label></div>
       <div class="row"><input id="mT" placeholder="Tiêu đề thư" style="flex:1;min-width:220px"></div><textarea id="mB" rows="2" placeholder="Nội dung"></textarea>
-      <div class="row" style="margin-top:8px"><input id="mR" style="flex:1;min-width:260px" placeholder="ngoc=300, vang=50000"><label>Hết hạn <input id="mE" type="date"></label><button class="pri" id="mSend">Gửi thư</button></div>
-      <p class="mute">Gửi "Tất cả" + Máy chủ 0 = mọi máy chủ. Người chơi nhận trong Cài đặt → Hộp thư (cần đăng nhập Google).</p>${REW_HELP}</div>
+      <div id="mR"></div><div class="row" style="margin-top:8px"><label>Hết hạn <input id="mE" type="date"></label><button class="pri" id="mSend">Gửi thư</button></div>
+      <p class="mute">Gửi "Tất cả" + Máy chủ 0 = mọi máy chủ. Người chơi nhận trong Cài đặt → Hộp thư (cần đăng nhập Google).</p></div>
     <div class="card"><h2>Thư đã gửi</h2><div class="tw"><table><tr><th>Tiêu đề</th><th>Gửi tới</th><th>Quà</th><th>Lúc</th><th></th></tr>
     ${L.map(m => `<tr><td><b>${esc(m.title)}</b><div class="mute">${esc(m.body || '')}</div></td><td>${m.to === 'all' ? 'Tất cả' + (m.sv ? ' · S' + m.sv : '') : esc(m.to)}</td><td>${esc(rewStr(m.rew))}</td><td>${when(m.ts)}</td><td><button class="danger" data-del="${m.id}">Thu hồi</button></td></tr>`).join('') || '<tr><td colspan="5" class="mute">Chưa gửi thư nào</td></tr>'}</table></div></div>`;
-  $('#mSend').onclick = async () => { const all = $('#mTo').value === 'all', to = all ? 'all' : $('#mId').value.trim(), rew = parseRew($('#mR').value), title = $('#mT').value.trim();
+  const getRew = rewPicker('mR');
+  $('#mSend').onclick = async () => { const all = $('#mTo').value === 'all', to = all ? 'all' : $('#mId').value.trim(), rew = getRew(), title = $('#mT').value.trim();
     if (!all && !/^[A-Za-z0-9_]{6,60}$/.test(to)) { toast('Nhập mã người chơi'); return; } if (!title) { toast('Chưa có tiêu đề'); return; } if (!Object.keys(rew).length) { toast('Chưa nhập phần thưởng'); return; }
     const e = $('#mE').value; try { await db.collection('mail').add({ to, sv: +$('#mSv').value || 0, title, body: $('#mB').value.trim(), rew, exp: e ? new Date(e + 'T23:59:59').getTime() : 0, ts: Date.now() }); toast('Đã gửi thư'); renderTh(); } catch (er) { toast('Lỗi: ' + er.message); } };
   app.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => { await db.collection('mail').doc(b.dataset.del).delete(); toast('Đã thu hồi'); renderTh(); });
