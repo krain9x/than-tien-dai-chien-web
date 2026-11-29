@@ -76,7 +76,7 @@ const when = ts => ts ? new Date(ts).toLocaleString('vi-VN') : '—';
 const DEF_CL = [['td', 'Cụm Thiên Đình'], ['pt', 'Cụm Phong Thần'], ['tdu', 'Cụm Tây Du']];
 const DEF_SV = ['Nam Thiên Môn', 'Lăng Tiêu Điện', 'Dao Trì', 'Đâu Suất Cung', 'Quảng Hàn Cung', 'Côn Lôn', 'Ngọc Hư Cung', 'Bích Du Cung', 'Kim Ngao Đảo', 'Triều Ca',
   'Hoa Quả Sơn', 'Thuỷ Liêm Động', 'Hoả Diệm Sơn', 'Bàn Ti Động', 'Linh Sơn'].map((n, i) => ({ id: i + 1, n, c: i < 5 ? 'td' : i < 10 ? 'pt' : 'tdu', st: '', hide: false }));
-const DEF_NOTICE = [{ tab: 'Sự kiện', t: 'Lễ Hội Tân Thủ 7 ngày', d: 'Đăng nhập và làm nhiệm vụ mỗi ngày để nhận Ngọc, vàng, mảnh vạn năng. Đủ điểm ngày 7 nhận ngay một tướng SSR!' },
+const DEF_NOTICE = [{ tab: 'Sự kiện', t: 'Lễ Hội Tân Thủ 7 ngày', d: 'Đăng nhập và làm nhiệm vụ mỗi ngày để nhận Tiên Ngọc, Linh Thạch, mảnh vạn năng. Đủ điểm ngày 7 nhận ngay một tướng SSR!' },
   { tab: 'Cập nhật', t: 'Thần Ma Đại Kiếp chính thức ra mắt', d: 'Chào mừng Chưởng Môn!' }, { tab: 'Bảo trì', t: 'Lịch bảo trì', d: 'Hiện không có lịch bảo trì.' }];
 let TAB = 'tong', CFG = {}, LB = [];
 const TABS = [['tong', 'Tổng quan'], ['sv', 'Máy chủ & Bảo trì'], ['tb', 'Thông báo'], ['nc', 'Người chơi'], ['nv', 'Nghi vấn'], ['ma', 'Mã quà'], ['th', 'Thư quà'], ['gy', 'Góp ý']];
@@ -179,7 +179,7 @@ async function viewPlayer(id) {
   try { const d = await db.collection('users').doc(id).get(); if (!d.exists) { box.innerHTML = '<div class="card mute">Không có bản lưu trên mạng.</div>'; return; }
     const v = d.data(), s = JSON.parse(v.save || '{}'), own = Object.keys(s.owned || {});
     box.innerHTML = `<div class="card"><h2>${esc(s.pname || v.name)} · ${esc(id)}</h2>
-      <div class="grid"><div class="stat"><small>Ngọc</small><b>${fmt(s.ngoc)}</b></div><div class="stat"><small>Vàng</small><b>${fmt(s.vang)}</b></div><div class="stat"><small>Mảnh vạn năng</small><b>${fmt(s.univ)}</b></div>
+      <div class="grid"><div class="stat"><small>Tiên Ngọc</small><b>${fmt(s.ngoc)}</b></div><div class="stat"><small>Linh Thạch</small><b>${fmt(s.vang)}</b></div><div class="stat"><small>Mảnh vạn năng</small><b>${fmt(s.univ)}</b></div>
       <div class="stat"><small>Tướng</small><b>${own.length}</b></div><div class="stat"><small>Ải đã qua</small><b>${Object.keys(s.cleared || {}).length}</b></div><div class="stat"><small>Lượt chiêu mộ</small><b>${fmt(s.pulls)}</b></div></div>
       <p class="mute">Lưu lúc ${when(v.ts)}${s.tamper ? ' · <span class="bad">Bản lưu từng bị sửa tay (tamper=' + s.tamper + ')</span>' : ''}</p>
       <details><summary>Danh sách tướng</summary><pre>${esc(own.map(k => k + ' · cấp ' + (s.owned[k].lv || 1) + ' · ' + (s.owned[k].star || 1) + ' sao').join('\n'))}</pre></details></div>`;
@@ -205,7 +205,7 @@ function rewPicker(boxId) {   // trả về hàm đọc phần thưởng đã ch
   return () => { const o = {}; box.querySelectorAll('[data-r]').forEach(i => { const v = Math.floor(+i.value); if (v > 0) o[i.dataset.r] = v; }); if (heroes.length) o.heroes = heroes.slice(); return o; };
 }
 // ---- phần thưởng: nhập dạng "ngoc=500, vang=20000, univ=10, heroes=ngokhong;nata"
-const RW = { ngoc: 'Ngọc', vang: 'Vàng', univ: 'Mảnh vạn năng', tt: 'Tinh Thiết', tk: 'Thể lực', lt: 'Linh Thảo', lq: 'Linh Quả', ttd: 'Tẩy Tuỷ Đan', pcd: 'Thăng Tiên Đan', petsh: 'Mảnh Linh Thú' };
+const RW = { ngoc: 'Tiên Ngọc', vang: 'Linh Thạch', univ: 'Mảnh vạn năng', tt: 'Tinh Thiết', tk: 'Linh Lực', lt: 'Linh Thảo', lq: 'Linh Quả', ttd: 'Tẩy Tuỷ Đan', pcd: 'Thăng Tiên Đan', petsh: 'Mảnh Linh Thú' };
 function parseRew(t) { const o = {}; for (const part of t.split(',')) { const [k, v] = part.split('=').map(x => (x || '').trim()); if (!k) continue; if (k === 'heroes') o.heroes = v.split(';').map(x => x.trim()).filter(Boolean); else if (RW[k] && +v > 0) o[k] = Math.floor(+v); } return o; }
 const rewStr = r => Object.keys(r || {}).map(k => k === 'heroes' ? 'Tướng: ' + r.heroes.map(id => (HEROES[id] || {}).name || id).join(', ') : (RW[k] || k) + ' ' + fmt(r[k])).join(' · ') || '—';
 const REW_HELP = `<p class="mute">Phần thưởng: <code>ngoc=500, vang=20000, univ=10, tt=50, heroes=ngokhong;nata</code>. Mã tài nguyên: ${Object.entries(RW).map(([k, v]) => `<code>${k}</code>=${v}`).join(', ')}.</p>`;

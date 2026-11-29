@@ -1655,3 +1655,43 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .gd-box p { margin: 6px 0 4px; color: #3a2000; font: 700 15px/1.45 'Baloo 2', sans-serif; min-height: 2.9em; } .gd-box small { display: block; text-align: right; color: #a06a20; font-size: 11px; animation: gcxBlink 1.2s infinite; }
 @media (max-height: 420px) { .ent-login .ent-logo.big { width: min(36vw, 420px); margin-left: max(-18vw, -210px); } .sv-grid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); } .cr-h img { height: 80px; } }
 .sv-dot.maint { background: #8a8a9a; color: #8a8a9a; } em.maint { background: #6a6a7a; }
+
+/* ===== GIAO DIỆN MÂY TRỜI TIÊN CẢNH (29/11) — :root[data-theme="troi"] ===== */
+:root[data-theme="troi"] body { background: #bfe3ff; }
+:root[data-theme="troi"] .btn { border: 0; border-image: none; background: url(../art/uikit/btn_sky.webp) center / 100% 100% no-repeat; color: #fff; font-weight: 800;
+  text-shadow: 0 1px 0 #0b4f9e, 0 -1px 0 #0b4f9e, 1px 0 0 #0b4f9e, -1px 0 0 #0b4f9e, 0 2px 3px rgba(0,40,100,.5); padding: 8px 26px 10px; box-shadow: none; border-radius: 0; filter: drop-shadow(0 2px 2px rgba(20,60,120,.35)); }
+:root[data-theme="troi"] .btn.gold { background-image: url(../art/uikit/btn_gold.webp); text-shadow: 0 1px 0 #8a1a08, 0 -1px 0 #8a1a08, 1px 0 0 #8a1a08, -1px 0 0 #8a1a08, 0 2px 3px rgba(80,10,0,.5); color: #fffbe8; }
+:root[data-theme="troi"] .btn.small { padding: 5px 18px 7px; font-size: 14px; }
+:root[data-theme="troi"] .btn.big { padding: 12px 46px 15px; }
+:root[data-theme="troi"] .btn:disabled { filter: grayscale(.8) brightness(.95); opacity: .75; }
+:root[data-theme="troi"] .btn:active:not(:disabled) { transform: translateY(1px) scale(.98); }
+:root[data-theme="troi"] .modal { background: radial-gradient(circle at 50% 40%, rgba(40,90,160,.55), rgba(10,30,70,.82)); }
+:root[data-theme="troi"] .xfer, :root[data-theme="troi"] .nt-box, :root[data-theme="troi"] .sv-box, :root[data-theme="troi"] .cr-box {
+  border: 34px solid transparent; border-image: url(../art/uikit/panel.webp) 120 fill / 34px stretch; background: none; box-shadow: none; border-radius: 0; color: #1b3a63; padding: 6px 10px; }
+:root[data-theme="troi"] .xfer h3, :root[data-theme="troi"] .nt-box h3, :root[data-theme="troi"] .sv-box h3, :root[data-theme="troi"] .cr-box h3 {
+  display: block; margin: -40px auto 6px; padding: 12px 40px 14px; width: max-content; max-width: 92%; background: url(../art/uikit/panel_title.webp) center / 100% 100% no-repeat; color: #fff;
+  text-shadow: 0 1px 0 #0b4f9e, 0 -1px 0 #0b4f9e, 1px 0 0 #0b4f9e, -1px 0 0 #0b4f9e; font-size: 20px; }
+:root[data-theme="troi"] .panel-screen { background: linear-gradient(180deg, rgba(196,232,255,.92), rgba(234,246,255,.96)), url(../art/uikit/home_bg.webp) center / cover; color: #1b3a63; }
+:root[data-theme="troi"] .topbar-menu { background: linear-gradient(180deg, #4fb0ff, #1f78d6); border-bottom: 3px solid #f4c64a; box-shadow: 0 3px 8px rgba(10,50,110,.35); color: #fff; }
+:root[data-theme="troi"] .topbar-menu h2 { color: #fff; text-shadow: 0 2px 0 #0b4f9e, 0 0 8px rgba(255,255,255,.4); }
+:root[data-theme="troi"] .resbar span, :root[data-theme="troi"] .home4 > .resbar span, :root[data-theme="troi"] .tb4 .resbar span {
+  background: url(../art/uikit/pill.webp) center / 100% 100% no-repeat; border: 0; border-radius: 0; color: #fff; padding: 0 26px 0 8px; height: 28px; min-width: 92px; text-shadow: 0 1px 2px #000; box-shadow: none; }
+:root[data-theme="troi"] .hd-tabs button, :root[data-theme="troi"] .nt-tabs button, :root[data-theme="troi"] .sv-tabs button {
+  background: url(../art/uikit/tab_off.webp) center / 100% 100% no-repeat; border: 0; color: #2a5a90; font-weight: 800; border-radius: 0; box-shadow: none; }
+:root[data-theme="troi"] .hd-tabs button.on, :root[data-theme="troi"] .nt-tabs button.on, :root[data-theme="troi"] .sv-tabs button.on {
+  background-image: url(../art/uikit/tab_on.webp); color: #fff; text-shadow: 0 1px 0 #0b4f9e, 0 -1px 0 #0b4f9e, 1px 0 0 #0b4f9e, -1px 0 0 #0b4f9e; }
+:root[data-theme="troi"] .h4-ic { filter: drop-shadow(0 3px 4px rgba(20,60,120,.35)); }
+:root[data-theme="troi"] .h4-ic::before { content: ''; position: absolute; inset: -4px; background: url(../art/uikit/btn_round.webp) center / contain no-repeat; z-index: -1; }
+:root[data-theme="troi"] .h4-av { background: none; border: 0; }
+:root[data-theme="troi"] .h4-av::after { content: ''; position: absolute; inset: -9px -8px -12px; background: url(../art/uikit/avatar_frame.webp) center / contain no-repeat; pointer-events: none; }
+:root[data-theme="troi"] .vc-q, :root[data-theme="troi"] .nt-i { background: rgba(255,255,255,.75); border-color: #f0c870; }
+
+:root[data-theme="troi"] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(90,180,255,.96), rgba(31,120,214,.94)); box-shadow: 0 3px 0 #f4c64a, 0 6px 12px rgba(10,50,110,.3); }
+:root[data-theme="troi"] .tb4-back svg { fill: #fff; filter: drop-shadow(0 2px 0 #0b4f9e); }
+:root[data-theme="troi"] .screen.panel-screen, :root[data-theme="troi"] .vc-screen { background: linear-gradient(180deg, rgba(200,234,255,.86), rgba(236,247,255,.94)), url(../art/uikit/home_bg.webp) center / cover no-repeat; color: #1b3a63; }
+:root[data-theme="troi"] .tm-head { background: linear-gradient(135deg, rgba(40,120,210,.92), rgba(20,80,170,.92)); border: 2px solid #f4c64a; color: #fff; }
+:root[data-theme="troi"] .chap-tabs .btn { background: url(../art/uikit/tab_off.webp) center / 100% 100% no-repeat !important; border: 0 !important; color: #2a5a90; text-shadow: none; }
+:root[data-theme="troi"] .chap-tabs .btn.gold { background-image: url(../art/uikit/tab_on.webp) !important; color: #fff; text-shadow: 0 1px 0 #0b4f9e; }
+:root[data-theme="troi"] .hd-tabs button { min-height: 40px; }
+:root[data-theme="troi"] .h4-main, :root[data-theme="troi"] .h4-c { border: 3px solid #f4c64a; border-radius: 16px; box-shadow: 0 0 0 2px #fff, 0 6px 14px rgba(20,70,140,.35); }
+:root[data-theme="troi"] .h4-track, :root[data-theme="troi"] .h4-who { background: linear-gradient(90deg, rgba(20,80,170,.85), rgba(40,130,220,.6)); border: 2px solid #f4c64a; border-radius: 18px; color: #fff; }
