@@ -1924,3 +1924,108 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 :root[data-theme="troi"] .h4-ic img { filter: drop-shadow(0 3px 3px rgba(20,60,120,.35)); }
 .h4-ic .ic.ic-img, .h4-ic small .ic.ic-img { width: 14px !important; height: 14px !important; margin: 0 1px 0 0 !important; }
 
+/* ===== THẦN TƯỚNG lưới theo bản mẫu (29/11) ===== */
+.hr6-side { position: absolute; left: 10px; top: 56px; bottom: 10px; width: 104px; padding: 10px 8px; display: flex; flex-direction: column; gap: 6px; align-items: stretch;
+  background: linear-gradient(#fffdf4, #f4e9cc); border: 2.5px solid #e8c060; border-radius: 18px; box-shadow: 0 0 0 2px #fff, 0 6px 12px rgba(60,40,0,.2); overflow-y: auto; }
+.hr6-rb { padding: 4px 0 5px; border-radius: 14px; border: 2px solid #e8c060; background: #fffdf8; font: 800 14px 'Baloo 2', sans-serif; color: #2a3a5a; cursor: pointer; }
+.hr6-rb.on { background: linear-gradient(#fff3a0, #f4c64a); box-shadow: 0 2px 4px rgba(180,120,0,.35); }
+.hr6-sep { height: 2px; margin: 2px 6px; background: linear-gradient(90deg, transparent, #e8c060, transparent); }
+.hr6-icons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; justify-items: center; }
+.hr6-ib { width: 28px; height: 28px; padding: 2px; border-radius: 50%; border: 2px solid #d8c8a0; background: #fff; cursor: pointer; } .hr6-ib .sys-ico { width: 20px; height: 20px; }
+.hr6-ib.on { border-color: #f4b020; background: linear-gradient(#fff8d8, #ffe08a); box-shadow: 0 0 6px rgba(255,200,60,.8); }
+.hr6-top { position: absolute; right: 14px; top: 54px; display: flex; gap: 10px; align-items: center; z-index: 2; }
+.hr6-sort { padding: 4px 10px; border-radius: 14px; border: 2px solid #e8c060; background: #fffdf4; font: 800 13px 'Baloo 2', sans-serif; color: #2a3a5a; }
+.hr6-cnt { padding: 4px 12px; border-radius: 14px; border: 2px solid #e8c060; background: rgba(255,253,244,.9); font: 800 12px 'Baloo 2', sans-serif; color: #2a3a5a; }
+.hr6-grid { position: absolute !important; left: 124px; right: 10px; top: 88px; bottom: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); grid-auto-rows: 150px; gap: 10px; overflow-y: auto; padding: 4px 4px 10px; }
+.hr6-card { width: auto; height: 150px; flex: none; }
+.hr6-card .hr6-el { position: absolute; right: 4px; top: 4px; width: 22px; height: 22px; border-radius: 50%; background: rgba(255,255,255,.85); padding: 1px; }
+.hr6-lv { position: absolute; left: 4px; top: 22px; padding: 0 5px; border-radius: 6px; background: rgba(20,40,80,.75); color: #fff; font: 800 10px 'Baloo 2', sans-serif; }
+.hr6-st { position: absolute; left: 0; right: 0; bottom: 26px; text-align: center; font-size: 11px; color: #ffd34d; text-shadow: 0 1px 1px #000, 0 0 2px #000; letter-spacing: -1px; } .hr6-st i { font-style: normal; color: rgba(255,255,255,.55); }
+.hr6-dot { position: absolute; right: -2px; top: -2px; width: 14px; height: 14px; border-radius: 50%; background: #ff3a3a; border: 2px solid #fff; z-index: 2; }
+.hr6-card.locked img { filter: grayscale(.85) brightness(.75); } .hr6-card.locked em { opacity: .7; }
+.hr6-lock { position: absolute; left: 0; right: 0; top: 45%; text-align: center; font: 800 11px 'Baloo 2', sans-serif; color: #fff; text-shadow: 0 1px 2px #000; }
+.hr6-card img.hr6-el { inset: auto; left: auto; right: 4px; top: 4px; width: 22px; height: 22px; object-fit: contain; background: rgba(255,255,255,.9); border-radius: 50%; padding: 2px; z-index: 2; }
+.hr6-card .hr6-st i { position: static; width: auto; height: auto; background: none; border: 0; border-radius: 0; line-height: inherit; font-size: inherit; color: rgba(255,255,255,.55); }
+.hr6-card .hr6-st { z-index: 2; font-size: 12px; }
+.hr6-card i.hr6-dot { left: auto; right: -2px; top: -2px; width: 14px; height: 14px; background: #ff3a3a; }
+.hr6-card .hr6-lv { z-index: 2; }
+.hr6-card .hr6-st { font-size: 15px; letter-spacing: 0; color: #ffd84a; -webkit-text-stroke: 1px #7a4a00; paint-order: stroke; text-shadow: 0 1px 2px rgba(0,0,0,.6); bottom: 25px; }
+.hr6-card .hr6-st i { color: rgba(255,255,255,.75); -webkit-text-stroke: 1px rgba(60,60,80,.6); }
+
+/* ===== CHI TIẾT TƯỚNG theo bản mẫu (29/11) — chỉ giao diện Mây Trời ===== */
+:root[data-theme="troi"] .hd5 { background: url(../art/uikit/home_bg.webp) center 30% / cover; color: #1b3a63; }
+:root[data-theme="troi"] .hd5-bg { opacity: 0; }
+:root[data-theme="troi"] .hd5-shade { background: linear-gradient(180deg, rgba(210,236,255,.35), rgba(225,242,255,.65)); backdrop-filter: blur(2px); }
+:root[data-theme="troi"] .hd5-stage { left: 120px; top: 72px; width: 340px; height: 380px; }
+:root[data-theme="troi"] .hd6-ped { position: absolute; left: 150px; top: 404px; width: 290px; height: 66px; object-fit: fill; z-index: 1; filter: drop-shadow(0 6px 8px rgba(30,80,150,.3)); }
+:root[data-theme="troi"] .hd5-stage { z-index: 2; }
+:root[data-theme="troi"] .hd5-glow { opacity: .55; }
+:root[data-theme="troi"] .hd5-id { left: 14px; top: 58px; }
+:root[data-theme="troi"] .hd5-nm h2 { color: #1b2a4a; text-shadow: 0 2px 0 #fff, 0 0 8px #fff; }
+:root[data-theme="troi"] .hd5-nm small { color: #3a5a80; text-shadow: none; }
+:root[data-theme="troi"] .hd5-pw { background: linear-gradient(#fffdf4, #f4e6c0); border: 2px solid #e8c060; border-radius: 16px; padding: 2px 14px 3px; box-shadow: 0 2px 4px rgba(60,40,0,.2); }
+:root[data-theme="troi"] .hd5-pw small { color: #6a4a20; } :root[data-theme="troi"] .hd5-pw b { color: #1b2a4a; text-shadow: none; } :root[data-theme="troi"] .hd5-pw span { color: #6a4a20; }
+:root[data-theme="troi"] .hd5-sk, :root[data-theme="troi"] .hd5-tip { display: none; }
+:root[data-theme="troi"] .hd5-roster { left: 12px; bottom: 8px; width: 440px; }
+:root[data-theme="troi"] .hd5-roster button { border-radius: 10px; border: 2.5px solid #e8c060; box-shadow: 0 2px 3px rgba(60,40,0,.25); }
+:root[data-theme="troi"] .hd5-roster button.on { border-color: #ff8a1a; box-shadow: 0 0 0 2px #fff, 0 0 10px #ffb43a; transform: translateY(-3px); }
+:root[data-theme="troi"] .hd5-panel { left: 476px !important; right: 12px !important; top: 56px !important; bottom: 10px !important; width: auto !important; height: auto !important; padding: 50px 14px 76px !important;
+  background: linear-gradient(#fffdf6, #f6ecd2) !important; border: 2.5px solid #e8c060 !important; border-radius: 20px !important; box-shadow: 0 0 0 2px #fff, 0 8px 16px rgba(60,40,0,.25) !important; color: #2a3a5a !important; }
+:root[data-theme="troi"] .hd5-panel .hd-body { height: 100%; overflow-y: auto; }
+:root[data-theme="troi"] .hd5-tabs { position: absolute !important; left: 488px !important; right: 24px !important; top: 66px !important; bottom: auto !important; width: auto !important; height: auto !important; flex-direction: row !important; gap: 4px !important; z-index: 6; }
+:root[data-theme="troi"] .hd5-tabs button { flex: 1; min-width: 0; padding: 5px 2px 6px !important; border-radius: 12px !important; border: 2px solid #e8c060 !important; background: #fffdf8 !important; color: #2a3a5a !important; font: 800 12.5px 'Baloo 2', sans-serif !important; text-shadow: none !important; writing-mode: horizontal-tb !important; box-shadow: none !important; }
+:root[data-theme="troi"] .hd5-tabs button.on { background: linear-gradient(#fff3a0, #f4c64a) !important; color: #3a2000 !important; }
+:root[data-theme="troi"] .hd-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+:root[data-theme="troi"] .hd-stats > div { display: flex; justify-content: space-between; align-items: center; padding: 6px 12px; border-radius: 14px; background: #fffdf8; border: 2px solid #ead8a8; box-shadow: inset 0 -2px 0 rgba(200,160,60,.15); }
+:root[data-theme="troi"] .hd-stats span { color: #6a5a3a; font-weight: 800; } :root[data-theme="troi"] .hd-stats b { font: 900 18px 'Baloo 2', sans-serif; color: #1b2a4a; }
+:root[data-theme="troi"] .hd5-panel .hs, :root[data-theme="troi"] .hd5-panel .pot-row, :root[data-theme="troi"] .hd5-panel .hu-row, :root[data-theme="troi"] .hd5-panel .he, :root[data-theme="troi"] .hd5-panel .hb { background: #fffdf8 !important; border-color: #ead8a8 !important; color: #2a3a5a !important; }
+:root[data-theme="troi"] .hd5-panel b, :root[data-theme="troi"] .hd5-panel h4 { color: #1b2a4a; } :root[data-theme="troi"] .hd5-panel small, :root[data-theme="troi"] .hd5-panel p { color: #5a4a30; }
+:root[data-theme="troi"] .hd6-up { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); min-width: 260px; flex-direction: row !important; gap: 14px !important; font-size: 22px !important; }
+:root[data-theme="troi"] .hd6-up small { display: flex; align-items: center; gap: 4px; font-size: 16px; padding-left: 14px; border-left: 2px solid rgba(255,255,255,.5); } :root[data-theme="troi"] .hd6-up .ic { width: 22px; height: 22px; }
+:root[data-theme="troi"] .hd5-aura, :root[data-theme="troi"] .hd5-dom { mix-blend-mode: screen; opacity: .55; }
+:root[data-theme="troi"] .hd6-up span { white-space: nowrap; } :root[data-theme="troi"] .hd6-up small { color: #fffbe8; white-space: nowrap; }
+:root[data-theme="troi"] .hd6-up { padding: 10px 40px 15px !important; }
+:root[data-theme="troi"] .hd6-ped { top: 418px; }
+:root[data-theme="troi"] .hd5-panel .pot-row.off, :root[data-theme="troi"] .hd5-panel .pot-row:not(.on) { opacity: .75; }
+:root[data-theme="troi"] .hd5-aura { display: none; }
+:root[data-theme="troi"] .hd5-glow { background: radial-gradient(circle, rgba(255,255,255,.95), color-mix(in srgb, var(--tc) 45%, transparent) 45%, transparent 70%) !important; opacity: .85; }
+:root[data-theme="troi"] .hd5-dom { display: none; }
+:root[data-theme="troi"] .hd5-panel .pot-r { background: #fffdf8; border: 1.5px solid #ead8a8; opacity: 1; color: #6a6a7a; }
+:root[data-theme="troi"] .hd5-panel .pot-r b { color: #8a7a5a; } :root[data-theme="troi"] .hd5-panel .pot-r.on { background: linear-gradient(#fff8d8, #ffeaa8); color: #3a2a10; } :root[data-theme="troi"] .hd5-panel .pot-r.on b { color: #b06a00; }
+/* bật lại hiệu ứng tướng: hiệu ứng vẽ cho nền tối -> đặt trong vòng "trời đêm" sau lưng tướng */
+:root[data-theme="troi"] .hd5-aura, :root[data-theme="troi"] .hd5-dom { display: block; opacity: 1; mix-blend-mode: screen; }
+:root[data-theme="troi"] .hd5-stage::before { content: ''; position: absolute; left: 50%; top: 46%; width: 400px; height: 400px; transform: translate(-50%, -50%); border-radius: 50%;
+  background: radial-gradient(circle, #1a1430 0, #1a1430 52%, rgba(26,20,48,.85) 62%, rgba(26,20,48,0) 71%); box-shadow: 0 0 0 3px rgba(244,198,74,.0); z-index: 0; }
+:root[data-theme="troi"] .hd5-stage > * { z-index: 1; }
+:root[data-theme="troi"] .hd5-glow { background: none !important; opacity: 1; }
+:root[data-theme="troi"] .hd5-sk { display: flex; left: 432px; top: 110px; }
+:root[data-theme="troi"] .hd5-ski small { color: #1b2a4a; text-shadow: 0 1px 0 #fff, 0 0 3px #fff; }
+:root[data-theme="troi"] .hd5-tip { display: block; left: 14px; bottom: 64px; width: 230px; background: linear-gradient(#fffdf6, #f6ecd2); border: 2px solid #e8c060; border-radius: 12px; color: #2a3a5a; }
+:root[data-theme="troi"] .hd5-tip i { color: #8a6a30; } :root[data-theme="troi"] .hd5-tip b { color: #1b2a4a; } :root[data-theme="troi"] .hd5-tip p { color: #4a3a20; }
+:root[data-theme="troi"] .hd5-stage::before { display: none; }
+:root[data-theme="troi"] .hd5-stage { background: radial-gradient(circle at 50% 46%, #1c1634 0, #1c1634 40%, rgba(28,22,52,.9) 48%, rgba(28,22,52,0) 58%); isolation: isolate; }
+:root[data-theme="troi"] .hd5-aura, :root[data-theme="troi"] .hd5-dom { -webkit-mask-image: radial-gradient(circle, #000 0, #000 46%, transparent 62%); mask-image: radial-gradient(circle, #000 0, #000 46%, transparent 62%); }
+:root[data-theme="troi"] .hd5-stage { background: radial-gradient(circle at 50% 46%, #1c1634 0, #1c1634 44%, rgba(28,22,52,.85) 52%, rgba(28,22,52,0) 62%); }
+:root[data-theme="troi"] .hd5-sk { left: 414px; z-index: 6; }
+/* 29/11: Thần Tướng + chi tiết dùng TRỜI ĐÊM (giữ bố cục, khung ngà vàng) */
+:root[data-theme="troi"] .hr6 .lu6-bg, :root[data-theme="troi"] .hd5 { background: radial-gradient(ellipse at 30% 20%, #3a3a8a 0, #1c1f52 35%, #0e1030 70%, #080a20 100%) !important; }
+:root[data-theme="troi"] .hr6 .lu6-bg { filter: none; transform: none; }
+:root[data-theme="troi"] .hr6 .lu6-bg::after, :root[data-theme="troi"] .hd5-shade { content: ''; position: absolute; inset: 0; backdrop-filter: none;
+  background: radial-gradient(1.5px 1.5px at 12% 18%, #fff, transparent), radial-gradient(1px 1px at 28% 62%, #fff, transparent), radial-gradient(1.5px 1.5px at 46% 12%, #fffbe0, transparent), radial-gradient(1px 1px at 63% 40%, #fff, transparent), radial-gradient(1.5px 1.5px at 78% 22%, #fff, transparent), radial-gradient(1px 1px at 88% 70%, #fff, transparent), radial-gradient(1px 1px at 8% 82%, #fff, transparent), radial-gradient(1.5px 1.5px at 55% 88%, #fffbe0, transparent), radial-gradient(1px 1px at 37% 34%, #fff, transparent), radial-gradient(1px 1px at 70% 8%, #fff, transparent),
+    radial-gradient(ellipse at 50% 110%, rgba(120,90,200,.35), transparent 60%) !important; animation: twinkle 4s ease-in-out infinite alternate; }
+@keyframes twinkle { to { opacity: .6; } }
+:root[data-theme="troi"] .hd5-stage { background: none; isolation: auto; }
+:root[data-theme="troi"] .hd5-aura, :root[data-theme="troi"] .hd5-dom { -webkit-mask-image: none; mask-image: none; }
+:root[data-theme="troi"] .hd5-glow { background: radial-gradient(circle, var(--tc2) 0, transparent 70%) !important; }
+:root[data-theme="troi"] .hd5-nm h2 { color: #fff; text-shadow: 0 2px 0 #000, 0 0 10px rgba(0,0,0,.6); }
+:root[data-theme="troi"] .hd5-nm small { color: #c8d4f0; }
+:root[data-theme="troi"] .hd5-ski small { color: #fff; text-shadow: 0 1px 2px #000; }
+:root[data-theme="troi"] .hr6-top select, :root[data-theme="troi"] .hr6-cnt { box-shadow: 0 0 0 2px rgba(255,255,255,.3); }
+/* nền: tranh mây trời BẢN ĐÊM (Codex vẽ) */
+:root[data-theme="troi"] .hr6 .lu6-bg, :root[data-theme="troi"] .hd5 { background: url(../art/uikit/night_bg.webp) center 35% / cover !important; }
+:root[data-theme="troi"] .hr6 .lu6-bg::after, :root[data-theme="troi"] .hd5-shade { background: linear-gradient(180deg, rgba(10,12,40,.15), rgba(10,12,40,.35)) !important; animation: none; }
+/* hiệu ứng vẽ trên nền đen: hoà sáng thẳng với tranh nền (bỏ lớp cô lập) */
+:root[data-theme="troi"] .hd5-stage { z-index: auto !important; isolation: auto !important; background: none !important; }
+:root[data-theme="troi"] .hd5-hero, :root[data-theme="troi"] .hd5-sk, :root[data-theme="troi"] .hd5-tip { z-index: 3; }
+:root[data-theme="troi"] .hd5-aura, :root[data-theme="troi"] .hd5-dom { mix-blend-mode: screen !important; -webkit-mask-image: radial-gradient(circle, #000 40%, transparent 70%); mask-image: radial-gradient(circle, #000 40%, transparent 70%); }
+:root[data-theme="troi"] .hd6-ped { z-index: 0; }
