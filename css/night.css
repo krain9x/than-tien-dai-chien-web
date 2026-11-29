@@ -300,9 +300,37 @@
 :root[data-theme="troi"][data-night] .ar-head ~ .q-list .q-row::before { background-color:#4b4e79;box-shadow: 0 0 0 2px #3a3f88 }
 :root[data-theme="troi"][data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(120,195,255,0.55), rgba(120,195,255,0.00)) !important }
 :root[data-theme="troi"][data-night] .topbar-menu.tb4 h2 { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat;color: #f2eeff }
+:root[data-night] .mp-map { background: url(../art/uikit/night_bg.webp) center / cover }
+:root[data-night] .mp-map::after { background: linear-gradient(180deg, rgba(75,78,121,0.25), rgba(75,78,121,0.00) 30%) }
+:root[data-night] .mp-ch { background-color:#626487;box-shadow: 0 0 0 2px #3a3f88, 0 4px 8px rgba(0,40,90,0.25) }
+:root[data-night] .mp-ch b { color: #f2eeff }
+:root[data-night] .mp-ch small { color: #f2eeff }
+:root[data-night] .mp-ch.on { box-shadow: 0 0 0 2px #3a3f88, 0 0 14px #ffd34d }
+:root[data-night] .mp-n { background: radial-gradient(circle at 50% 35%, #626487, #5e5c74);box-shadow: 0 0 0 2px #3a3f88, 0 5px 0 #b07a10, 0 8px 10px rgba(0,0,0,0.30) }
+:root[data-night] .mp-n > b { color: #f2eeff }
+:root[data-night] .mp-n.elite { background: radial-gradient(circle at 50% 35%, #60608a, #564d8a);box-shadow: 0 0 0 2px #3a3f88, 0 5px 0 #6a2aa0, 0 0 14px rgba(170,90,255,0.60) }
+:root[data-night] .mp-n.cur { box-shadow: 0 0 0 3px #3a3f88, 0 5px 0 #b07a10, 0 0 22px #ffd34d }
+:root[data-night] .mp-n.boss { box-shadow: 0 0 0 3px #3a3f88, 0 0 22px rgba(255,80,80,0.70) }
+:root[data-night] .mp-n.boss > b { background-color:#626487 }
+:root[data-night] .mp-pop { background: url(../art/uikit/night/res_panel.webp) center / 100% 100% no-repeat }
+:root[data-night] .mp-ph > b { color: #ffffff }
+:root[data-night] .mp-ph span { color: #f2eeff }
+:root[data-night] .mp-foes span { background: radial-gradient(circle, #4b4e79, #5d5b77) }
+:root[data-night] .mp-foes span b { color: #f2eeff }
+:root[data-night] .mp-rec.ok { color: #c8d0f0 }
+:root[data-night] .mp-rec.low { color: #c8d0f0 }
+:root[data-night] .mp-rec small { color: #c8d0f0 }
+:root[data-night] .mp-info > span { background-color:#5e5d7a;color: #f2eeff }
+:root[data-night] .mp-rw { background-color:#62627e;color: #f2eeff }
+:root[data-night] .mp-3s { color: #c8d0f0 }
+:root[data-night] .mp-hint { background-color:#626487;box-shadow: 0 0 0 2px #3a3f88, 0 3px 6px rgba(0,0,0,0.20);color: #f2eeff }
+:root[data-night] .mp-box { background: url(../art/uikit/night/res_pill.webp) center / 100% 100% no-repeat }
+:root[data-night] .mp-box .ch-box > span { color: #f2eeff }
+:root[data-night] .mp-box .cb { background-color:#626488;color: #f2eeff }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
+:root[data-night] .mp-map::after { background: linear-gradient(180deg, rgba(20,20,70,.45), rgba(30,20,80,.35)) !important; }
 :root[data-theme="troi"][data-night] .result-modal.win .res-title { color: #9a2a06 !important; text-shadow: 0 2px 0 #fff6c8, 0 0 3px #fff !important; }
 :root[data-theme="troi"][data-night] .set-modal .cp-title span { color: #8a2a06 !important; text-shadow: 0 2px 0 #fff6c8 !important; }
 :root[data-night] .screen.lu6 .lu6-bg { background-image: url(../art/uikit/night_bg.webp) !important; }
