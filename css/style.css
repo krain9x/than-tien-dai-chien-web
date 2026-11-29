@@ -2029,3 +2029,141 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 :root[data-theme="troi"] .hd5-hero, :root[data-theme="troi"] .hd5-sk, :root[data-theme="troi"] .hd5-tip { z-index: 3; }
 :root[data-theme="troi"] .hd5-aura, :root[data-theme="troi"] .hd5-dom { mix-blend-mode: screen !important; -webkit-mask-image: radial-gradient(circle, #000 40%, transparent 70%); mask-image: radial-gradient(circle, #000 40%, transparent 70%); }
 :root[data-theme="troi"] .hd6-ped { z-index: 0; }
+
+/* ===== Nhiệm vụ + thẻ ngà chung + Kết quả (29/11) ===== */
+:root[data-theme="troi"] .q6-row { display: grid; grid-template-columns: 44px minmax(0, 1fr) 54px auto 104px; align-items: center; gap: 10px; padding: 6px 12px; margin-bottom: 6px; border-radius: 16px; background: linear-gradient(#fffdf6, #f6ecd2); border: 2px solid #e8c060; box-shadow: 0 0 0 1.5px #fff, 0 3px 5px rgba(60,40,0,.18); }
+.q6-ic { width: 40px; height: 40px; object-fit: contain; filter: drop-shadow(0 2px 2px rgba(0,0,0,.25)); }
+:root[data-theme="troi"] .q6-row .q-main b { color: #1b2a4a; font-size: 14px; } :root[data-theme="troi"] .q6-row small { color: #3a3a5a; font-weight: 800; text-align: right; }
+:root[data-theme="troi"] .q6-row .bar { height: 7px; background: #efe2c0; border-radius: 4px; } :root[data-theme="troi"] .q6-row .bar i { background: linear-gradient(90deg, #ffd34d, #f0a020); border-radius: 4px; }
+:root[data-theme="troi"] .q6-row .rew { font-weight: 800; color: #1b2a4a; white-space: nowrap; }
+.q6-b { border: 0; padding: 6px 0 9px; border-radius: 0; font: 900 14px 'Baloo 2', sans-serif; color: #fff; cursor: pointer; background: url(../art/uikit/btn_sky.webp) center / 100% 100% no-repeat; text-shadow: 0 1px 0 #0b4f9e, 0 -1px 0 #0b4f9e, 1px 0 0 #0b4f9e, -1px 0 0 #0b4f9e; }
+.q6-b.ok { filter: hue-rotate(-95deg) saturate(1.4) brightness(1.05); text-shadow: 0 1px 0 #1a6a1a, 0 -1px 0 #1a6a1a, 1px 0 0 #1a6a1a, -1px 0 0 #1a6a1a; animation: goPulse 1.2s infinite; }
+.q6-b.got { filter: grayscale(1) brightness(1.1); opacity: .75; cursor: default; text-shadow: 0 1px 0 #555; }
+:root[data-theme="troi"] .q6-row.got { opacity: .7; }
+/* thẻ ngà chung cho các màn danh sách */
+:root[data-theme="troi"] .vc-q, :root[data-theme="troi"] .eq-row, :root[data-theme="troi"] .shop-row, :root[data-theme="troi"] .tm-row, :root[data-theme="troi"] .ar-row, :root[data-theme="troi"] .set-row:not(:empty) { border-radius: 14px !important; background: linear-gradient(#fffdf6, #f6ecd2) !important; border: 2px solid #e8c060 !important; box-shadow: 0 0 0 1.5px #fff, 0 3px 5px rgba(60,40,0,.15) !important; color: #2a3a5a !important; }
+:root[data-theme="troi"] .vc-q b, :root[data-theme="troi"] .eq-row b { color: #1b2a4a !important; } :root[data-theme="troi"] .vc-q small { color: #5a4a30 !important; }
+/* kết quả trận */
+:root[data-theme="troi"] .result-modal { background: radial-gradient(circle at 50% 35%, rgba(40,90,170,.55), rgba(8,20,50,.85)); }
+:root[data-theme="troi"] .result-modal .res-title { position: relative; padding: 18px 90px 26px; background: url(../art/uikit/panel_title.webp) center / 100% 100% no-repeat; font: 900 40px/1 'Baloo 2', sans-serif; letter-spacing: 1px;
+  color: #fff3a0; -webkit-text-stroke: 2px #8a4a00; paint-order: stroke; text-shadow: 0 3px 0 #6a3a00, 0 0 18px rgba(255,210,90,.9); animation: gcxTier .6s both cubic-bezier(.2,1.6,.4,1); }
+:root[data-theme="troi"] .result-modal.lose .res-title { color: #dfe6f5; -webkit-text-stroke: 2px #3a4a6a; text-shadow: 0 3px 0 #22304a; filter: grayscale(.6); }
+:root[data-theme="troi"] .result-modal .res-stars span { font-size: 54px; color: #8090b0; text-shadow: 0 3px 0 #2a3a5a; } :root[data-theme="troi"] .result-modal .res-stars span.on { color: #ffd84a; -webkit-text-stroke: 2px #a05a00; text-shadow: 0 0 16px #ffcf3a, 0 3px 0 #7a4a00; }
+:root[data-theme="troi"] .result-modal .res-cond, :root[data-theme="troi"] .result-modal .res-stat, :root[data-theme="troi"] .result-modal .res-rew { background: linear-gradient(#fffdf6, #f6ecd2); border: 2.5px solid #e8c060; border-radius: 18px; box-shadow: 0 0 0 2px #fff, 0 6px 12px rgba(0,0,0,.3); color: #1b2a4a; padding: 6px 16px; }
+:root[data-theme="troi"] .result-modal .res-cond li { color: #8a8aa0; } :root[data-theme="troi"] .result-modal .res-cond li.on { color: #1b5a2a; }
+:root[data-theme="troi"] .result-modal .res-rew span { padding: 4px 14px; border-radius: 14px; background: #fff; border: 2px solid #e8c060; font: 900 16px 'Baloo 2', sans-serif; color: #1b2a4a; }
+:root[data-theme="troi"] .result-modal .rs-row b { color: #1b2a4a; } :root[data-theme="troi"] .result-modal .rs-row.mvp { background: linear-gradient(90deg, rgba(255,210,80,.35), transparent); border-radius: 10px; }
+:root[data-theme="troi"] .result-modal .res-btns .btn { min-width: 150px; font-size: 18px; }
+:root[data-theme="troi"] .q-tabs { display: flex; gap: 10px; justify-content: center; padding: 6px 10px 8px; }
+:root[data-theme="troi"] .q-tabs button[data-qt] { flex: 0 0 200px; padding: 6px 0 8px !important; border: 2px solid #e8c060 !important; border-radius: 18px !important; background: #fffdf8 !important; color: #2a3a5a !important; font: 900 15px 'Baloo 2', sans-serif !important; clip-path: none !important; }
+:root[data-theme="troi"] .q-tabs button[data-qt].on { background: linear-gradient(#fff3a0, #f4c64a) !important; color: #3a2000 !important; }
+:root[data-theme="troi"] .q-tabs .q-all { margin-left: auto; border-radius: 18px !important; border: 2px solid #e8c060 !important; background: #f0ece0 !important; color: #8a8a8a !important; clip-path: none !important; }
+:root[data-theme="troi"] .q-tabs .q-all.on { background: linear-gradient(#fff3a0, #f4c64a) !important; color: #3a2000 !important; }
+/* Kết quả theo bản mẫu: sao trên ruy băng, điều kiện dọc có dấu tích, thẻ MVP */
+:root[data-theme="troi"] .result-modal.win { gap: 8px; }
+:root[data-theme="troi"] .result-modal.win .res-stars { order: -2; margin-bottom: -26px; z-index: 2; }
+:root[data-theme="troi"] .result-modal.win .res-stars span { font-size: 64px; margin: 0 -2px; } :root[data-theme="troi"] .result-modal.win .res-stars span:nth-child(2) { font-size: 78px; position: relative; top: -12px; }
+:root[data-theme="troi"] .result-modal.win .res-title { order: -1; }
+:root[data-theme="troi"] .result-modal.win .res-cond { display: flex; flex-direction: column; gap: 4px; min-width: 300px; padding: 8px 16px; margin-top: -14px; }
+:root[data-theme="troi"] .result-modal .res-cond li { display: flex; align-items: center; gap: 8px; padding: 2px 12px; border-radius: 12px; background: #fff; font: 800 14px 'Baloo 2', sans-serif; }
+:root[data-theme="troi"] .result-modal .res-cond li::before { content: '✕'; display: grid; place-items: center; width: 20px; height: 20px; border-radius: 6px; background: #c0c4d0; color: #fff; font-size: 12px; }
+:root[data-theme="troi"] .result-modal .res-cond li.on::before { content: '✓'; background: linear-gradient(#5ae07a, #22a84a); }
+:root[data-theme="troi"] .result-modal.win .res-stat { display: none; } :root[data-theme="troi"] .result-modal.res6-showstat .res-stat { display: block; }
+.res6-mvp { display: flex; align-items: center; gap: 12px; min-width: 420px; padding: 8px 16px; border-radius: 18px; background: linear-gradient(#fffdf6, #f6ecd2); border: 2.5px solid #e8c060; box-shadow: 0 0 0 2px #fff, 0 6px 12px rgba(0,0,0,.3); }
+.res6-pic { position: relative; } .res6-pic img { width: 64px; height: 64px; border-radius: 12px; border: 3px solid #e8c060; }
+.res6-pic em { position: absolute; left: -10px; top: -10px; padding: 0 7px; border-radius: 8px; background: linear-gradient(#ff7a5a, #d0201a); color: #fff3a0; font: 900 13px 'Baloo 2', sans-serif; font-style: normal; transform: rotate(-12deg); border: 1.5px solid #fff3a0; }
+.res6-mvp > div { flex: 1; } .res6-mvp > div > b { font: 900 18px 'Baloo 2', sans-serif; color: #1b2a4a; }
+.res6-bar { display: flex; align-items: center; gap: 6px; } .res6-bar small { padding: 0 8px; border-radius: 8px; background: #f4e0b0; color: #6a4a10; font-weight: 800; font-size: 11px; }
+.res6-bar i { flex: 1; height: 12px; border-radius: 6px; background: #efe2c0; overflow: hidden; } .res6-bar u { display: block; height: 100%; background: linear-gradient(90deg, #ffb43a, #ff6a2a); }
+.res6-bar b { font: 900 15px 'Baloo 2', sans-serif; color: #1b2a4a; }
+.res6-more { padding: 4px 12px; border-radius: 12px; border: 2px solid #e8c060; background: #fff; font: 800 12px 'Baloo 2', sans-serif; color: #2a5a90; cursor: pointer; }
+:root[data-theme="troi"] .result-modal.win .res-title { background: none; filter: none; }
+:root[data-theme="troi"] .result-modal.win .res-title::before { content: ''; position: absolute; inset: 0; z-index: -1; background: url(../art/uikit/panel_title.webp) center / 100% 100% no-repeat; filter: sepia(1) saturate(4) hue-rotate(-12deg) brightness(1.05); }
+:root[data-theme="troi"] .result-modal.win .res-title { color: #8a2a00; -webkit-text-stroke: 0; text-shadow: 0 2px 0 #fff3c0, 0 0 2px #fff; }
+:root[data-theme="troi"] .result-modal.win .res6-mvp { order: 5; } :root[data-theme="troi"] .result-modal.win .res-rew { order: 6; } :root[data-theme="troi"] .result-modal.win .res-btns { order: 7; }
+:root[data-theme="troi"] .result-modal.win .res-rew { background: none; border: 0; box-shadow: none; padding: 0; }
+:root[data-theme="troi"] .result-modal.win .res-rew span { padding: 6px 22px; font-size: 20px; border-radius: 22px; background: linear-gradient(#fffdf6, #f6ecd2); box-shadow: 0 0 0 2px #fff, 0 4px 8px rgba(0,0,0,.25); }
+:root[data-theme="troi"] .result-modal .res-rew .ic { width: 26px; height: 26px; }
+:root[data-theme="troi"] #rNext { filter: hue-rotate(38deg) saturate(1.3) brightness(1.1); }
+/* rương năng động */
+.q6-act { position: relative; height: 74px; margin: 4px 60px 8px 40px; }
+.q6-abar { position: absolute; left: 0; right: 0; top: 40px; height: 12px; border-radius: 7px; background: #efe2c0; border: 2px solid #e8c060; box-shadow: 0 0 0 1.5px #fff; overflow: hidden; }
+.q6-abar i { display: block; height: 100%; background: linear-gradient(90deg, #ffe58a, #f0a020); }
+.q6-pts { position: absolute; left: -36px; top: 32px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: linear-gradient(#5ab8ff, #1f78d6); color: #fff; font: 900 12px 'Baloo 2', sans-serif; border: 2px solid #fff; }
+.q6-chest { position: absolute; top: 0; transform: translateX(-50%); width: 56px; padding: 0; border: 0; background: none; cursor: pointer; display: flex; flex-direction: column; align-items: center; }
+.q6-chest img { width: 46px; height: 46px; object-fit: contain; filter: grayscale(.5) brightness(.95); transition: transform .2s; }
+.q6-chest span { margin-top: 6px; padding: 0 8px; border-radius: 9px; background: #fffdf6; border: 1.5px solid #e8c060; font: 800 11px 'Baloo 2', sans-serif; color: #3a2a10; }
+.q6-chest.ready img { filter: drop-shadow(0 0 8px #ffd34d); animation: chestShake 1s ease-in-out infinite; } .q6-chest.got img { filter: grayscale(1) brightness(.8); opacity: .6; }
+@keyframes chestShake { 0%, 60%, 100% { transform: rotate(0) } 70% { transform: rotate(-10deg) scale(1.08) } 80% { transform: rotate(10deg) scale(1.08) } 90% { transform: rotate(-6deg) } }
+:root[data-theme="troi"] #rNext { filter: none; background-image: url(../art/uikit/btn_sky.webp); filter: hue-rotate(-165deg) saturate(1.6) brightness(1.15); text-shadow: 0 1px 0 #8a4a00, 0 -1px 0 #8a4a00, 1px 0 0 #8a4a00, -1px 0 0 #8a4a00; }
+:root[data-theme="troi"] .q6-row { padding: 3px 12px; margin-bottom: 4px; grid-template-columns: 34px minmax(0, 1fr) 54px auto 96px; }
+.q6-ic { width: 32px; height: 32px; } .q6-b { padding: 4px 0 7px; font-size: 13px; }
+.q6-act { height: 64px; margin: 0 60px 4px 40px; } .q6-chest img { width: 40px; height: 40px; } .q6-abar { top: 34px; } .q6-pts { top: 26px; }
+:root[data-theme="troi"] .q6 + .hint { margin-top: 2px; }
+.q6-b.ok { animation: okPulse 1.2s ease-in-out infinite; } @keyframes okPulse { 50% { transform: scale(1.06); } }
+:root[data-theme="troi"] .q6-row { min-height: 0 !important; height: auto; }
+/* === bám sát ảnh mẫu: to, đậm, khung mây (29/11) === */
+/* Kết quả */
+:root[data-theme="troi"] .result-modal.win { gap: 6px; padding-top: 4px; }
+:root[data-theme="troi"] .result-modal.win .res-stars span { font-size: 76px; } :root[data-theme="troi"] .result-modal.win .res-stars span:nth-child(2) { font-size: 92px; }
+:root[data-theme="troi"] .result-modal.win .res-title { font-size: 52px; padding: 24px 120px 32px; letter-spacing: 2px; font-weight: 900; text-transform: uppercase; color: #a0300a; text-shadow: 0 3px 0 #fff3c0, 0 0 3px #fff; }
+:root[data-theme="troi"] .result-modal.win .res-cond { min-width: 440px; border: 30px solid transparent !important; border-image: url(../art/uikit/panel.webp) 120 fill / 30px stretch !important; background: none !important; box-shadow: none !important; padding: 0 20px !important; margin-top: -26px; gap: 5px; }
+:root[data-theme="troi"] .result-modal .res-cond li { font-size: 18px; padding: 3px 16px; border: 1.5px solid #ead8a8; color: #1b2a4a !important; }
+:root[data-theme="troi"] .result-modal .res-cond li::before { width: 24px; height: 24px; font-size: 15px; }
+:root[data-theme="troi"] .res6-mvp { min-width: 600px; border: 32px solid transparent !important; border-image: url(../art/uikit/panel.webp) 120 fill / 32px stretch !important; background: none !important; box-shadow: none !important; padding: 0 12px !important; gap: 18px; margin: -10px 0; }
+:root[data-theme="troi"] .res6-pic img { width: 92px; height: 92px; border-radius: 14px; } :root[data-theme="troi"] .res6-pic em { font-size: 18px; padding: 1px 10px; left: -16px; top: -14px; }
+:root[data-theme="troi"] .res6-mvp > div > b { font-size: 26px; } :root[data-theme="troi"] .res6-bar small { font-size: 15px; padding: 2px 10px; } :root[data-theme="troi"] .res6-bar i { height: 18px; border-radius: 9px; } :root[data-theme="troi"] .res6-bar b { font-size: 20px; }
+:root[data-theme="troi"] .result-modal.win .res-rew { gap: 16px; } :root[data-theme="troi"] .result-modal.win .res-rew span { font-size: 26px; padding: 6px 30px; min-width: 150px; justify-content: center; display: inline-flex; align-items: center; gap: 6px; border: 2.5px solid #e8c060; }
+:root[data-theme="troi"] .result-modal .res-rew .ic { width: 34px; height: 34px; }
+:root[data-theme="troi"] .result-modal.win .res-btns { gap: 18px; } :root[data-theme="troi"] .result-modal.win .res-btns .btn { min-width: 190px; font-size: 26px !important; padding: 12px 30px 18px !important; }
+/* Nhiệm vụ */
+:root[data-theme="troi"] .q6-act { height: 96px; margin: 0 20px 6px; border: 28px solid transparent; border-image: url(../art/uikit/panel.webp) 120 fill / 28px stretch; }
+:root[data-theme="troi"] .q6-act .q6-abar { left: 40px; right: 20px; top: 26px; height: 14px; } :root[data-theme="troi"] .q6-act .q6-pts { left: 0; top: 16px; }
+:root[data-theme="troi"] .q6-act .q6-chest { top: -24px; } :root[data-theme="troi"] .q6-act .q6-chest img { width: 54px; height: 54px; } :root[data-theme="troi"] .q6-act .q6-chest span { margin-top: 2px; font-size: 13px; }
+:root[data-theme="troi"] .q6-act .q6-chest { margin-left: 20px; }
+:root[data-theme="troi"] .q6-row { padding: 4px 14px; grid-template-columns: 40px minmax(0, 1fr) 64px 110px 112px; border-width: 2.5px; border-radius: 22px; }
+.q6-ic { width: 38px; height: 38px; }
+:root[data-theme="troi"] .q6-row .q-main b { font: 900 16px 'Baloo 2', sans-serif; } :root[data-theme="troi"] .q6-row .bar { height: 9px; border: 1.5px solid #d8c088; }
+:root[data-theme="troi"] .q6-row small { font: 900 14px 'Baloo 2', sans-serif; } :root[data-theme="troi"] .q6-row .rew { font: 900 17px 'Baloo 2', sans-serif; padding-left: 12px; border-left: 2px solid #e8d8a8; } :root[data-theme="troi"] .q6-row .rew .ic { width: 24px; height: 24px; }
+.q6-b { font-size: 16px; padding: 5px 0 9px; }
+:root[data-theme="troi"] .q-tabs button[data-qt] { font-size: 17px !important; flex-basis: 230px; padding: 7px 0 9px !important; }
+:root[data-theme="troi"] .result-modal.win { justify-content: flex-start; overflow: hidden; }
+:root[data-theme="troi"] .result-modal.win > * { zoom: .78; }
+:root[data-theme="troi"] .result-modal.win .res-stars { margin-bottom: -34px; }
+:root[data-theme="troi"] .q6-act { height: 86px; margin-bottom: 2px; }
+:root[data-theme="troi"] .q6-row { padding: 2px 14px; margin-bottom: 3px; } :root[data-theme="troi"] .q6-row .q-main b { font-size: 15px; }
+:root[data-theme="troi"] .q-tabs { padding: 4px 10px 4px; }
+/* Kết quả: ghép mảnh Codex vẽ (ruy băng, khung mây, quầng sao, viên thưởng, dải mây) */
+:root[data-theme="troi"] .result-modal.win .res-title { background: url(../art/uikit/res_ribbon.webp) center / 100% 100% no-repeat !important; padding: 26px 150px 46px !important; color: #9a2a06; text-shadow: 0 2px 0 #fff6c8, 0 0 3px #fff; }
+:root[data-theme="troi"] .result-modal.win .res-title::before { display: none; }
+:root[data-theme="troi"] .result-modal.win .res-stars.full { width: 430px; height: 150px; background: url(../art/uikit/res_starglow.webp) center / contain no-repeat; margin-bottom: -40px; animation: gcxTier .6s both cubic-bezier(.2,1.6,.4,1); }
+:root[data-theme="troi"] .result-modal.win .res-stars.full span { visibility: hidden; }
+:root[data-theme="troi"] .result-modal.win .res-cond, :root[data-theme="troi"] .res6-mvp { border: 0 !important; border-image: none !important; background: url(../art/uikit/res_panel.webp) center / 100% 100% no-repeat !important; }
+:root[data-theme="troi"] .result-modal.win .res-cond { padding: 30px 46px 24px !important; margin-top: -30px; }
+:root[data-theme="troi"] .res6-mvp { padding: 26px 46px 22px !important; margin: -4px 0; }
+:root[data-theme="troi"] .result-modal.win .res-rew span { border: 0 !important; box-shadow: none !important; background: url(../art/uikit/res_pill.webp) center / 100% 100% no-repeat !important; padding: 10px 34px !important; }
+.res6-clouds { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 120px; object-fit: fill; pointer-events: none; z-index: 0; }
+:root[data-theme="troi"] .result-modal.win > *:not(.res6-clouds) { position: relative; z-index: 1; }
+:root[data-theme="troi"] .result-modal.win { padding-top: 0; gap: 2px; } :root[data-theme="troi"] .result-modal.win .res-btns { margin-bottom: 14px; }
+:root[data-theme="troi"] .result-modal.win .res-stars.full { height: 130px; }
+:root[data-theme="troi"] .q6-act { border: 0; border-image: none; background: url(../art/uikit/res_panel.webp) center / 100% 100% no-repeat; padding: 0; height: 92px; }
+:root[data-theme="troi"] .q6-act .q6-abar { left: 70px; right: 50px; top: 52px; } :root[data-theme="troi"] .q6-act .q6-pts { left: 32px; top: 44px; }
+:root[data-theme="troi"] .q6-act .q6-chest { top: 4px; margin-left: 0; } :root[data-theme="troi"] .q6-act .q6-chest:nth-of-type(1) { }
+/* đánh giá lần 2: bám mẫu hơn */
+:root[data-theme="troi"] #rNext { filter: none !important; background-image: url(../art/uikit/btn_yellow.webp) !important; color: #5a2a00 !important; text-shadow: 0 1px 0 #fff3b0 !important; }
+.res6-more { width: 34px; height: 34px; padding: 0; border-radius: 50%; font-size: 16px; }
+:root[data-theme="troi"] .result-modal .res-cond li { font-size: 21px !important; } :root[data-theme="troi"] .res6-mvp > div > b { font-size: 30px !important; } :root[data-theme="troi"] .res6-bar b { font-size: 24px !important; } :root[data-theme="troi"] .res6-bar small { font-size: 17px !important; }
+/* nhiệm vụ: chữ to, vừa 7 dòng */
+:root[data-theme="troi"] .q6-row { grid-template-columns: 44px minmax(0, 1fr) 70px 120px 120px; padding: 1px 16px; margin: 0 10px 3px; }
+.q6-ic { width: 42px; height: 42px; margin: -3px 0; }
+:root[data-theme="troi"] .q6-row .q-main b { font-size: 17px !important; line-height: 1.15; } :root[data-theme="troi"] .q6-row small { font-size: 15px; }
+:root[data-theme="troi"] .q6-row .rew { font-size: 19px !important; } :root[data-theme="troi"] .q6-row .rew .ic { width: 26px; height: 26px; }
+.q6-b { font-size: 17px; padding: 3px 0 8px; }
+:root[data-theme="troi"] .q6-act { height: 82px; margin: 0 40px 2px; } :root[data-theme="troi"] .q6-act .q6-chest img { width: 52px; height: 46px; }
+:root[data-theme="troi"] .q6-act .q6-abar { top: 50px; } :root[data-theme="troi"] .q6-act .q6-pts { top: 42px; }
+:root[data-theme="troi"] .q6 { overflow: hidden; } :root[data-theme="troi"] .q6 + .hint { display: none; }
+:root[data-theme="troi"] .q-tabs { padding: 2px 10px 2px !important; } :root[data-theme="troi"] .q-tabs .q-all { font-size: 15px !important; padding: 5px 18px 7px !important; }
+.q6-chest img { filter: drop-shadow(0 2px 2px rgba(0,0,0,.25)) !important; }
+.q6-chest.ready img { filter: drop-shadow(0 0 10px #ffd34d) brightness(1.1) !important; }
+.q6-chest.got img { filter: grayscale(1) brightness(.9) !important; opacity: .7; } .q6-chest.got::after { content: '✓'; position: absolute; top: 10px; left: 50%; transform: translateX(-50%); width: 24px; height: 24px; border-radius: 50%; background: linear-gradient(#5ae07a, #22a84a); color: #fff; font: 900 15px/24px sans-serif; border: 2px solid #fff; }
+:root[data-theme="troi"] .q6-row { margin-bottom: 2px; } :root[data-theme="troi"] .q6-act { height: 78px; }
