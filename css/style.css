@@ -1700,3 +1700,41 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 :root[data-theme="troi"] .btn.small { padding: 6px 18px 10px; min-height: 34px; }
 :root[data-theme="troi"] .btn.big { padding: 12px 48px 17px; }
 :root[data-theme="troi"] .lu-extra .btn.small { padding: 6px 16px 10px; min-height: 34px; font-size: 13px; }
+
+/* ===== HUD TRONG TRẬN — Mây Trời (29/11, chờ duyệt) ===== */
+:root[data-theme="troi"] .hud-top.hud2 { background: linear-gradient(180deg, rgba(80,170,255,.95), rgba(30,110,210,.85) 70%, rgba(30,110,210,0)); border: 0; box-shadow: none; height: 56px; padding-bottom: 6px; }
+:root[data-theme="troi"] .hud-top.hud2::after { content: ''; position: absolute; left: 0; right: 0; top: 48px; height: 3px; background: linear-gradient(90deg, transparent, #f4c64a 15%, #fff3b0 50%, #f4c64a 85%, transparent); }
+:root[data-theme="troi"] .h2-name { color: #fff; text-shadow: 0 1px 0 #0b4f9e, 0 0 4px rgba(0,40,100,.6); font-weight: 800; }
+:root[data-theme="troi"] .h2-name b { color: #fff3a0; }
+:root[data-theme="troi"] .hud-top.hud2 .h2-name .ht-wave { background: linear-gradient(#fff3a0, #f4b020); color: #6a3a00; border: 1.5px solid #fff; text-shadow: none; }
+:root[data-theme="troi"] .h2-ptrack { background: rgba(10,40,90,.55); border: 2px solid #f4c64a; box-shadow: inset 0 2px 3px rgba(0,0,0,.35), 0 0 0 1px #fff; }
+:root[data-theme="troi"] .h2-ptrack > i { background: linear-gradient(90deg, #9ff0ff, #fff3a0 60%, #ffd34d); box-shadow: 0 0 8px rgba(255,240,160,.8); }
+:root[data-theme="troi"] .h2-ptrack .pm { background: radial-gradient(circle at 35% 30%, #fff, #bfe3ff); border-color: #f4c64a; }
+:root[data-theme="troi"] .h2-ptrack .pm.boss { background: radial-gradient(circle at 35% 30%, #ffb0a0, #e0281a); border-color: #fff3a0; }
+:root[data-theme="troi"] .h2-prog em { color: #fff; text-shadow: 0 1px 0 #0b4f9e; }
+:root[data-theme="troi"] .hud-top.hud2 .h2-mini { color: #fff; text-shadow: 0 1px 0 #0b4f9e; }
+:root[data-theme="troi"] .h2-lv .bar { background: rgba(10,40,90,.55); border: 1.5px solid #f4c64a; }
+:root[data-theme="troi"] .ic-btn, :root[data-theme="troi"] .hud-round { border: 2.5px solid #f4c64a; background: radial-gradient(circle at 35% 28%, #ffffff, #8fd0ff 45%, #2a86e0); color: #fff;
+  box-shadow: 0 0 0 1.5px #fff, 0 3px 0 #0b4f9e, 0 4px 8px rgba(0,40,100,.35); text-shadow: 0 1px 0 #0b4f9e; }
+:root[data-theme="troi"] .ic-btn svg { filter: drop-shadow(0 1px 0 #0b4f9e); }
+:root[data-theme="troi"] .ic-btn small { color: #fff; text-shadow: 0 1px 0 #0b4f9e, 0 0 3px #0b4f9e; font-weight: 800; }
+:root[data-theme="troi"] .ic-btn.on { background: radial-gradient(circle at 35% 28%, #fffbe0, #ffd34d 55%, #f08a10); color: #6a3a00; text-shadow: none; box-shadow: 0 0 0 1.5px #fff, 0 0 14px #ffd34d, 0 3px 0 #a05a00; }
+:root[data-theme="troi"] .hud-round { color: #fff; font-size: 13px; }
+:root[data-theme="troi"] .team { background: linear-gradient(rgba(30,110,210,0), rgba(30,110,210,.55)); }
+:root[data-theme="troi"] .team .tm { background: linear-gradient(#cfeaff, #6fb8f5); box-shadow: 0 0 0 2.5px #f4c64a, 0 0 0 4px #fff, 0 4px 6px rgba(0,40,100,.4); }
+:root[data-theme="troi"] .team .tm.r-SSR { background: linear-gradient(#fff3c0, #f4b030); box-shadow: 0 0 0 2.5px #ffd34d, 0 0 0 4px #fff, 0 0 12px rgba(255,200,60,.8), 0 4px 6px rgba(0,40,100,.4); }
+:root[data-theme="troi"] .team .tm.r-SR { background: linear-gradient(#ecd8ff, #a87ae8); box-shadow: 0 0 0 2.5px #c08aff, 0 0 0 4px #fff, 0 0 10px rgba(180,120,255,.6), 0 4px 6px rgba(0,40,100,.4); }
+:root[data-theme="troi"] .tm-hp, :root[data-theme="troi"] .tm-mp { background: rgba(10,40,90,.6); border-color: rgba(255,255,255,.6); }
+:root[data-theme="troi"] .team .tm, :root[data-theme="troi"] .team .tm.r-SSR, :root[data-theme="troi"] .team .tm.r-SR { background: none; box-shadow: none; }
+:root[data-theme="troi"] .team { background: none; }
+/* 4 nút tròn: dùng khung tròn vẽ tay (btn_round) + nhãn dạng thẻ nhỏ */
+:root[data-theme="troi"] .hud-top .ic-btn { width: 46px; height: 46px; border: 0; border-radius: 0; background: url(../art/uikit/btn_round.webp) center / contain no-repeat; box-shadow: none; filter: drop-shadow(0 3px 3px rgba(0,40,100,.45)); }
+:root[data-theme="troi"] .hud-top .ic-btn svg { width: 22px; height: 22px; margin-top: -4px; color: #fff; filter: drop-shadow(0 0 1px #0b4f9e) drop-shadow(0 1px 0 #0b4f9e) drop-shadow(0 0 3px rgba(0,40,100,.8)); }
+:root[data-theme="troi"] .hud-top .ic-btn.sp { font: 900 17px/1 'Baloo 2', sans-serif; padding-bottom: 5px; }
+:root[data-theme="troi"] .hud-top .ic-btn small { bottom: -10px; padding: 0 6px; border-radius: 7px; background: linear-gradient(#2a86e0, #0b4f9e); border: 1px solid #f4c64a; font-size: 8.5px; line-height: 13px; }
+:root[data-theme="troi"] .hud-top .ic-btn.on { background-image: url(../art/uikit/btn_round.webp); filter: drop-shadow(0 0 6px #ffd34d) drop-shadow(0 0 2px #fff3a0) drop-shadow(0 3px 3px rgba(0,40,100,.45)) sepia(.6) saturate(2.4) hue-rotate(-12deg); }
+:root[data-theme="troi"] .hud-top .ic-btn:active { transform: translateY(2px) scale(.95); }
+:root[data-theme="troi"] .hud-top .ic-btn.on { filter: drop-shadow(0 0 3px #fff3a0) drop-shadow(0 0 8px #ffc21a) drop-shadow(0 3px 3px rgba(0,40,100,.45)) brightness(1.08); }
+:root[data-theme="troi"] .hud-top .ic-btn.on svg { color: #fff3a0; }
+:root[data-theme="troi"] .hud-top .ic-btn.on small { background: linear-gradient(#ffd34d, #e08a10); color: #5a2a00; text-shadow: none; }
+:root[data-theme="troi"] .hud-top .ic-btn small { font-size: 9.5px; padding: 0 7px; }
