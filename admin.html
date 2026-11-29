@@ -65,7 +65,7 @@ const DEF_SV = ['Nam Thiên Môn', 'Lăng Tiêu Điện', 'Dao Trì', 'Đâu Su�
 const DEF_NOTICE = [{ tab: 'Sự kiện', t: 'Lễ Hội Tân Thủ 7 ngày', d: 'Đăng nhập và làm nhiệm vụ mỗi ngày để nhận Ngọc, vàng, mảnh vạn năng. Đủ điểm ngày 7 nhận ngay một tướng SSR!' },
   { tab: 'Cập nhật', t: 'Thần Ma Đại Kiếp chính thức ra mắt', d: 'Chào mừng Chưởng Môn!' }, { tab: 'Bảo trì', t: 'Lịch bảo trì', d: 'Hiện không có lịch bảo trì.' }];
 let TAB = 'tong', CFG = {}, LB = [];
-const TABS = [['tong', 'Tổng quan'], ['sv', 'Máy chủ & Bảo trì'], ['tb', 'Thông báo'], ['nc', 'Người chơi'], ['gy', 'Góp ý']];
+const TABS = [['tong', 'Tổng quan'], ['sv', 'Máy chủ & Bảo trì'], ['tb', 'Thông báo'], ['nc', 'Người chơi'], ['nv', 'Nghi vấn'], ['ma', 'Mã quà'], ['th', 'Thư quà'], ['gy', 'Góp ý']];
 function drawTabs() { $('#tabs').innerHTML = TABS.map(([k, n]) => `<button class="${k === TAB ? 'on' : ''}" data-t="${k}">${n}</button>`).join(''); $('#tabs').querySelectorAll('[data-t]').forEach(b => b.onclick = () => { TAB = b.dataset.t; render(); }); }
 async function loadCfg() { const q = await db.collection('config').get(); CFG = {}; q.docs.forEach(d => CFG[d.id] = d.data()); }
 async function loadLb() { const q = await db.collection('lb').orderBy('power', 'desc').limit(500).get(); LB = q.docs.map(d => ({ id: d.id, ...d.data() })); }
@@ -78,6 +78,9 @@ async function render() {
     if (TAB === 'tb') return renderTb();
     if (TAB === 'nc') return renderNc();
     if (TAB === 'gy') return renderGy();
+    if (TAB === 'nv') return renderNv();
+    if (TAB === 'ma') return renderMa();
+    if (TAB === 'th') return renderTh();
   } catch (e) { app.innerHTML = `<div class="card bad">Lỗi: ${esc(e.message)}</div>`; }
 }
 async function renderTong() {
@@ -167,6 +170,53 @@ async function viewPlayer(id) {
       <p class="mute">Lưu lúc ${when(v.ts)}${s.tamper ? ' · <span class="bad">Bản lưu từng bị sửa tay (tamper=' + s.tamper + ')</span>' : ''}</p>
       <details><summary>Danh sách tướng</summary><pre>${esc(own.map(k => k + ' · cấp ' + (s.owned[k].lv || 1) + ' · ' + (s.owned[k].star || 1) + ' sao').join('\n'))}</pre></details></div>`;
   } catch (e) { box.innerHTML = `<div class="card bad">Lỗi: ${esc(e.message)}</div>`; }
+}
+// ---- phần thưởng: nhập dạng "ngoc=500, vang=20000, univ=10, heroes=ngokhong;nata"
+const RW = { ngoc: 'Ngọc', vang: 'Vàng', univ: 'Mảnh vạn năng', tt: 'Tinh Thiết', tk: 'Thể lực', lt: 'Linh Thảo', lq: 'Linh Quả', ttd: 'Tẩy Tuỷ Đan', pcd: 'Thăng Tiên Đan', petsh: 'Mảnh Linh Thú' };
+function parseRew(t) { const o = {}; for (const part of t.split(',')) { const [k, v] = part.split('=').map(x => (x || '').trim()); if (!k) continue; if (k === 'heroes') o.heroes = v.split(';').map(x => x.trim()).filter(Boolean); else if (RW[k] && +v > 0) o[k] = Math.floor(+v); } return o; }
+const rewStr = r => Object.keys(r || {}).map(k => k === 'heroes' ? 'Tướng: ' + r.heroes.join(', ') : (RW[k] || k) + ' ' + fmt(r[k])).join(' · ') || '—';
+const REW_HELP = `<p class="mute">Phần thưởng: <code>ngoc=500, vang=20000, univ=10, tt=50, heroes=ngokhong;nata</code>. Mã tài nguyên: ${Object.entries(RW).map(([k, v]) => `<code>${k}</code>=${v}`).join(', ')}.</p>`;
+async function renderNv() {
+  app.innerHTML = '<div class="mute">Đang tải...</div>';
+  const q = await db.collection('flags').orderBy('ts', 'desc').limit(200).get(); const L = q.docs.map(d => ({ id: d.id, ...d.data() }));
+  app.innerHTML = `<div class="card"><h2>Bản lưu nghi vấn (${L.length})</h2><p class="mute">Máy chủ tự đánh dấu khi tài nguyên/tiến độ tăng vượt mức hợp lý. "Đánh dấu": vẫn lưu nhưng bị loại khỏi bảng xếp hạng. "Từ chối": không lưu, trả lại bản cũ.</p>
+    <div class="tw"><table><tr><th>Người chơi</th><th>Mức</th><th>Lý do</th><th>Lần</th><th>Lúc</th><th></th></tr>
+    ${L.map(f => `<tr><td>${esc(f.name || '?')} · S${f.sv || 1}<div class="mute">${esc(f.id)}</div></td><td><span class="pill ${f.level === 'reject' ? 'bad' : ''}">${f.level === 'reject' ? 'Từ chối' : 'Đánh dấu'}</span></td><td>${esc((f.reasons || []).join('; '))}</td><td>${f.n || 1}</td><td>${when(f.ts)}</td>
+      <td><button data-v="${esc(f.id)}">Xem</button> <button class="danger" data-b="${esc(f.id)}">Khoá</button> <button data-x="${esc(f.id)}">Bỏ qua</button></td></tr>`).join('') || '<tr><td colspan="6" class="mute">Chưa có</td></tr>'}</table></div></div><div id="ncView"></div>`;
+  app.querySelectorAll('[data-v]').forEach(b => b.onclick = () => viewPlayer(b.dataset.v));
+  app.querySelectorAll('[data-x]').forEach(b => b.onclick = async () => { await db.collection('flags').doc(b.dataset.x).delete(); renderNv(); });
+  app.querySelectorAll('[data-b]').forEach(b => b.onclick = async () => { const id = b.dataset.b, msg = prompt('Lý do khoá:', 'Tài khoản vi phạm quy định (gian lận).'); if (msg == null) return;
+    await db.collection('bans').doc(id).set({ msg, ts: Date.now(), by: ADMIN }); await db.collection('lb').doc(id).delete().catch(() => {}); await db.collection('arena').doc(id).delete().catch(() => {}); toast('Đã khoá'); });
+}
+async function renderMa() {
+  app.innerHTML = '<div class="mute">Đang tải...</div>';
+  const q = await db.collection('codes').get(); const L = q.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => (b.ts || 0) - (a.ts || 0));
+  app.innerHTML = `<div class="card"><h2>Tạo mã quà</h2>
+      <div class="row"><input id="cC" placeholder="MÃ (4–20 chữ/số, VD: TANTHU2026)" style="text-transform:uppercase"><input id="cT" placeholder="Tên quà (người chơi thấy)"></div>
+      <div class="row"><input id="cR" style="flex:1;min-width:260px" placeholder="ngoc=500, vang=20000"></div>
+      <div class="row"><label>Số lượt tối đa <input id="cM" type="number" min="0" value="0" style="width:90px"></label><label>Hết hạn <input id="cE" type="date"></label><label>Chỉ máy chủ <input id="cS" type="number" min="0" value="0" style="width:70px"></label><button class="pri" id="cAdd">Tạo mã</button></div>
+      <p class="mute">Số lượt 0 = không giới hạn. Máy chủ 0 = mọi máy chủ. Mỗi người chơi chỉ nhận 1 lần.</p>${REW_HELP}</div>
+    <div class="card"><h2>Mã đã tạo</h2><div class="tw"><table><tr><th>Mã</th><th>Quà</th><th>Đã dùng</th><th>Hết hạn</th><th></th></tr>
+    ${L.map(c => `<tr><td><b>${esc(c.id)}</b> ${c.off ? '<span class="pill bad">Tắt</span>' : ''}<div class="mute">${esc(c.title || '')}${c.sv ? ' · S' + c.sv : ''}</div></td><td>${esc(rewStr(c.rew))}</td><td>${c.used || 0}${c.max ? '/' + c.max : ''}</td><td>${c.exp ? when(c.exp) : '—'}</td><td><button data-o="${esc(c.id)}">${c.off ? 'Bật' : 'Tắt'}</button></td></tr>`).join('') || '<tr><td colspan="5" class="mute">Chưa có mã</td></tr>'}</table></div></div>`;
+  $('#cAdd').onclick = async () => { const id = $('#cC').value.trim().toUpperCase(), rew = parseRew($('#cR').value); if (!/^[A-Z0-9]{4,20}$/.test(id)) { toast('Mã: 4–20 chữ/số, không dấu'); return; } if (!Object.keys(rew).length) { toast('Chưa nhập phần thưởng'); return; }
+    const e = $('#cE').value; try { const ref = db.collection('codes').doc(id); if ((await ref.get()).exists) { toast('Mã đã tồn tại'); return; }
+      await ref.set({ title: $('#cT').value.trim() || id, rew, max: +$('#cM').value || 0, exp: e ? new Date(e + 'T23:59:59').getTime() : 0, sv: +$('#cS').value || 0, used: 0, off: false, ts: Date.now() }); toast('Đã tạo mã ' + id); renderMa(); } catch (er) { toast('Lỗi: ' + er.message); } };
+  app.querySelectorAll('[data-o]').forEach(b => b.onclick = async () => { const c = L.find(x => x.id === b.dataset.o); await db.collection('codes').doc(c.id).update({ off: !c.off }); renderMa(); });
+}
+async function renderTh() {
+  app.innerHTML = '<div class="mute">Đang tải...</div>';
+  const q = await db.collection('mail').orderBy('ts', 'desc').limit(100).get(); const L = q.docs.map(d => ({ id: d.id, ...d.data() }));
+  app.innerHTML = `<div class="card"><h2>Gửi thư quà</h2>
+      <div class="row"><select id="mTo"><option value="all">Tất cả người chơi</option><option value="one">Một người chơi (nhập mã)</option></select><input id="mId" placeholder="Mã người chơi (xem ở tab Người chơi)" style="flex:1;min-width:220px"><label>Máy chủ <input id="mSv" type="number" min="0" value="0" style="width:70px"></label></div>
+      <div class="row"><input id="mT" placeholder="Tiêu đề thư" style="flex:1;min-width:220px"></div><textarea id="mB" rows="2" placeholder="Nội dung"></textarea>
+      <div class="row" style="margin-top:8px"><input id="mR" style="flex:1;min-width:260px" placeholder="ngoc=300, vang=50000"><label>Hết hạn <input id="mE" type="date"></label><button class="pri" id="mSend">Gửi thư</button></div>
+      <p class="mute">Gửi "Tất cả" + Máy chủ 0 = mọi máy chủ. Người chơi nhận trong Cài đặt → Hộp thư (cần đăng nhập Google).</p>${REW_HELP}</div>
+    <div class="card"><h2>Thư đã gửi</h2><div class="tw"><table><tr><th>Tiêu đề</th><th>Gửi tới</th><th>Quà</th><th>Lúc</th><th></th></tr>
+    ${L.map(m => `<tr><td><b>${esc(m.title)}</b><div class="mute">${esc(m.body || '')}</div></td><td>${m.to === 'all' ? 'Tất cả' + (m.sv ? ' · S' + m.sv : '') : esc(m.to)}</td><td>${esc(rewStr(m.rew))}</td><td>${when(m.ts)}</td><td><button class="danger" data-del="${m.id}">Thu hồi</button></td></tr>`).join('') || '<tr><td colspan="5" class="mute">Chưa gửi thư nào</td></tr>'}</table></div></div>`;
+  $('#mSend').onclick = async () => { const all = $('#mTo').value === 'all', to = all ? 'all' : $('#mId').value.trim(), rew = parseRew($('#mR').value), title = $('#mT').value.trim();
+    if (!all && !/^[A-Za-z0-9_]{6,60}$/.test(to)) { toast('Nhập mã người chơi'); return; } if (!title) { toast('Chưa có tiêu đề'); return; } if (!Object.keys(rew).length) { toast('Chưa nhập phần thưởng'); return; }
+    const e = $('#mE').value; try { await db.collection('mail').add({ to, sv: +$('#mSv').value || 0, title, body: $('#mB').value.trim(), rew, exp: e ? new Date(e + 'T23:59:59').getTime() : 0, ts: Date.now() }); toast('Đã gửi thư'); renderTh(); } catch (er) { toast('Lỗi: ' + er.message); } };
+  app.querySelectorAll('[data-del]').forEach(b => b.onclick = async () => { await db.collection('mail').doc(b.dataset.del).delete(); toast('Đã thu hồi'); renderTh(); });
 }
 async function renderGy() {
   app.innerHTML = '<div class="mute">Đang tải...</div>';
