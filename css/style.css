@@ -2442,3 +2442,16 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .mp6.v2 .mp-box .ch-box .cb b::before { font-size: 10px; }
 .mp6.v2 .mp-go { padding: 6px 0 10px; }
 .mp6.v2 .mp-box .ch-box > span { font-size: 13px; } .mp6.v2 .mp-box .ch-box .cb::before { width: 20px; height: 18px; }
+.mp6 > .topbar-menu { z-index: 9 !important; } .mp-area { pointer-events: none; } .mp-area .mp-n { pointer-events: auto; }
+/* nhãn 4 nút trên phải trong trận không bị viền cắt */
+:root[data-theme="troi"] .hud-top { overflow: visible !important; }
+:root[data-theme="troi"] .hud-top .ic-btn { width: 42px; height: 42px; margin-top: -4px; position: relative; z-index: 3; }
+:root[data-theme="troi"] .hud-top .ic-btn small { bottom: -6px; z-index: 4; font-size: 9px; }
+/* ===== Màn hình rộng (30/11): #ui rộng theo --W, né vùng an toàn iPhone ===== */
+:root { --W: 960px; --sa-l: env(safe-area-inset-left, 0px); --sa-r: env(safe-area-inset-right, 0px); --sal: 0px; --sar: 0px; }
+#ui { width: var(--W); }
+/* né vùng "đảo"/bo góc iPhone khi xoay ngang */
+.topbar-menu.tb4, .hud-top { padding-left: calc(var(--sal) + 0px) !important; padding-right: calc(var(--sar) + 8px) !important; }
+.home4 .h4-prof, .home4 .h4-track, .home4 > .h4-side, .home4 .h4-set { margin-left: var(--sal); }
+.home4 > .resbar, .home4 .h4-nav, .home4 .h4-cards { margin-right: var(--sar); }
+.mp-pan, .lu6 .lu5-side, .lu6-side { margin-right: var(--sar); }
