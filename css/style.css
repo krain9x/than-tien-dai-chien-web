@@ -2617,3 +2617,13 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 :root[data-theme="troi"] .team.tc7 .tm.ready.cap::after { top: -62px !important; }
 :root[data-theme="troi"] .team.tc7 .tm.ready .tc-rdy { -webkit-text-stroke: 0 !important; color: #fff6b0 !important; font-size: 20px !important;
   text-shadow: 2px 0 0 #b02a00, -2px 0 0 #b02a00, 0 2px 0 #b02a00, 0 -2px 0 #b02a00, 2px 2px 0 #b02a00, -2px -2px 0 #b02a00, 2px -2px 0 #b02a00, -2px 2px 0 #b02a00, 0 4px 0 #5a1000, 0 0 12px #ffb020, 0 0 22px #ff7a00 !important; }
+/* quét tương phản 30/11 — giao diện sáng */
+:root[data-theme="troi"] .hd5-tip p { color: #4a3a20 !important; } :root[data-theme="troi"] .hd5-tip i { color: #8a6a30 !important; }
+:root[data-theme="troi"] .cp6 .evo-from { color: #b04a00; font-size: 14px; }
+:root[data-theme="troi"]:not([data-night]) .hd5-panel p, :root[data-theme="troi"]:not([data-night]) .hd5-panel .hs p, :root[data-theme="troi"]:not([data-night]) .hd5 .hd-body p { color: #4a3a20 !important; }
+:root[data-theme="troi"]:not([data-night]) .set-modal .bf span { color: #5a4a30 !important; }
+:root[data-theme="troi"]:not([data-night]) .mp-mode button.lock { color: #6a6a80 !important; }
+:root[data-theme="troi"]:not([data-night]) .hd5 i { color: #8a6a30; }
+/* icon công pháp đã học (góc trái trong trận): ảnh vừa ô */
+.cpo { overflow: hidden; background: #fff; } .cpo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+:root[data-theme="troi"] .cp-owned { top: 56px; left: calc(10px + var(--sal)); gap: 5px; } :root[data-theme="troi"] .cpo { width: 30px; height: 30px; border: 2px solid #e8c060; border-radius: 50%; box-shadow: 0 0 0 1.5px #fff, 0 2px 4px rgba(0,0,0,.3); }

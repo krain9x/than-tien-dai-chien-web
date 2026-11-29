@@ -1,5 +1,7 @@
 /* SINH TỰ ĐỘNG bởi tools/make_night_css.py — đừng sửa tay. Giao diện ĐÊM THIÊN CUNG. */
 :root[data-theme="troi"][data-night] body { background-color:#4e5c8a }
+:root[data-theme="troi"][data-night] .btn { background: url(../art/uikit/btn_sky.webp) center / 100% 100% no-repeat }
+:root[data-theme="troi"][data-night] .btn.gold { background-image: url(../art/uikit/btn_gold.webp) }
 :root[data-theme="troi"][data-night] .modal { background: radial-gradient(circle at 50% 40%, rgba(40,90,160,0.55), rgba(10,30,70,0.82)) }
 :root[data-theme="troi"][data-night] .xfer,
 :root[data-theme="troi"][data-night] .nt-box,
@@ -8,10 +10,9 @@
 :root[data-theme="troi"][data-night] .xfer h3,
 :root[data-theme="troi"][data-night] .nt-box h3,
 :root[data-theme="troi"][data-night] .sv-box h3,
-:root[data-theme="troi"][data-night] .cr-box h3 { color: #ffffff }
+:root[data-theme="troi"][data-night] .cr-box h3 { background: url(../art/uikit/panel_title.webp) center / 100% 100% no-repeat }
 :root[data-theme="troi"][data-night] .panel-screen { background: linear-gradient(180deg, rgba(80,93,138,0.92), rgba(91,98,138,0.96)), url(../art/uikit/night_bg.webp) center / cover;color: #f2eeff }
-:root[data-theme="troi"][data-night] .topbar-menu { box-shadow: 0 3px 8px rgba(10,50,110,0.35) }
-:root[data-theme="troi"][data-night] .topbar-menu h2 { color: #ffffff;text-shadow: 0 2px 0 #0b4f9e, 0 0 8px rgba(0,0,0,0.55) }
+:root[data-theme="troi"][data-night] .topbar-menu { background: linear-gradient(180deg, #4fb0ff, #1f78d6);box-shadow: 0 3px 8px rgba(10,50,110,0.35) }
 :root[data-theme="troi"][data-night] .resbar span,
 :root[data-theme="troi"][data-night] .home4 > .resbar span,
 :root[data-theme="troi"][data-night] .tb4 .resbar span { background: url(../art/uikit/night/pill.webp) center / 100% 100% no-repeat;color: #ffffff;text-shadow: 0 1px 2px #000000 }
@@ -23,37 +24,51 @@
 :root[data-theme="troi"][data-night] .sv-tabs button.on { color: #ffffff }
 :root[data-theme="troi"][data-night] .vc-q,
 :root[data-theme="troi"][data-night] .nt-i { background-color:rgba(75,78,121,0.75) }
-:root[data-theme="troi"][data-night] .topbar-menu.tb4 { box-shadow: 0 3px 0 #f4c64a, 0 6px 12px rgba(10,50,110,0.30) }
+:root[data-theme="troi"][data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(90,180,255,.96), rgba(31,120,214,.94));box-shadow: 0 3px 0 #f4c64a, 0 6px 12px rgba(10,50,110,0.30);color:#3a2000 }
 :root[data-theme="troi"][data-night] .screen.panel-screen,
 :root[data-theme="troi"][data-night] .vc-screen { background: linear-gradient(180deg, rgba(81,94,138,0.86), rgba(92,98,138,0.94)), url(../art/uikit/night_bg.webp) center / cover no-repeat;color: #f2eeff }
+:root[data-theme="troi"][data-night] .tm-head { background: linear-gradient(135deg, rgba(40,120,210,.92), rgba(20,80,170,.92)) }
 :root[data-theme="troi"][data-night] .chap-tabs .btn { background: url(../art/uikit/night/tab_off.webp) center / 100% 100% no-repeat !important;color: #c8d0f0 }
 :root[data-theme="troi"][data-night] .chap-tabs .btn.gold { color: #ffffff }
 :root[data-theme="troi"][data-night] .h4-main,
 :root[data-theme="troi"][data-night] .h4-c { box-shadow: 0 0 0 2px #3a3f88, 0 6px 14px rgba(20,70,140,0.35) }
+:root[data-theme="troi"][data-night] .h4-track,
+:root[data-theme="troi"][data-night] .h4-who { background: linear-gradient(90deg, rgba(20,80,170,.85), rgba(40,130,220,.6)) }
 :root[data-theme="troi"][data-night] .hud-top.hud2 { background: linear-gradient(180deg, rgba(80,170,255,0.95), rgba(30,110,210,0.85) 70%, rgba(30,110,210,0.00)) }
+:root[data-theme="troi"][data-night] .hud-top.hud2::after { background: linear-gradient(90deg, transparent, #f4c64a 15%, #fff3b0 50%, #f4c64a 85%, transparent);color:#3a2000 }
 :root[data-theme="troi"][data-night] .h2-name { color: #ffffff;text-shadow: 0 1px 0 #0b4f9e, 0 0 4px rgba(0,40,100,0.60) }
-:root[data-theme="troi"][data-night] .hud-top.hud2 .h2-name .ht-wave { border: 1.5px solid #4a509a }
-:root[data-theme="troi"][data-night] .h2-ptrack { box-shadow: inset 0 2px 3px rgba(0,0,0,0.35), 0 0 0 1px #3a3f88 }
-:root[data-theme="troi"][data-night] .h2-ptrack > i { box-shadow: 0 0 8px rgba(255,240,160,0.80) }
+:root[data-theme="troi"][data-night] .hud-top.hud2 .h2-name .ht-wave { background: linear-gradient(#fff3a0, #f4b020);border: 1.5px solid #4a509a }
+:root[data-theme="troi"][data-night] .h2-ptrack { background: rgba(10,40,90,.55);box-shadow: inset 0 2px 3px rgba(0,0,0,0.35), 0 0 0 1px #3a3f88;color:#3a2000 }
+:root[data-theme="troi"][data-night] .h2-ptrack > i { background: linear-gradient(90deg, #9ff0ff, #fff3a0 60%, #ffd34d);box-shadow: 0 0 8px rgba(255,240,160,0.80);color:#3a2000 }
+:root[data-theme="troi"][data-night] .h2-ptrack .pm { background: radial-gradient(circle at 35% 30%, #fff, #bfe3ff);color:#3a2000 }
+:root[data-theme="troi"][data-night] .h2-ptrack .pm.boss { background: radial-gradient(circle at 35% 30%, #ffb0a0, #e0281a);color:#3a2000 }
 :root[data-theme="troi"][data-night] .h2-prog em { color: #ffffff }
 :root[data-theme="troi"][data-night] .hud-top.hud2 .h2-mini { color: #ffffff }
+:root[data-theme="troi"][data-night] .h2-lv .bar { background: rgba(10,40,90,.55);color:#3a2000 }
 :root[data-theme="troi"][data-night] .ic-btn,
-:root[data-theme="troi"][data-night] .hud-round { box-shadow: 0 0 0 1.5px #3a3f88, 0 3px 0 #0b4f9e, 0 4px 8px rgba(0,40,100,0.35) }
+:root[data-theme="troi"][data-night] .hud-round { background: radial-gradient(circle at 35% 28%, #ffffff, #8fd0ff 45%, #2a86e0);box-shadow: 0 0 0 1.5px #3a3f88, 0 3px 0 #0b4f9e, 0 4px 8px rgba(0,40,100,0.35) }
 :root[data-theme="troi"][data-night] .ic-btn small { color: #ffffff }
-:root[data-theme="troi"][data-night] .ic-btn.on { box-shadow: 0 0 0 1.5px #3a3f88, 0 0 14px #ffd34d, 0 3px 0 #a05a00 }
+:root[data-theme="troi"][data-night] .ic-btn.on { background: radial-gradient(circle at 35% 28%, #fffbe0, #ffd34d 55%, #f08a10);box-shadow: 0 0 0 1.5px #3a3f88, 0 0 14px #ffd34d, 0 3px 0 #a05a00 }
 :root[data-theme="troi"][data-night] .hud-round { color: #ffffff }
 :root[data-theme="troi"][data-night] .team { background: linear-gradient(rgba(30,110,210,0.00), rgba(30,110,210,0.55)) }
-:root[data-theme="troi"][data-night] .team .tm { box-shadow: 0 0 0 2.5px #f4c64a, 0 0 0 4px #3a3f88, 0 4px 6px rgba(0,40,100,0.40) }
-:root[data-theme="troi"][data-night] .team .tm.r-SSR { box-shadow: 0 0 0 2.5px #ffd34d, 0 0 0 4px #3a3f88, 0 0 12px rgba(255,200,60,0.80), 0 4px 6px rgba(0,40,100,0.40) }
+:root[data-theme="troi"][data-night] .team .tm { background: linear-gradient(#cfeaff, #6fb8f5);box-shadow: 0 0 0 2.5px #f4c64a, 0 0 0 4px #3a3f88, 0 4px 6px rgba(0,40,100,0.40);color:#3a2000 }
+:root[data-theme="troi"][data-night] .team .tm.r-SSR { background: linear-gradient(#fff3c0, #f4b030);box-shadow: 0 0 0 2.5px #ffd34d, 0 0 0 4px #3a3f88, 0 0 12px rgba(255,200,60,0.80), 0 4px 6px rgba(0,40,100,0.40);color:#3a2000 }
 :root[data-theme="troi"][data-night] .team .tm.r-SR { background: linear-gradient(#5c598a, #a87ae8);box-shadow: 0 0 0 2.5px #c08aff, 0 0 0 4px #3a3f88, 0 0 10px rgba(180,120,255,0.60), 0 4px 6px rgba(0,40,100,0.40) }
 :root[data-theme="troi"][data-night] .tm-hp,
 :root[data-theme="troi"][data-night] .tm-mp { background-color:rgba(10,40,90,0.60);border-color: rgba(74,80,154,0.60) }
+:root[data-theme="troi"][data-night] .hud-top .ic-btn { background: url(../art/uikit/btn_round.webp) center / contain no-repeat }
 :root[data-theme="troi"][data-night] .hud-top .ic-btn svg { color: #ffffff }
+:root[data-theme="troi"][data-night] .hud-top .ic-btn small { background: linear-gradient(#2a86e0, #0b4f9e);color:#3a2000 }
+:root[data-theme="troi"][data-night] .hud-top .ic-btn.on { background-image: url(../art/uikit/btn_round.webp);color:#3a2000 }
+:root[data-theme="troi"][data-night] .hud-top .ic-btn.on small { background: linear-gradient(#ffd34d, #e08a10) }
 :root[data-night] .gc2 { color: #ffffff }
 :root[data-night] .gc2::after { background: linear-gradient(90deg, rgba(10,30,80,0.55) 0, rgba(10,30,80,0.00) 22%, rgba(10,30,80,0.00) 55%, rgba(10,30,80,0.70) 100%), linear-gradient(0deg, rgba(10,30,80,0.60), transparent 30%) }
 :root[data-night] .gc2-tab { background-color:rgba(10,40,90,0.55);box-shadow: 0 0 0 2px rgba(244,198,74,0.50);color: #ffffff }
-:root[data-night] .gc2-tab.on { box-shadow: 0 0 0 2.5px #f4c64a, 0 0 0 4px #3a3f88, 0 0 14px rgba(255,220,120,0.80) }
+:root[data-night] .gc2-tab.on { background: linear-gradient(#5ab8ff, #1f78d6);box-shadow: 0 0 0 2.5px #f4c64a, 0 0 0 4px #3a3f88, 0 0 14px rgba(255,220,120,0.80);color:#3a2000 }
 :root[data-night] .gc2-info { text-shadow: 0 2px 3px rgba(0,0,0,0.60) }
+:root[data-night] .gc2-title { background: url(../art/uikit/panel_title.webp) center / 100% 100% no-repeat }
+:root[data-night] .gc2-pbar { background: rgba(10,30,80,.6);color:#3a2000 }
+:root[data-night] .gc2-pbar i { background: linear-gradient(90deg, #ffd34d, #ff7a3a);color:#3a2000 }
 :root[data-night] .gc2-mini .dot { border: 1.5px solid #4a509a }
 :root[data-night] .gc2-b10 em { color: #ffffff;border: 1.5px solid #4a509a }
 :root[data-night] .gc2-free { color: #ffffff;text-shadow: 0 1px 2px #000000 }
@@ -61,28 +76,34 @@
 :root[data-night] .gc2-grp > small { color: #ffffff }
 :root[data-night] .gc2-tab .dot { border: 1.5px solid #4a509a }
 :root[data-night] .gc2-tab.t-than { background: linear-gradient(135deg, rgba(120,20,60,0.75), rgba(60,10,80,0.75));box-shadow: 0 0 0 2px rgba(255,120,200,0.60) }
-:root[data-night] .gc2-tab.t-than.on { box-shadow: 0 0 0 2.5px #ffd34d, 0 0 0 4px #3a3f88, 0 0 16px rgba(255,90,200,0.90) }
+:root[data-night] .gc2-tab.t-than.on { background: linear-gradient(135deg, #ff5a8a, #9a2ad8);box-shadow: 0 0 0 2.5px #ffd34d, 0 0 0 4px #3a3f88, 0 0 16px rgba(255,90,200,0.90);color:#3a2000 }
 :root[data-night] .gc2-title::after { background: linear-gradient(100deg, transparent, rgba(75,78,121,0.75), transparent) }
+:root[data-night] .gc2-type { background: rgba(10,40,90,.6);color:#3a2000 }
+:root[data-night] .gc2-up { background: linear-gradient(#ff5a5a, #d01a3a) }
 :root[data-night] .gc2-feat b { text-shadow: 0 0 12px var(--aura), 0 2px 2px rgba(0,0,0,0.60) }
 :root[data-night] .gc2-btns .btn::after { background: linear-gradient(100deg, transparent, rgba(75,78,121,0.60), transparent) }
 :root[data-night] .gc2-feat b { color: #ffffff;text-shadow: 0 0 2px var(--aura), 0 0 10px var(--aura), 0 2px 0 rgba(0,0,0,0.70), 0 0 3px #000000 }
 :root[data-night] .gc2-info { background: linear-gradient(90deg, transparent, rgba(10,30,80,0.45) 25%) }
 :root[data-night] .lu5-stage { background: radial-gradient(ellipse at 50% 92%, rgba(75,78,121,0.85), rgba(75,78,121,0.00) 60%), linear-gradient(180deg, rgba(120,190,255,0.25), rgba(75,78,121,0.00)) }
+:root[data-night] .lu5-power { background: linear-gradient(90deg, rgba(20,80,170,.9), rgba(40,130,220,.7)) }
 :root[data-night] .lu5-ped { background: radial-gradient(ellipse, #4b4e79 0, #59618a 45%, rgba(72,88,138,0.60) 70%, transparent 72%);box-shadow: 0 0 0 2px rgba(244,198,74,0.80), 0 6px 10px rgba(20,70,140,0.25) }
 :root[data-night] .lu5-slot.cap0 .lu5-ped { box-shadow: 0 0 0 2.5px #ffd34d, 0 0 16px rgba(255,210,80,0.90), 0 6px 10px rgba(20,70,140,0.25) }
+:root[data-night] .lu5-tag { background: linear-gradient(90deg, rgba(20,80,170,.92), rgba(40,130,220,.92)) }
 :root[data-night] .lu5-slot.empty .lu5-ped { background: radial-gradient(ellipse, rgba(75,78,121,0.60), rgba(75,78,121,0.00) 70%);box-shadow: 0 0 0 2px rgba(58,63,136,0.90) }
 :root[data-night] .lu5-plus { color: #ffffff }
 :root[data-night] .lu5-mini { border: 2px solid #4a509a;color: #ffffff }
+:root[data-night] .lu5-mini.cap { background: radial-gradient(circle at 35% 30%, #fff3a0, #e8a020) }
 :root[data-night] .lu5-slot:not(.empty) .lu5-ped { box-shadow: 0 0 0 2.5px var(--pc), 0 0 14px var(--pc), 0 6px 10px rgba(20,70,140,0.25) }
 :root[data-night] .lu5-slot.cap0:not(.empty) .lu5-ped { box-shadow: 0 0 0 2.5px var(--pc), 0 0 0 4.5px #ffd34d, 0 0 20px #ffd34d, 0 6px 10px rgba(20,70,140,0.25) }
 :root[data-night] .lu5-if { border: 2px solid #4a509a;background-color:rgba(75,78,121,0.85) }
-:root[data-night] .lu5-if.on { box-shadow: 0 0 8px rgba(255,200,60,0.80) }
+:root[data-night] .lu5-if.on { background: linear-gradient(#ffe58a, #f4b020);box-shadow: 0 0 8px rgba(255,200,60,0.80);color:#3a2000 }
+:root[data-night] .lu5-syn { background: rgba(255,255,255,.75);color:#3a2000 }
 :root[data-night] .lu5-cap { color: #ffffff }
 :root[data-night] .lu5-sh { color: #f2eeff }
 :root[data-night] .lu5-fc { background-color:#5c628a }
 :root[data-night] .lu5-fc b { color: #f2eeff }
 :root[data-night] .lu5-fc small { color: #c8d0f0 }
-:root[data-night] .lu5-fc.on { box-shadow: 0 0 8px rgba(255,200,60,0.70) }
+:root[data-night] .lu5-fc.on { background: linear-gradient(#fff8d8, #ffe08a);box-shadow: 0 0 8px rgba(255,200,60,0.70);color:#3a2000 }
 :root[data-night] .lu5-fc em { color: #ffffff }
 :root[data-night] .lu5-cnts div { background-color:#5c628a }
 :root[data-night] .lu5-cnts div.on { background: linear-gradient(#5b598a, #514a8a) }
@@ -107,6 +128,7 @@
 :root[data-night] .lu6-fc.on { box-shadow: 0 0 10px rgba(255,200,60,0.80) }
 :root[data-night] .lu6-more { color: #c8d0f0 }
 :root[data-night] .lu6-tabs button { background-color:rgba(98,100,135,0.90);color: #f2eeff }
+:root[data-night] .lu6-tabs button.on { background: linear-gradient(#fff3a0, #f4c64a);color:#3a2000 }
 :root[data-night] .lu6-tabs .lu6-flt.on { background: linear-gradient(#4e5c8a, #6ab4ff);color: #ffffff }
 :root[data-night] .lu6-tabs .lu-cnt { color: #f2eeff }
 :root[data-night] .lu6-card { background-color:#4b4e79;box-shadow: 0 0 0 1.5px #3a3f88, 0 3px 5px rgba(60,40,0,0.25) }
@@ -117,12 +139,14 @@
 :root[data-night] .lu6-card.in { box-shadow: 0 0 0 2px #3a3f88, 0 0 10px rgba(40,200,90,0.70) }
 :root[data-night] .lu6-setm .lu6-set { border-bottom: 1px solid rgba(60,100,160,0.20) }
 :root[data-night] .lu6-ifs button { border: 2px solid #4a509a;background-color:#4b4e79 }
+:root[data-night] .lu6-ifs button.on { background: linear-gradient(#fff8d8, #ffe08a);color:#3a2000 }
 :root[data-night] .lu6-bg::after { background: linear-gradient(180deg, rgba(81,93,138,0.35), rgba(89,96,138,0.60) 55%, rgba(92,98,138,0.90)) }
+:root[data-night] .lu6-name.cap { background: linear-gradient(#fff3a0, #f4c64a);color:#3a2000 }
 :root[data-night] .hr6-side { background: linear-gradient(#626487, #5e5e7b);box-shadow: 0 0 0 2px #3a3f88, 0 6px 12px rgba(60,40,0,0.20) }
 :root[data-night] .hr6-rb { background-color:#626488;color: #f2eeff }
-:root[data-night] .hr6-rb.on { box-shadow: 0 2px 4px rgba(180,120,0,0.35) }
+:root[data-night] .hr6-rb.on { background: linear-gradient(#fff3a0, #f4c64a);box-shadow: 0 2px 4px rgba(180,120,0,0.35);color:#3a2000 }
 :root[data-night] .hr6-ib { background-color:#4b4e79 }
-:root[data-night] .hr6-ib.on { box-shadow: 0 0 6px rgba(255,200,60,0.80) }
+:root[data-night] .hr6-ib.on { background: linear-gradient(#fff8d8, #ffe08a);box-shadow: 0 0 6px rgba(255,200,60,0.80);color:#3a2000 }
 :root[data-night] .hr6-sort { background-color:#626487;color: #f2eeff }
 :root[data-night] .hr6-cnt { background-color:rgba(98,100,135,0.90);color: #f2eeff }
 :root[data-night] .hr6-card .hr6-el { background-color:rgba(75,78,121,0.85) }
@@ -136,7 +160,6 @@
 :root[data-night] .hr6-card .hr6-st i { color: rgba(255,255,255,0.75) }
 :root[data-theme="troi"][data-night] .hd5 { background: url(../art/uikit/night_bg.webp) center 30% / cover;color: #f2eeff }
 :root[data-theme="troi"][data-night] .hd5-shade { background: linear-gradient(180deg, rgba(84,95,138,0.35), rgba(89,96,138,0.65)) }
-:root[data-theme="troi"][data-night] .hd5-nm h2 { color: #f2eeff;text-shadow: 0 2px 0 rgba(0,0,0,0.55), 0 0 8px rgba(0,0,0,0.55) }
 :root[data-theme="troi"][data-night] .hd5-nm small { color: #c8d0f0 }
 :root[data-theme="troi"][data-night] .hd5-pw { background: linear-gradient(#626487, #5e5d77);box-shadow: 0 2px 4px rgba(60,40,0,0.20) }
 :root[data-theme="troi"][data-night] .hd5-pw small { color: #f2eeff }
@@ -146,6 +169,7 @@
 :root[data-theme="troi"][data-night] .hd5-roster button.on { box-shadow: 0 0 0 2px #3a3f88, 0 0 10px #ffb43a }
 :root[data-theme="troi"][data-night] .hd5-panel { background: linear-gradient(#626487, #5f5f7d) !important;box-shadow: 0 0 0 2px #3a3f88, 0 8px 16px rgba(60,40,0,0.25) !important;color: #f2eeff !important }
 :root[data-theme="troi"][data-night] .hd5-tabs button { background-color:#626488 !important;color: #f2eeff !important }
+:root[data-theme="troi"][data-night] .hd5-tabs button.on { background: linear-gradient(#fff3a0, #f4c64a) !important }
 :root[data-theme="troi"][data-night] .hd-stats > div { background-color:#626488;box-shadow: inset 0 -2px 0 rgba(200,160,60,0.15) }
 :root[data-theme="troi"][data-night] .hd-stats span { color: #c8d0f0 }
 :root[data-theme="troi"][data-night] .hd-stats b { color: #f2eeff }
@@ -165,7 +189,6 @@
 :root[data-theme="troi"][data-night] .hd5-panel .pot-r.on { background: linear-gradient(#62627e, #625e70);color: #f2eeff }
 :root[data-theme="troi"][data-night] .hd5-panel .pot-r.on b { color: #c8d0f0 }
 :root[data-theme="troi"][data-night] .hd5-stage::before { background: radial-gradient(circle, #1a1430 0, #1a1430 52%, rgba(26,20,48,0.85) 62%, rgba(26,20,48,0.00) 71%);box-shadow: 0 0 0 3px rgba(244,198,74,0.00) }
-:root[data-theme="troi"][data-night] .hd5-ski small { color: #f2eeff;text-shadow: 0 1px 0 rgba(0,0,0,0.55), 0 0 3px rgba(0,0,0,0.55) }
 :root[data-theme="troi"][data-night] .hd5-tip { background: linear-gradient(#626487, #5f5f7d);color: #f2eeff }
 :root[data-theme="troi"][data-night] .hd5-tip i { color: #c8d0f0 }
 :root[data-theme="troi"][data-night] .hd5-tip b { color: #f2eeff }
@@ -185,7 +208,9 @@
 :root[data-theme="troi"][data-night] .q6-row .q-main b { color: #f2eeff }
 :root[data-theme="troi"][data-night] .q6-row small { color: #f2eeff }
 :root[data-theme="troi"][data-night] .q6-row .bar { background-color:#5d5c77 }
+:root[data-theme="troi"][data-night] .q6-row .bar i { background: linear-gradient(90deg, #ffd34d, #f0a020);color:#3a2000 }
 :root[data-theme="troi"][data-night] .q6-row .rew { color: #f2eeff }
+:root[data-night] .q6-b { background: url(../art/uikit/btn_sky.webp) center / 100% 100% no-repeat }
 :root[data-night] .q6-b.got { text-shadow: 0 1px 0 #555555 }
 :root[data-theme="troi"][data-night] .vc-q,
 :root[data-theme="troi"][data-night] .eq-row,
@@ -197,6 +222,7 @@
 :root[data-theme="troi"][data-night] .eq-row b { color: #f2eeff !important }
 :root[data-theme="troi"][data-night] .vc-q small { color: #f2eeff !important }
 :root[data-theme="troi"][data-night] .result-modal { background: radial-gradient(circle at 50% 35%, rgba(40,90,170,0.55), rgba(8,20,50,0.85)) }
+:root[data-theme="troi"][data-night] .result-modal .res-title { background: url(../art/uikit/panel_title.webp) center / 100% 100% no-repeat }
 :root[data-theme="troi"][data-night] .result-modal .res-cond,
 :root[data-theme="troi"][data-night] .result-modal .res-stat,
 :root[data-theme="troi"][data-night] .result-modal .res-rew { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 6px 12px rgba(0,0,0,0.30);color: #f2eeff }
@@ -205,43 +231,52 @@
 :root[data-theme="troi"][data-night] .result-modal .rs-row b { color: #f2eeff }
 :root[data-theme="troi"][data-night] .result-modal .rs-row.mvp { background: linear-gradient(90deg, rgba(255,210,80,0.35), transparent) }
 :root[data-theme="troi"][data-night] .q-tabs button[data-qt] { background-color:#626488 !important;color: #f2eeff !important }
+:root[data-theme="troi"][data-night] .q-tabs button[data-qt].on { background: linear-gradient(#fff3a0, #f4c64a) !important }
 :root[data-theme="troi"][data-night] .q-tabs .q-all { background-color:#484a73 !important }
+:root[data-theme="troi"][data-night] .q-tabs .q-all.on { background: linear-gradient(#fff3a0, #f4c64a) !important }
 :root[data-theme="troi"][data-night] .result-modal .res-cond li { background-color:#4b4e79 }
 :root[data-theme="troi"][data-night] .result-modal .res-cond li::before { color: #ffffff }
+:root[data-theme="troi"][data-night] .result-modal .res-cond li.on::before { background: linear-gradient(#5ae07a, #22a84a);color:#3a2000 }
 :root[data-night] .res6-mvp { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 6px 12px rgba(0,0,0,0.30) }
+:root[data-night] .res6-pic em { background: linear-gradient(#ff7a5a, #d0201a) }
 :root[data-night] .res6-mvp > div > b { color: #f2eeff }
 :root[data-night] .res6-bar small { background-color:#5e5b72;color: #f2eeff }
 :root[data-night] .res6-bar i { background-color:#5d5c77 }
 :root[data-night] .res6-bar b { color: #f2eeff }
 :root[data-night] .res6-more { background-color:#4b4e79;color: #c8d0f0 }
-:root[data-theme="troi"][data-night] .result-modal.win .res-title { color: #f2eeff;text-shadow: 0 2px 0 rgba(0,0,0,0.55), 0 0 2px rgba(0,0,0,0.55) }
+:root[data-theme="troi"][data-night] .result-modal.win .res-title::before { background: url(../art/uikit/panel_title.webp) center / 100% 100% no-repeat }
 :root[data-theme="troi"][data-night] .result-modal.win .res-rew span { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 4px 8px rgba(0,0,0,0.25) }
 :root[data-night] .q6-abar { background-color:#5d5c77;box-shadow: 0 0 0 1.5px #3a3f88 }
-:root[data-night] .q6-pts { border: 2px solid #4a509a }
+:root[data-night] .q6-pts { background: linear-gradient(#5ab8ff, #1f78d6);border: 2px solid #4a509a }
 :root[data-night] .q6-chest span { background-color:#626487;color: #f2eeff }
-:root[data-theme="troi"][data-night] .result-modal.win .res-title { color: #c8d0f0;text-shadow: 0 3px 0 rgba(0,0,0,0.55), 0 0 3px rgba(0,0,0,0.55) }
+:root[data-theme="troi"][data-night] #rNext { background-image: url(../art/uikit/btn_sky.webp);color:#3a2000 }
 :root[data-theme="troi"][data-night] .result-modal.win .res-cond { border-image: url(../art/uikit/night/panel.webp) 120 fill / 30px stretch !important }
 :root[data-theme="troi"][data-night] .result-modal .res-cond li { color: #f2eeff !important }
 :root[data-theme="troi"][data-night] .res6-mvp { border-image: url(../art/uikit/night/panel.webp) 120 fill / 32px stretch !important }
 :root[data-theme="troi"][data-night] .q6-act { border-image: url(../art/uikit/night/panel.webp) 120 fill / 28px stretch }
-:root[data-theme="troi"][data-night] .result-modal.win .res-title { color: #c8d0f0;text-shadow: 0 2px 0 rgba(0,0,0,0.55), 0 0 3px rgba(0,0,0,0.55) }
+:root[data-theme="troi"][data-night] .result-modal.win .res-title { background: url(../art/uikit/res_ribbon.webp) center / 100% 100% no-repeat !important }
 :root[data-theme="troi"][data-night] .result-modal.win .res-cond,
 :root[data-theme="troi"][data-night] .res6-mvp { background: url(../art/uikit/night/res_panel.webp) center / 100% 100% no-repeat !important }
 :root[data-theme="troi"][data-night] .result-modal.win .res-rew span { background: url(../art/uikit/night/res_pill.webp) center / 100% 100% no-repeat !important }
 :root[data-theme="troi"][data-night] .q6-act { background: url(../art/uikit/night/res_panel.webp) center / 100% 100% no-repeat }
-:root[data-night] .q6-chest.got::after { border: 2px solid #4a509a }
+:root[data-theme="troi"][data-night] #rNext { background-image: url(../art/uikit/btn_yellow.webp) !important }
+:root[data-night] .q6-chest.got::after { background: linear-gradient(#5ae07a, #22a84a);border: 2px solid #4a509a }
 :root[data-night] .sh6-tabs button { background: linear-gradient(#626488, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 3px 6px rgba(60,40,0,0.20);color: #f2eeff }
+:root[data-night] .sh6-tabs button.on { background: linear-gradient(#fff3a0, #f4c64a) }
 :root[data-night] .sh6-timer { background-color:#626487;color: #f2eeff;box-shadow: 0 0 0 1.5px #3a3f88 }
+:root[data-night] .sh6-rf { background: url(../art/uikit/btn_sky.webp) center / 100% 100% no-repeat }
 :root[data-night] .sh6-card { background: linear-gradient(#626488, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 5px 10px rgba(60,40,0,0.20) }
 :root[data-night] .sh6-img { background: radial-gradient(circle, rgba(98,96,116,0.95), transparent 70%) }
 :root[data-night] .sh6-card b { color: #f2eeff }
 :root[data-night] .sh6-card small { background-color:#5e5d7a;color: #f2eeff }
+:root[data-night] .sh6-buy { background: url(../art/uikit/btn_sky.webp) center / 100% 100% no-repeat }
 :root[data-night] .sh6-body.q6 .q-row { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 1.5px #3a3f88, 0 3px 5px rgba(60,40,0,0.18) }
 :root[data-night] .sh6-body.q6 .q-row b { color: #f2eeff }
 :root[data-night] .sh6-body.q6 .shop-sub { color: #c8d0f0 }
 :root[data-night] .sh6-body.q6 .rew { color: #f2eeff }
-:root[data-night] .sh6-off { box-shadow: 0 2px 4px rgba(0,0,0,0.30) }
+:root[data-night] .sh6-off { background: linear-gradient(#ff5a4a, #c81a1a);box-shadow: 0 2px 4px rgba(0,0,0,0.30) }
 :root[data-theme="troi"][data-night] .panel-screen .q-tabs button { background: linear-gradient(#626488, #5f5f7d) !important;color: #f2eeff !important;box-shadow: 0 0 0 1.5px #3a3f88, 0 3px 5px rgba(60,40,0,0.15) }
+:root[data-theme="troi"][data-night] .panel-screen .q-tabs button.on { background: linear-gradient(#fff3a0, #f4c64a) !important }
 :root[data-theme="troi"][data-night] .panel-screen .q-list > .q-row:not(.q6-row),
 :root[data-theme="troi"][data-night] .panel-screen .vc-q,
 :root[data-theme="troi"][data-night] .panel-screen .meta-row { background: linear-gradient(#626487, #5f5f7d) !important;box-shadow: 0 0 0 1.5px #3a3f88, 0 3px 6px rgba(60,40,0,0.16) !important;color: #f2eeff !important }
@@ -266,21 +301,24 @@
 :root[data-theme="troi"][data-night] .m30d { background-color:#626488;color: #f2eeff }
 :root[data-theme="troi"][data-night] .m30d b { color: #f2eeff }
 :root[data-theme="troi"][data-night] .m30d small { color: #f2eeff }
+:root[data-theme="troi"][data-night] .m30d.ok { background: linear-gradient(#fff3a0, #f4c64a);color:#3a2000 }
 :root[data-theme="troi"][data-night] .m30d.got { background-color:#5b6281 }
 :root[data-theme="troi"][data-night] .m30d.got::after { color: #c8d0f0 }
+:root[data-theme="troi"][data-night] .tw6-tower b { background: linear-gradient(#5ab8ff, #1f78d6) }
 :root[data-theme="troi"][data-night] .tw6 .chap-story { background-color:#626487;color: #f2eeff }
 :root[data-theme="troi"][data-night] .tw6 h3 { color: #f2eeff }
 :root[data-theme="troi"][data-night] .tw-pair { background: url(../art/uikit/night/res_panel.webp) center / 100% 100% no-repeat !important }
 :root[data-theme="troi"][data-night] .tw-pair .boon { background-color:#5a6281;color: #f2eeff }
 :root[data-theme="troi"][data-night] .tw-pair .bane { background-color:#615d82;color: #c8d0f0 }
 :root[data-theme="troi"][data-night] .tw-pair span i { color: #ffffff }
+:root[data-theme="troi"][data-night] .tw-pair em { background: url(../art/uikit/btn_yellow.webp) center / 100% 100% no-repeat }
 :root[data-theme="troi"][data-night] .tw6 .hint { background-color:#626487;color: #f2eeff }
 :root[data-theme="troi"][data-night] .set-modal .buff-box { background: linear-gradient(#626487, #5f5f7d) !important;box-shadow: 0 0 0 3px #3a3f88, 0 10px 24px rgba(0,30,80,0.35) !important;color: #f2eeff !important }
-:root[data-theme="troi"][data-night] .set-modal .cp-title span { color: #f2eeff !important;text-shadow: 0 2px 0 rgba(0,0,0,0.55) !important }
+:root[data-theme="troi"][data-night] .set-modal .cp-title { background: url(../art/uikit/res_ribbon.webp) center / 100% 100% no-repeat !important }
 :root[data-theme="troi"][data-night] .set-modal h4 { color: #c8d0f0 }
 :root[data-theme="troi"][data-night] .set-modal .th-opt { background-color:#626488 !important;color: #f2eeff !important }
 :root[data-theme="troi"][data-night] .set-modal .th-opt.on { box-shadow: 0 0 0 3px #8fd0ff, 0 0 14px rgba(40,140,240,0.60) !important }
-:root[data-theme="troi"][data-night] .set-modal .th-opt.on::after { border: 2px solid #4a509a }
+:root[data-theme="troi"][data-night] .set-modal .th-opt.on::after { background: linear-gradient(#5ab8ff, #1f78d6);border: 2px solid #4a509a }
 :root[data-theme="troi"][data-night] .set-modal .th-opt b { color: #f2eeff !important }
 :root[data-theme="troi"][data-night] .set-modal .th-opt small { color: #c8d0f0 !important }
 :root[data-theme="troi"][data-night] .set-modal .bf { background-color:#626488 !important;color: #f2eeff !important }
@@ -289,6 +327,7 @@
 :root[data-night] .tm6-no { color: #f2eeff }
 :root[data-night] .tm6-av { box-shadow: 0 0 0 2px #3a3f88;background-color:#58608a }
 :root[data-night] .tm6-n { color: #f2eeff }
+:root[data-night] .tm6-role { background: linear-gradient(#fff7d8, #ffe08a) }
 :root[data-night] .tm6-role.r-tl { background: linear-gradient(#5e5b8a, #51468a);color: #f2eeff }
 :root[data-night] .tm6-role.r-mc { background: linear-gradient(#625b7e, #ff8a6a);color: #f2eeff }
 :root[data-night] .tm6-pw { color: #f2eeff }
@@ -298,8 +337,9 @@
 :root[data-theme="troi"][data-night] .ar-head { background: url(../art/uikit/night/res_panel.webp) center / 100% 100% no-repeat }
 :root[data-theme="troi"][data-night] .ar-head .ar-rank small { background-color:#4b4e79 }
 :root[data-theme="troi"][data-night] .ar-head ~ .q-list .q-row::before { background-color:#4b4e79;box-shadow: 0 0 0 2px #3a3f88 }
+:root[data-night] .h4-track .mq-tag { background: linear-gradient(#ff7a5a, #d0301a) }
 :root[data-theme="troi"][data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(120,195,255,0.55), rgba(120,195,255,0.00)) !important }
-:root[data-theme="troi"][data-night] .topbar-menu.tb4 h2 { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat;color: #f2eeff }
+:root[data-theme="troi"][data-night] .topbar-menu.tb4 h2 { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat }
 :root[data-night] .mp-map { background: url(../art/uikit/night_bg.webp) center / cover }
 :root[data-night] .mp-map::after { background: linear-gradient(180deg, rgba(75,78,121,0.25), rgba(75,78,121,0.00) 30%) }
 :root[data-night] .mp-ch { background-color:#626487;box-shadow: 0 0 0 2px #3a3f88, 0 4px 8px rgba(0,40,90,0.25) }
@@ -311,6 +351,7 @@
 :root[data-night] .mp-n.elite { background: radial-gradient(circle at 50% 35%, #60608a, #564d8a);box-shadow: 0 0 0 2px #3a3f88, 0 5px 0 #6a2aa0, 0 0 14px rgba(170,90,255,0.60) }
 :root[data-night] .mp-n.cur { box-shadow: 0 0 0 3px #3a3f88, 0 5px 0 #b07a10, 0 0 22px #ffd34d }
 :root[data-night] .mp-n.boss { box-shadow: 0 0 0 3px #3a3f88, 0 0 22px rgba(255,80,80,0.70) }
+:root[data-night] .mp-n.boss em { background: linear-gradient(#ff5a4a, #c81a1a) }
 :root[data-night] .mp-n.boss > b { background-color:#626487 }
 :root[data-night] .mp-pop { background: url(../art/uikit/night/res_panel.webp) center / 100% 100% no-repeat }
 :root[data-night] .mp-ph > b { color: #ffffff }
@@ -322,11 +363,15 @@
 :root[data-night] .mp-rec small { color: #c8d0f0 }
 :root[data-night] .mp-info > span { background-color:#5e5d7a;color: #f2eeff }
 :root[data-night] .mp-rw { background-color:#62627e;color: #f2eeff }
+:root[data-night] .mp-rw small { background: linear-gradient(#fff3a0, #f4c64a) }
 :root[data-night] .mp-3s { color: #c8d0f0 }
+:root[data-night] .mp-sw { background: url(../art/uikit/btn_sky.webp) center / 100% 100% no-repeat }
+:root[data-night] .mp-go { background: url(../art/uikit/btn_gold.webp) center / 100% 100% no-repeat }
 :root[data-night] .mp-hint { background-color:#626487;box-shadow: 0 0 0 2px #3a3f88, 0 3px 6px rgba(0,0,0,0.20);color: #f2eeff }
 :root[data-night] .mp-box { background: url(../art/uikit/night/res_pill.webp) center / 100% 100% no-repeat }
 :root[data-night] .mp-box .ch-box > span { color: #f2eeff }
 :root[data-night] .mp-box .cb { background-color:#626488;color: #f2eeff }
+:root[data-night] .mp-box .cb.ready { background: linear-gradient(#fff3a0, #f4c64a);color:#3a2000 }
 :root[data-night] .mp-mode { background-color:#626487;box-shadow: 0 0 0 2px #3a3f88, 0 4px 8px rgba(0,0,0,0.25) }
 :root[data-night] .mp-mode button { color: #f2eeff }
 :root[data-night] .mp-mode button.on[data-mode="0"] { color: #ffffff }
@@ -334,7 +379,7 @@
 :root[data-night] .mp6.nm .mp-n { background: radial-gradient(circle at 50% 35%, #626086, #f0b0a8);box-shadow: 0 0 0 2px #3a3f88, 0 5px 0 #6a0a1a, 0 8px 10px rgba(0,0,0,0.35) }
 :root[data-night] .mp6.nm .mp-n.boss { box-shadow: 0 0 0 3px #3a3f88, 0 0 28px rgba(255,40,40,0.90) }
 :root[data-night] .mp6.nm .mp-n.cur { box-shadow: 0 0 0 3px #3a3f88, 0 5px 0 #6a0a1a, 0 0 24px #ff5a4a }
-:root[data-night] .mp-hr { box-shadow: 0 2px 4px rgba(0,0,0,0.25) }
+:root[data-night] .mp-hr { background: linear-gradient(#fff7d8, #ffe08a);box-shadow: 0 2px 4px rgba(0,0,0,0.25) }
 :root[data-night] .mp-pan { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 8px 16px rgba(0,30,80,0.30) }
 :root[data-night] .mp6.v2 .mp-mode .mp-hint { background-color:#626487 }
 :root[data-night] .mp6.v2 .mp-foes img { background: radial-gradient(circle, #4b4e79, #5d5b77) }
@@ -343,17 +388,19 @@
 :root[data-night] .mp-conds div { background-color:#4b4e79;color: #c8d0f0 }
 :root[data-night] .mp-conds .on { color: #f2eeff }
 :root[data-night] .mp-rws { background-color:#62627e }
+:root[data-night] .mpr-row em { background: linear-gradient(#fff3a0, #f4c64a) }
 :root[data-night] .mpr-row.g em { background: linear-gradient(#4e6077, #4ac06a);color: #f2eeff }
 :root[data-night] .mpr-i b { color: #f2eeff }
 :root[data-night] .mpr-drop { color: #c8d0f0 }
 :root[data-theme="troi"][data-night] .cp-modal { background: radial-gradient(ellipse at 50% 30%, rgba(60,110,200,0.55), rgba(10,25,70,0.88)) }
-:root[data-theme="troi"][data-night] .cp-modal .cp-title span { color: #c8d0f0;text-shadow: 0 2px 0 rgba(0,0,0,0.55) }
+:root[data-theme="troi"][data-night] .cp-modal .cp-title { background: url(../art/uikit/res_ribbon.webp) center / 100% 100% no-repeat }
 :root[data-theme="troi"][data-night] .cp-modal .cp-title small { color: #ffffff;text-shadow: 0 1px 2px #000000 }
 :root[data-theme="troi"][data-night] .cp6 .cp-card { background: linear-gradient(#4b4e79, #5b618a);box-shadow: 0 0 0 3px #3a3f88, 0 10px 18px rgba(0,20,60,0.45);color: #f2eeff }
 :root[data-theme="troi"][data-night] .cp6 .cp-card::before { background: linear-gradient(135deg, #4e5e8a, #2a8ae0) }
 :root[data-theme="troi"][data-night] .cp6 .cp-card.r2 { background: linear-gradient(#4b4e79, #5e5d8a) }
 :root[data-theme="troi"][data-night] .cp6 .cp-card.r2::before { background: linear-gradient(135deg, #5d568a, #9040e0) }
 :root[data-theme="troi"][data-night] .cp6 .cp-card.r3 { background: linear-gradient(#626486, #62607a) }
+:root[data-theme="troi"][data-night] .cp6 .cp-card.r3::before { background: linear-gradient(135deg, #fff3a0, #f08a10);color:#3a2000 }
 :root[data-theme="troi"][data-night] .cp6 .cp-card.rec { box-shadow: 0 0 0 3px #3a3f88, 0 0 26px rgba(255,210,80,0.90), 0 10px 18px rgba(0,20,60,0.45) }
 :root[data-night] .cp-rib { color: #ffffff }
 :root[data-theme="troi"][data-night] .cp6 .cp-rar { background: linear-gradient(#626487, #5e5d77);color: #f2eeff }
@@ -366,6 +413,7 @@
 :root[data-theme="troi"][data-night] .cp-modal .pf-lab { color: #f2eeff }
 :root[data-theme="troi"][data-night] .cp-modal .pf-c { background-color:#4b4e79 }
 :root[data-theme="troi"][data-night] .cp-modal .pf-c.empty { background: #626386 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 4c2 3 2 6 0 9-2-3-2-6 0-9zm-6 5c3 0 5 2 6 5-3 0-5-2-6-5zm12 0c-1 3-3 5-6 5 1-3 3-5 6-5zM5 16c3-1 5 0 7 2-3 1-5 0-7-2zm14 0c-2 2-4 3-7 2 2-2 4-3 7-2z' fill='none' stroke='%23d8c088' stroke-width='1.2'/%3E%3C/svg%3E") center / 70% no-repeat }
+:root[data-theme="troi"][data-night] .cp-modal .cp-side .btn { background-image: url(../art/uikit/btn_sky.webp) !important;color:#3a2000 }
 :root[data-theme="troi"][data-night] .team.tc7 { background: url(../art/uikit/night/res_pill.webp) center bottom / 100% 46px no-repeat }
 :root[data-theme="troi"][data-night] .tc7 .tm { background: linear-gradient(#4e5c8a, #5aa8f0) !important;box-shadow: 0 0 0 2px #3a3f88, 0 5px 8px rgba(0,0,0,0.35) !important }
 :root[data-theme="troi"][data-night] .tc7 .tm.r-SR { background: linear-gradient(#5c578a, #9a60e0) !important }
@@ -373,21 +421,54 @@
 :root[data-theme="troi"][data-night] .tc7 .tm.r-UR { background: linear-gradient(#626172, #f0a020) !important }
 :root[data-theme="troi"][data-night] .tc7 .tc-name { background: linear-gradient(#626487, #5e5d77);color: #f2eeff }
 :root[data-theme="troi"][data-night] .tc7 .tc-gauge { background-color:rgba(20,30,60,0.60) }
+:root[data-theme="troi"][data-night] .tc7 .tc-gauge i { background: linear-gradient(#fff3a0, #f0a020);color:#3a2000 }
 :root[data-theme="troi"][data-night] .tc7 .tm.ready { box-shadow: 0 0 0 2px #3a3f88, 0 0 18px #ffd34d, 0 0 32px rgba(255,180,40,0.80) !important }
+:root[data-theme="troi"][data-night] .tc7 .tm.ready .tc-rdy { background: linear-gradient(#fff6c8, #ffd34d) }
 :root[data-theme="troi"][data-night] .tc7 .tm.wait,
 :root[data-theme="troi"][data-night] .tc7 .tm.dead { background: linear-gradient(#404472, #8a90a0) !important }
 :root[data-theme="troi"][data-night] .tc7 .tm-state { color: #ffffff;text-shadow: 0 1px 2px #000000, 0 0 3px #000000 }
 :root[data-theme="troi"][data-night] .tc7 .tc-skull { color: #ffffff }
-:root[data-theme="troi"][data-night] .tc7 .tm-trong { border: 1.5px solid #4a509a }
+:root[data-theme="troi"][data-night] .tc7 .tm-trong { background: linear-gradient(#fff3a0, #f0a020);border: 1.5px solid #4a509a }
 :root[data-theme="troi"][data-night] .tc7 .tm-state { background-color:rgba(20,30,60,0.72) }
 :root[data-theme="troi"][data-night] .team.tc7 .tc-gauge { border: 2px solid #4a509a !important;background-color:rgba(20,30,60,0.75) !important }
+:root[data-theme="troi"][data-night] .team.tc7 .tc-gauge i { background: linear-gradient(#fff6b0, #ffc21a 50%, #f08a10) !important;color:#3a2000 }
 :root[data-theme="troi"][data-night] .tc7 .tm-trong { box-shadow: 0 1px 3px rgba(0,0,0,0.40) }
+:root[data-theme="troi"][data-night] .team.tc7 .tm .tc-gauge i { background: linear-gradient(#fff6b0, #ffc21a 50%, #f08a10) !important;color:#3a2000 }
 :root[data-theme="troi"][data-night] .team.tc7 .tm.wait .tm-state { background-color:rgba(20,30,60,0.70) !important }
 :root[data-theme="troi"][data-night] .team.tc7 .tm.dead .tc-art::after { color: #ffffff;text-shadow: 0 2px 4px #000000;background-color:rgba(30,30,40,0.35) }
+:root[data-theme="troi"][data-night] .team.tc7 .tm.ready .tc-rdy { background: url(../art/uikit/tc_label.webp) center / 100% 100% no-repeat !important }
 :root[data-theme="troi"][data-night] .team.tc7 .tm.ready { box-shadow: 0 0 0 2px #3a3f88, 0 0 22px rgba(255,200,60,0.90) !important }
+:root[data-theme="troi"][data-night] .team.tc7 .tm.ready .tc-rdy { background: none !important }
+:root[data-theme="troi"][data-night] .hd5-tip p { color: #f2eeff !important }
+:root[data-theme="troi"][data-night] .hd5-tip i { color: #c8d0f0 !important }
+:root[data-theme="troi"][data-night] .cp6 .evo-from { color: #c8d0f0 }
+:root[data-theme="troi"][data-night]:not([data-night]) .hd5-panel p,
+:root[data-theme="troi"][data-night]:not([data-night]) .hd5-panel .hs p,
+:root[data-theme="troi"][data-night]:not([data-night]) .hd5 .hd-body p { color: #f2eeff !important }
+:root[data-theme="troi"][data-night]:not([data-night]) .set-modal .bf span { color: #f2eeff !important }
+:root[data-theme="troi"][data-night]:not([data-night]) .mp-mode button.lock { color: #c8d0f0 !important }
+:root[data-theme="troi"][data-night]:not([data-night]) .hd5 i { color: #c8d0f0 }
+:root[data-night] .cpo { background-color:#4b4e79 }
+:root[data-theme="troi"][data-night] .cpo { box-shadow: 0 0 0 1.5px #3a3f88, 0 2px 4px rgba(0,0,0,0.30) }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
+/* quét tương phản 30/11 — giao diện đêm */
+:root[data-theme="troi"][data-night] .sh6-card small s { color: #ff9a8a !important; }
+:root[data-theme="troi"][data-night] button.on, :root[data-theme="troi"][data-night] .hr6-rb.on, :root[data-theme="troi"][data-night] .hd5-tabs button.on, :root[data-theme="troi"][data-night] .q-tabs button.on, :root[data-theme="troi"][data-night] .panel-screen .q-tabs button.on { color: #3a2000 !important; }
+:root[data-theme="troi"][data-night] .lu6-name.cap { background: linear-gradient(#fff3a0, #f4c64a) !important; color: #3a2000 !important; }
+:root[data-theme="troi"][data-night] .gc2-type { color: #fff3c8 !important; }
+:root[data-theme="troi"][data-night] .tm6-role { color: #3a2000 !important; } :root[data-theme="troi"][data-night] .tm6-role.r-tl { color: #fff !important; } :root[data-theme="troi"][data-night] .tm6-role.r-mc { color: #6a1000 !important; }
+:root[data-theme="troi"][data-night] .mpr-row.g em { color: #0a3a14 !important; } :root[data-theme="troi"][data-night] .mpr-row em { color: #3a2000 !important; }
+:root[data-theme="troi"][data-night] .hd5-tip i, :root[data-theme="troi"][data-night] .hd5-panel i { color: #e8d8b0 !important; }
+:root[data-theme="troi"][data-night] .chap-story b[style*="2a9a4a"] { color: #7dffa0 !important; } :root[data-theme="troi"][data-night] .chap-story b[style*="c0392b"] { color: #ff8a7a !important; }
+:root[data-theme="troi"][data-night] .cp-modal .cp-title span { color: #9a2a06 !important; text-shadow: 0 2px 0 #fff6c8 !important; }
+:root[data-theme="troi"][data-night] .set-modal .cp-title span, :root[data-theme="troi"][data-night] .result-modal .res-title { color: #9a2a06 !important; }
+:root[data-theme="troi"][data-night] .cp6 .evo-from { color: #ffb060 !important; }
+:root[data-theme="troi"][data-night] .cp6 .cp-rar, :root[data-theme="troi"][data-night] .sh6-card b, :root[data-theme="troi"][data-night] .tc-name { color: #f2eeff !important; }
+:root[data-theme="troi"][data-night] .cp6 .cp-rec, :root[data-theme="troi"][data-night] .cp6 .tg-step { background: #1a1238 !important; color: #fff !important; }
+:root[data-theme="troi"][data-night] .mp6 .mp-n > b { color: #1b2a4a !important; }
+:root[data-theme="troi"][data-night] .m30d.ok b, :root[data-theme="troi"][data-night] .m30d.ok small { color: #3a2000 !important; }
 :root[data-night] .mp-map::after { background: linear-gradient(180deg, rgba(20,20,70,.45), rgba(30,20,80,.35)) !important; }
 :root[data-theme="troi"][data-night] .result-modal.win .res-title { color: #9a2a06 !important; text-shadow: 0 2px 0 #fff6c8, 0 0 3px #fff !important; }
 :root[data-theme="troi"][data-night] .set-modal .cp-title span { color: #8a2a06 !important; text-shadow: 0 2px 0 #fff6c8 !important; }
