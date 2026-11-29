@@ -1738,3 +1738,72 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 :root[data-theme="troi"] .hud-top .ic-btn.on svg { color: #fff3a0; }
 :root[data-theme="troi"] .hud-top .ic-btn.on small { background: linear-gradient(#ffd34d, #e08a10); color: #5a2a00; text-shadow: none; }
 :root[data-theme="troi"] .hud-top .ic-btn small { font-size: 9.5px; padding: 0 7px; }
+
+/* ===== CHIÊU MỘ kiểu AAA (29/11) ===== */
+.gc2 { overflow: hidden; color: #fff; }
+.gc2-bg { position: absolute; inset: 0; background-size: cover; background-position: center; filter: saturate(1.15) brightness(.92); animation: kenb 26s ease-in-out infinite alternate; }
+.gc2::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,30,80,.55) 0, rgba(10,30,80,0) 22%, rgba(10,30,80,0) 55%, rgba(10,30,80,.7) 100%), linear-gradient(0deg, rgba(10,30,80,.6), transparent 30%); pointer-events: none; }
+.gc2 > * { z-index: 1; }
+.gc2 .topbar-menu { position: relative; z-index: 3; }
+.gc2-hero { position: absolute; left: 21%; bottom: -2%; height: 92%; max-width: 46%; object-fit: contain; filter: drop-shadow(0 0 24px rgba(255,230,140,.55)); animation: gc2Float 4s ease-in-out infinite; z-index: 1; }
+@keyframes gc2Float { 50% { transform: translateY(-8px); } }
+.gc2-side { position: absolute; bottom: 4%; height: 46%; object-fit: contain; opacity: .9; filter: drop-shadow(0 4px 8px rgba(0,0,0,.4)) brightness(.95); z-index: 0; }
+.gc2-side.s0 { left: 13%; } .gc2-side.s1 { left: 54%; }
+.gc2-tabs { position: absolute; left: 10px; top: 58px; bottom: 12px; width: 118px; display: flex; flex-direction: column; gap: 8px; z-index: 2; }
+.gc2-tab { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 4px 4px 6px; border: 0; border-radius: 12px; background: rgba(10,40,90,.55); box-shadow: 0 0 0 2px rgba(244,198,74,.5); color: #fff; font: 800 11px/1.2 'Baloo 2', sans-serif; cursor: pointer; transition: transform .15s; }
+.gc2-tab img { width: 64px; height: 64px; border-radius: 10px; object-fit: cover; }
+.gc2-tab.on { background: linear-gradient(#5ab8ff, #1f78d6); box-shadow: 0 0 0 2.5px #f4c64a, 0 0 0 4px #fff, 0 0 14px rgba(255,220,120,.8); transform: translateX(4px); }
+.gc2-info { position: absolute; right: 18px; top: 66px; width: 300px; display: flex; flex-direction: column; gap: 8px; z-index: 2; text-shadow: 0 2px 3px rgba(0,0,0,.6); }
+.gc2-title { align-self: flex-end; padding: 10px 34px 12px; background: url(../art/uikit/panel_title.webp) center / 100% 100% no-repeat; font: 900 20px 'Baloo 2', sans-serif; text-shadow: 0 1px 0 #0b4f9e, 0 -1px 0 #0b4f9e, 1px 0 0 #0b4f9e, -1px 0 0 #0b4f9e; text-align: center; }
+.gc2-feat { display: flex; align-items: baseline; gap: 6px; justify-content: flex-end; flex-wrap: wrap; } .gc2-feat b { font: 900 30px/1 'Baloo 2', sans-serif; color: #fff3a0; } .gc2-feat small { width: 100%; text-align: right; font-size: 13px; opacity: .95; }
+.gc2-desc { margin: 0; text-align: right; font-size: 13px; line-height: 1.35; }
+.gc2-pity { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 800; } .gc2-pity b { min-width: 44px; text-align: right; }
+.gc2-pbar { flex: 1; height: 10px; border-radius: 6px; background: rgba(10,30,80,.6); border: 1.5px solid #f4c64a; overflow: hidden; } .gc2-pbar i { display: block; height: 100%; background: linear-gradient(90deg, #ffd34d, #ff7a3a); }
+.gc2-mini { display: flex; gap: 6px; justify-content: flex-end; } .gc2-mini .btn { position: relative; }
+.gc2-mini .dot { position: absolute; top: 2px; right: 4px; width: 10px; height: 10px; border-radius: 50%; background: #ff3a3a; border: 1.5px solid #fff; }
+.gc2-btns { position: absolute; right: 18px; bottom: 34px; display: flex; gap: 12px; z-index: 2; }
+.gc2-btns .btn { flex-direction: column; gap: 0; min-width: 150px; padding: 8px 22px 16px !important; font-size: 19px !important; }
+.gc2-btns .btn small { font-size: 14px; display: flex; align-items: center; gap: 3px; } .gc2-btns .btn .ic { width: 18px; height: 18px; }
+.gc2-b10 { position: relative; } .gc2-b10 em { position: absolute; top: -12px; right: -6px; padding: 1px 8px; border-radius: 9px; background: #ff3a5a; color: #fff; font: 800 11px 'Baloo 2', sans-serif; font-style: normal; text-shadow: none; border: 1.5px solid #fff; transform: rotate(6deg); animation: goPulse 1.4s infinite; }
+.gc2-free { position: absolute; right: 22px; bottom: 8px; z-index: 2; color: #fff; text-shadow: 0 1px 2px #000; font-size: 12px; }
+.gc2-pool .pool { max-height: 46vh; overflow: auto; }
+
+/* ===== CHIÊU MỘ 3 LOẠI + HIỆU ỨNG NỔI BẬT (29/11) ===== */
+.gc2-rays { position: absolute; left: 44%; top: 52%; width: 1100px; height: 1100px; margin: -550px 0 0 -550px; z-index: 0; pointer-events: none;
+  background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--aura) 34%, transparent) 0 7deg, transparent 7deg 18deg);
+  -webkit-mask: radial-gradient(circle, #000 8%, transparent 58%); mask: radial-gradient(circle, #000 8%, transparent 58%); animation: rays 40s linear infinite; mix-blend-mode: screen; }
+.gc2-vortex { position: absolute; left: 44%; top: 52%; width: 560px; height: 560px; margin: -280px 0 0 -280px; z-index: 0; opacity: .5; pointer-events: none; }
+.gc2-vortex .gc2-vfx { position: absolute; inset: 0; width: 100%; height: 130%; }
+.gc2-hero { filter: drop-shadow(0 0 18px var(--aura)) drop-shadow(0 0 40px color-mix(in srgb, var(--aura) 55%, transparent)); }
+.gc2-motes i { position: absolute; bottom: -10px; width: 6px; height: 6px; border-radius: 50%; background: radial-gradient(circle, #fff, var(--aura) 60%, transparent 70%); box-shadow: 0 0 8px var(--aura); animation: mote linear infinite; z-index: 1; }
+@keyframes mote { 0% { transform: translateY(0) scale(.6); opacity: 0 } 15% { opacity: 1 } 100% { transform: translateY(-560px) translateX(30px) scale(1.1); opacity: 0 } }
+.gc2-motes { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+.gc2-tabs { overflow-y: auto; gap: 4px; width: 124px; }
+.gc2-grp { display: flex; flex-direction: column; gap: 5px; } .gc2-grp > small { color: #fff; font: 900 12px 'Baloo 2', sans-serif; text-shadow: 0 1px 0 #0b4f9e, 0 0 4px #0b4f9e; padding-left: 4px; }
+.gc2-grp:empty, .gc2-grp:not(:has(button)) { display: none; }
+.gc2-tab { position: relative; flex-direction: row; gap: 6px; padding: 4px; text-align: left; }
+.gc2-tab img { width: 46px; height: 46px; } .gc2-tab span { font-size: 10.5px; }
+.gc2-tab .dot { position: absolute; top: -3px; right: -3px; width: 11px; height: 11px; border-radius: 50%; background: #ff3a3a; border: 1.5px solid #fff; }
+.gc2-tab.t-than { background: linear-gradient(135deg, rgba(120,20,60,.75), rgba(60,10,80,.75)); box-shadow: 0 0 0 2px rgba(255,120,200,.6); }
+.gc2-tab.t-than.on { background: linear-gradient(135deg, #ff5a8a, #9a2ad8); box-shadow: 0 0 0 2.5px #ffd34d, 0 0 0 4px #fff, 0 0 16px rgba(255,90,200,.9); }
+.gc2-tab.t-pham.on { background: linear-gradient(#7ad87a, #2a9a4a); }
+.gc2-title { position: relative; overflow: hidden; }
+.gc2-title::after { content: ''; position: absolute; top: 0; bottom: 0; width: 40%; left: -60%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.75), transparent); animation: shine 3.2s ease-in-out infinite; }
+@keyframes shine { 0%, 55% { left: -60% } 100% { left: 130% } }
+.gc2-type { align-self: flex-end; font: 800 12px 'Baloo 2', sans-serif; padding: 2px 10px; border-radius: 10px; background: rgba(10,40,90,.6); border: 1px solid #f4c64a; }
+.gt-than .gc2-type { background: linear-gradient(90deg, #ff3a7a, #9a2ad8); } .gc2-type b { color: #fff3a0; }
+.gc2-up { font: 900 15px/1 'Baloo 2', sans-serif; font-style: normal; color: #fff; padding: 2px 7px; border-radius: 6px; background: linear-gradient(#ff5a5a, #d01a3a); border: 1.5px solid #fff3a0; transform: rotate(-6deg); animation: goPulse 1.2s infinite; }
+.gc2-feat b { color: var(--aura); -webkit-text-stroke: 1px rgba(0,0,0,.25); text-shadow: 0 0 12px var(--aura), 0 2px 2px rgba(0,0,0,.6); }
+.gc2-pbar.g2 i { background: linear-gradient(90deg, #ff7ad8, #ff3a7a); }
+.gc2-tok { text-align: right; font-size: 12px; font-weight: 800; } .gc2-tok b { color: #fff3a0; }
+.gc2-btns .btn { position: relative; overflow: hidden; }
+.gc2-btns .btn::after { content: ''; position: absolute; top: 0; bottom: 0; width: 30%; left: -50%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.6), transparent); animation: shine 2.6s ease-in-out infinite; pointer-events: none; }
+.gc2-b10 { animation: gc2Glow 1.8s ease-in-out infinite; } @keyframes gc2Glow { 50% { filter: drop-shadow(0 0 10px #ffd34d) drop-shadow(0 2px 2px rgba(20,60,120,.35)); } }
+.gc2-b10 em { overflow: visible; }
+.gc2-feat b { color: #fff; -webkit-text-stroke: 0; text-shadow: 0 0 2px var(--aura), 0 0 10px var(--aura), 0 2px 0 rgba(0,0,0,.7), 0 0 3px #000; }
+.gc2-btns .btn { overflow: visible; } .gc2-btns .btn::after { display: none; }
+.gc2-btns .btn > span { position: relative; overflow: hidden; }
+.gc2-info { background: linear-gradient(90deg, transparent, rgba(10,30,80,.45) 25%); padding: 6px 4px 8px 26px; border-radius: 14px; }
+.gc2-info { top: 58px; gap: 5px; } .gc2-desc { font-size: 12px; line-height: 1.3; } .gc2-feat b { font-size: 26px; }
+.gc2-title { padding: 8px 30px 10px; font-size: 18px; }
+.gc2-btns { bottom: 30px; }
