@@ -459,6 +459,8 @@
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
+:root[data-theme="troi"][data-night] .hud-top .ic-btn { border: 0 !important; box-shadow: none !important; background-color: transparent !important; }
+:root[data-theme="troi"][data-night] .hud-top .ic-btn small { color: #fff !important; }
 /* quét tương phản 30/11 — giao diện đêm */
 :root[data-theme="troi"][data-night] .sh6-card small s { color: #ff9a8a !important; }
 :root[data-theme="troi"][data-night] button.on, :root[data-theme="troi"][data-night] .hr6-rb.on, :root[data-theme="troi"][data-night] .hd5-tabs button.on, :root[data-theme="troi"][data-night] .q-tabs button.on, :root[data-theme="troi"][data-night] .panel-screen .q-tabs button.on { color: #3a2000 !important; }

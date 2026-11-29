@@ -2640,3 +2640,19 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .cpk-need { text-align: center; font: 800 14px 'Baloo 2', sans-serif; color: #b04a00; margin: 4px 0 8px; }
 .mp6 .mp-box .cb:not(.ready):not(.done) { cursor: pointer; }
 .cpk .buff-box > .btn { width: auto !important; min-width: 180px; margin: 0 auto; display: block; }
+/* thẻ tướng trong trận nhỏ thêm 30% (30/11) */
+:root[data-theme="troi"] .tc7 .tm { width: 68px !important; height: 96px !important; border-radius: 11px !important; }
+:root[data-theme="troi"] .team.tc7 .tm .tc-art { bottom: 17px !important; }
+:root[data-theme="troi"] .tc7 .tc-name { font-size: 9.5px !important; bottom: 3px !important; padding: 1px 2px 2px !important; }
+:root[data-theme="troi"] .team.tc7 .tc-gauge { width: 8px !important; right: -8px !important; top: 9px !important; bottom: 20px !important; }
+:root[data-theme="troi"] .team.tc7 .tm .tm-hp { height: 4px !important; bottom: -8px !important; }
+:root[data-theme="troi"] .tc7 .tm-key { width: 15px !important; height: 15px !important; font-size: 10px !important; bottom: 16px !important; }
+:root[data-theme="troi"] .tc7 .tm-trong { width: 18px !important; height: 18px !important; font-size: 10px !important; }
+:root[data-theme="troi"] .team.tc7 .tm.ready .tc-rdy { font-size: 14px !important; top: -26px !important; }
+:root[data-theme="troi"] .team.tc7 .tm.ready.cap::after { top: -46px !important; font-size: 18px !important; }
+:root[data-theme="troi"] .team.tc7 .tm.cap::after { font-size: 18px !important; top: -18px !important; }
+:root[data-theme="troi"] .team.tc7 { padding: 24px 18px 10px !important; background-size: 100% 44px !important; }
+:root[data-theme="troi"] .team.tc7 .tm { margin: 0 7px !important; }
+:root[data-theme="troi"] .team.tc7 .tm.wait .tm-state, :root[data-theme="troi"] .team.tc7 .tm.dead .tm-state { bottom: 18px !important; font-size: 10.5px !important; }
+:root[data-theme="troi"] .team.tc7 .tm.wait .tm-state i { font-size: 10px !important; }
+:root[data-theme="troi"] .team.tc7 .tm.ready .tc-glow { left: -8px; right: -8px; top: -8px; bottom: -8px; }
