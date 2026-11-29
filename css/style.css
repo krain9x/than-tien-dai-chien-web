@@ -1923,3 +1923,4 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 :root[data-theme="troi"] .resbar .ic.ic-img { width: 24px; height: 24px; margin: 0 2px 0 -4px; filter: drop-shadow(0 1px 1px rgba(0,0,0,.5)); }
 :root[data-theme="troi"] .h4-ic img { filter: drop-shadow(0 3px 3px rgba(20,60,120,.35)); }
 .h4-ic .ic.ic-img, .h4-ic small .ic.ic-img { width: 14px !important; height: 14px !important; margin: 0 1px 0 0 !important; }
+
