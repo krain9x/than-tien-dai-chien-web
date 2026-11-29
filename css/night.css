@@ -334,6 +334,18 @@
 :root[data-night] .mp6.nm .mp-n { background: radial-gradient(circle at 50% 35%, #626086, #f0b0a8);box-shadow: 0 0 0 2px #3a3f88, 0 5px 0 #6a0a1a, 0 8px 10px rgba(0,0,0,0.35) }
 :root[data-night] .mp6.nm .mp-n.boss { box-shadow: 0 0 0 3px #3a3f88, 0 0 28px rgba(255,40,40,0.90) }
 :root[data-night] .mp6.nm .mp-n.cur { box-shadow: 0 0 0 3px #3a3f88, 0 5px 0 #6a0a1a, 0 0 24px #ff5a4a }
+:root[data-night] .mp-hr { box-shadow: 0 2px 4px rgba(0,0,0,0.25) }
+:root[data-night] .mp-pan { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 8px 16px rgba(0,30,80,0.30) }
+:root[data-night] .mp6.v2 .mp-mode .mp-hint { background-color:#626487 }
+:root[data-night] .mp6.v2 .mp-foes img { background: radial-gradient(circle, #4b4e79, #5d5b77) }
+:root[data-night] .mp6.v2 .mp-foes small { color: #f2eeff }
+:root[data-night] .mp6.v2 .mp-rec { background-color:#4b4e79 }
+:root[data-night] .mp-conds div { background-color:#4b4e79;color: #c8d0f0 }
+:root[data-night] .mp-conds .on { color: #f2eeff }
+:root[data-night] .mp-rws { background-color:#62627e }
+:root[data-night] .mpr-row.g em { background: linear-gradient(#4e6077, #4ac06a);color: #f2eeff }
+:root[data-night] .mpr-i b { color: #f2eeff }
+:root[data-night] .mpr-drop { color: #c8d0f0 }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
