@@ -1807,3 +1807,119 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .gc2-info { top: 58px; gap: 5px; } .gc2-desc { font-size: 12px; line-height: 1.3; } .gc2-feat b { font-size: 26px; }
 .gc2-title { padding: 8px 30px 10px; font-size: 18px; }
 .gc2-btns { bottom: 30px; }
+
+/* ===== ĐỘI HÌNH kiểu AAA (29/11) ===== */
+.lu5 { display: grid; grid-template-columns: minmax(0, 1fr) 210px; grid-template-rows: auto 218px auto auto minmax(0, 1fr); column-gap: 10px; padding-bottom: 8px; overflow: hidden; }
+.lu5 > .topbar-menu { grid-column: 1 / 3; }
+.lu5-stage { grid-column: 1; position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 0; padding-bottom: 6px;
+  background: radial-gradient(ellipse at 50% 92%, rgba(255,255,255,.85), rgba(255,255,255,0) 60%), linear-gradient(180deg, rgba(120,190,255,.25), rgba(255,255,255,0)); border-radius: 16px; }
+.lu5-power { position: absolute; left: 10px; top: 6px; padding: 4px 14px; border-radius: 14px; background: linear-gradient(90deg, rgba(20,80,170,.9), rgba(40,130,220,.7)); border: 2px solid #f4c64a; color: #fff; text-shadow: 0 1px 0 #0b4f9e; }
+.lu5-power small { display: block; font-size: 10px; } .lu5-power b { font: 900 20px/1 'Baloo 2', sans-serif; color: #fff3a0; }
+.lu5-slot { position: relative; width: 19%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; cursor: default; }
+.lu5-slot:nth-child(2), .lu5-slot:nth-child(6) { height: 86%; } .lu5-slot:nth-child(3), .lu5-slot:nth-child(5) { height: 93%; }
+.lu5-ped { position: absolute; bottom: 20px; left: 8%; right: 8%; height: 22px; border-radius: 50%; background: radial-gradient(ellipse, #fff 0, #e4f3ff 45%, rgba(170,215,255,.6) 70%, transparent 72%);
+  box-shadow: 0 0 0 2px rgba(244,198,74,.8), 0 6px 10px rgba(20,70,140,.25); }
+.lu5-slot.cap0 .lu5-ped { box-shadow: 0 0 0 2.5px #ffd34d, 0 0 16px rgba(255,210,80,.9), 0 6px 10px rgba(20,70,140,.25); }
+.lu5-hero { position: relative; max-height: calc(100% - 46px); max-width: 118%; object-fit: contain; margin-bottom: 30px; filter: drop-shadow(0 4px 4px rgba(20,50,100,.35)); animation: gc2Float 3.6s ease-in-out infinite; }
+.lu5-slot:nth-child(odd) .lu5-hero { animation-delay: -1.8s; }
+.lu5-tag { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 1px 10px 2px; border-radius: 10px; background: linear-gradient(90deg, rgba(20,80,170,.92), rgba(40,130,220,.92)); border: 1.5px solid #f4c64a; color: #fff; text-align: center; line-height: 1.15; }
+.lu5-tag b { font-size: 12px; } .lu5-tag small { display: block; font-size: 9.5px; color: #fff3a0; }
+.lu5-crown { font-style: normal; color: #ffd34d; margin-right: 3px; text-shadow: 0 0 4px #ffb000; }
+.lu5-slot.empty .lu5-ped { background: radial-gradient(ellipse, rgba(255,255,255,.6), rgba(255,255,255,0) 70%); box-shadow: 0 0 0 2px rgba(255,255,255,.9); border: 2px dashed #6aa8e8; }
+.lu5-plus { position: absolute; bottom: 44px; font: 900 40px/1 'Baloo 2', sans-serif; color: #fff; text-shadow: 0 0 8px #4fa0ff, 0 2px 0 #2a6ab8; animation: gc2Float 2.4s ease-in-out infinite; }
+.lu5-mini { position: absolute; top: 4px; width: 24px; height: 24px; padding: 0; border-radius: 50%; border: 2px solid #fff; font: 900 13px/1 sans-serif; color: #fff; cursor: pointer; z-index: 2; }
+.lu5-mini.rm { right: 4px; background: radial-gradient(circle at 35% 30%, #ff8a7a, #d0201a); } .lu5-mini.cap { left: 4px; background: radial-gradient(circle at 35% 30%, #fff3a0, #e8a020); color: #6a3a00; }
+.lu5-bar { grid-column: 1; display: flex; flex-wrap: wrap; gap: 5px; justify-content: center; margin: 4px 0 2px; }
+.lu5-bar .btn.small { font-size: 12.5px; padding: 5px 13px 9px !important; min-height: 30px; }
+.lu5 .lu-filter { grid-column: 1; margin: 0; }
+.lu5-strip { grid-column: 1; display: grid !important; grid-auto-flow: column; grid-template-rows: repeat(2, minmax(0, 1fr)); grid-auto-columns: 92px; gap: 6px; overflow-x: auto; overflow-y: hidden; padding: 4px 2px 6px; min-height: 0; }
+.lu5-strip .hc2 { width: 92px; height: auto; }
+.lu5-syn { grid-column: 2; grid-row: 2 / 6; overflow-y: auto; max-height: none !important; margin: 0; }
+.lu5-power { position: static; display: flex; align-items: center; gap: 6px; padding: 2px 12px; } .lu5-power small { display: inline; } .lu5-power b { font-size: 17px; }
+.lu5-strip { grid-template-rows: minmax(0, 1fr); grid-auto-columns: 100px; align-items: stretch; }
+.lu5-strip .hc2 { width: 100px; height: 100%; max-height: 150px; }
+
+/* Đội Hình + (29/11) */
+.lu5-slot { --pc: #8fc8ff; } .lu5-slot.t-UR { --pc: #ff3a5a; } .lu5-slot.t-URP { --pc: #ff4af0; } .lu5-slot.t-SSRP { --pc: #ff9a2a; } .lu5-slot.t-SSR { --pc: #ffcf3a; } .lu5-slot.t-SR { --pc: #c08aff; } .lu5-slot.t-R { --pc: #6ab4ff; } .lu5-slot.t-A { --pc: #9ad0b0; }
+.lu5-slot:not(.empty) .lu5-ped { box-shadow: 0 0 0 2.5px var(--pc), 0 0 14px var(--pc), 0 6px 10px rgba(20,70,140,.25); }
+.lu5-slot.cap0:not(.empty) .lu5-ped { box-shadow: 0 0 0 2.5px var(--pc), 0 0 0 4.5px #ffd34d, 0 0 20px #ffd34d, 0 6px 10px rgba(20,70,140,.25); }
+.lu5-role { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; gap: 2px; } .lu5-role .sys-ico { width: 14px; height: 14px; }
+.lu5-new .lu5-hero { animation: luJump .6s cubic-bezier(.2,1.6,.4,1), gc2Float 3.6s .6s ease-in-out infinite; }
+.lu5-new .lu5-ped::after { content: ''; position: absolute; left: 10%; right: 10%; bottom: 8px; height: 150px; background: linear-gradient(0deg, color-mix(in srgb, var(--pc) 70%, transparent), transparent); border-radius: 50% 50% 0 0; animation: luBeam .8s ease-out forwards; pointer-events: none; }
+@keyframes luJump { 0% { transform: translateY(60px) scale(.6); opacity: 0 } 60% { transform: translateY(-14px) scale(1.06); opacity: 1 } }
+@keyframes luBeam { from { opacity: 1; transform: scaleY(.2); transform-origin: bottom } to { opacity: 0; transform: scaleY(1.2); transform-origin: bottom } }
+.lu5-power { position: relative; } .lu5-dp { position: absolute; right: 6px; top: -14px; font: 900 13px 'Baloo 2', sans-serif; animation: fnum 1.4s ease-out forwards; }
+.lu5-dp.up { color: #3ae070; text-shadow: 0 1px 0 #0a4a1a; } .lu5-dp.dn { color: #ff5a4a; text-shadow: 0 1px 0 #4a0a0a; }
+.lu5-icf { display: flex; gap: 3px; } .lu5-if { width: 30px; height: 30px; padding: 3px; border-radius: 50%; border: 2px solid #d6e8fa; background: rgba(255,255,255,.85); cursor: pointer; }
+.lu5-if .sys-ico { width: 20px; height: 20px; } .lu5-if.on { border-color: #f4c64a; background: linear-gradient(#ffe58a, #f4b020); box-shadow: 0 0 8px rgba(255,200,60,.8); }
+.lu5-syn { display: flex; flex-direction: column; gap: 8px; padding: 8px !important; background: rgba(255,255,255,.75); border: 2px solid #f4c64a; border-radius: 14px; }
+.lu5-cap { padding: 6px 8px; border-radius: 10px; background: linear-gradient(135deg, #2a86e0, #0b4f9e); color: #fff; } .lu5-cap small { display: block; font-size: 10px; color: #bfe3ff; }
+.lu5-cap b { display: block; font-size: 14px; color: #fff3a0; } .lu5-cap em { display: block; font-style: normal; font-size: 11px; }
+.lu5-sh { font: 900 13px 'Baloo 2', sans-serif; color: #1b3a63; }
+.lu5-fcs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+.lu5-fc { position: relative; display: flex; flex-direction: column; align-items: center; padding: 4px 2px; border-radius: 10px; background: #eef6ff; border: 1.5px solid #c8dcf0; filter: grayscale(.6); opacity: .8; }
+.lu5-fc .sys-ico { width: 26px; height: 26px; } .lu5-fc b { font-size: 12px; color: #1b3a63; } .lu5-fc small { font-size: 9px; color: #4a6a90; white-space: nowrap; }
+.lu5-fc.on { filter: none; opacity: 1; background: linear-gradient(#fff8d8, #ffe08a); border-color: #f4b020; box-shadow: 0 0 8px rgba(255,200,60,.7); }
+.lu5-fc em { position: absolute; top: -6px; right: -4px; font-style: normal; font-size: 9px; font-weight: 900; color: #fff; background: #2ab450; padding: 0 4px; border-radius: 6px; }
+.lu5-cnts { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; } .lu5-cnts div { text-align: center; padding: 4px; border-radius: 10px; background: #eef6ff; border: 1.5px solid #c8dcf0; }
+.lu5-cnts div.on { background: linear-gradient(#e8d8ff, #c8a8ff); border-color: #a07ae8; } .lu5-cnts b { display: block; font: 900 18px/1 'Baloo 2', sans-serif; color: #1b3a63; } .lu5-cnts small { font-size: 10px; color: #4a6a90; }
+.lu5-more { margin-top: auto; }
+.lu5-synd .synergy { max-height: 60vh; overflow: auto; }
+
+/* ===== ĐỘI HÌNH v3 theo bản mẫu (29/11) ===== */
+.lu6 { overflow: hidden; color: #1b3a63; }
+.lu6-bg { position: absolute; inset: 0; background: url(../art/uikit/home_bg.webp) center 30% / cover; filter: saturate(1.05) brightness(1.04); }
+.lu6-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(220,240,255,.1), rgba(220,240,255,.55) 60%, rgba(235,246,255,.85)); }
+.lu6 > * { position: relative; z-index: 1; } .lu6 > .lu6-bg { position: absolute; z-index: 0; }
+.lu6-stage { position: absolute; left: 14px; right: 210px; top: 50px; height: 268px; }
+.lu6-plat { position: absolute; left: 0; right: 0; bottom: 34px; width: 100%; height: 108px; object-fit: fill; filter: drop-shadow(0 8px 10px rgba(30,80,150,.25)); }
+.lu6-slot { position: absolute; bottom: 70px; width: 19%; height: 188px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; cursor: pointer; --pc: #8fc8ff; }
+.lu6-slot.p0 { left: 2%; height: 168px; } .lu6-slot.p1 { left: 20%; height: 178px; } .lu6-slot.p2 { left: 40.5%; height: 206px; bottom: 64px; } .lu6-slot.p3 { left: 61%; height: 178px; } .lu6-slot.p4 { left: 79%; height: 168px; }
+.lu6-slot.t-UR { --pc: #ff3a5a; } .lu6-slot.t-URP { --pc: #ff4af0; } .lu6-slot.t-SSRP { --pc: #ff9a2a; } .lu6-slot.t-SSR { --pc: #ffcf3a; } .lu6-slot.t-SR { --pc: #c08aff; } .lu6-slot.t-R { --pc: #6ab4ff; }
+.lu6-hero { max-height: calc(100% - 22px); max-width: 130%; object-fit: contain; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--pc) 70%, transparent)) drop-shadow(0 4px 3px rgba(20,50,100,.3)); animation: gc2Float 3.6s ease-in-out infinite; }
+.lu6-slot.p1 .lu6-hero, .lu6-slot.p3 .lu6-hero { animation-delay: -1.8s; }
+.lu6-name { margin-top: -4px; padding: 2px 14px 3px; border-radius: 14px; background: linear-gradient(#fffdf4, #f4e6c0); border: 2px solid #e8c060; color: #3a2a10; font: 800 13px 'Baloo 2', sans-serif; white-space: nowrap; box-shadow: 0 2px 3px rgba(60,40,0,.2); }
+.lu6-name.dim { opacity: .75; font-size: 11px; }
+.lu6-crown { position: absolute; top: -10px; font-style: normal; font-size: 30px; filter: drop-shadow(0 0 6px #ffcf3a); animation: gc2Float 2s ease-in-out infinite; z-index: 2; }
+.lu6-plus { margin-bottom: 30px; width: 54px; height: 54px; display: grid; place-items: center; border-radius: 50%; border: 2.5px dashed #6aa8e8; background: rgba(255,255,255,.65); font: 900 32px/1 'Baloo 2', sans-serif; color: #3a8ae0; }
+.lu6-act { position: absolute; top: 18px; display: none; gap: 6px; z-index: 3; } .lu6-slot.sel .lu6-act { display: flex; }
+.lu6-act button { width: 34px; height: 34px; border-radius: 50%; border: 2px solid #fff; background: radial-gradient(circle at 35% 30%, #fff, #8fd0ff 50%, #2a86e0); font-size: 15px; color: #fff; cursor: pointer; box-shadow: 0 2px 4px rgba(0,40,100,.4); }
+.lu6-act button[data-rm] { background: radial-gradient(circle at 35% 30%, #ffb0a0, #e0281a); }
+.lu6-slot.sel .lu6-hero { filter: drop-shadow(0 0 10px #ffd34d) drop-shadow(0 0 3px #fff); }
+.lu6-power { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); display: flex; align-items: baseline; gap: 10px; padding: 6px 34px 8px; background: linear-gradient(#fffdf4, #f4e6c0); border: 2.5px solid #e8c060; border-radius: 22px; box-shadow: 0 0 0 2px #fff, 0 4px 8px rgba(60,40,0,.25); white-space: nowrap; }
+.lu6-power span { font: 800 14px 'Baloo 2', sans-serif; color: #3a2a10; } .lu6-power b { font: 900 26px/1 'Baloo 2', sans-serif; color: #1b2a4a; }
+.lu6-side { position: absolute; right: 12px; top: 58px; width: 186px; padding: 14px 10px 10px; border-radius: 18px; background: linear-gradient(#fffdf4, #f4e9cc); border: 2.5px solid #e8c060; box-shadow: 0 0 0 2px #fff, 0 6px 12px rgba(60,40,0,.2); text-align: center; cursor: pointer; }
+.lu6-cap small { display: block; font-size: 10px; color: #8a6a30; } .lu6-cap b { display: block; font: 900 19px/1.15 'Baloo 2', sans-serif; color: #1b2a4a; margin: 2px 0; } .lu6-cap em { display: block; font-style: normal; font-size: 11px; color: #5a4a30; }
+.lu6-fcs { display: flex; justify-content: center; gap: 6px; margin: 10px 0 6px; padding-top: 8px; border-top: 1.5px solid #e8c060; }
+.lu6-fc { position: relative; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: #eef2f8; border: 2px solid #c8b080; filter: grayscale(.7); opacity: .8; }
+.lu6-fc .sys-ico { width: 30px; height: 30px; } .lu6-fc b { position: absolute; right: -4px; bottom: -4px; min-width: 18px; height: 18px; border-radius: 9px; background: #2a86e0; color: #fff; font-size: 11px; line-height: 18px; border: 1.5px solid #fff; }
+.lu6-fc.on { filter: none; opacity: 1; border-color: #f4b020; box-shadow: 0 0 10px rgba(255,200,60,.8); } .lu6-fc.on b { background: #2ab450; }
+.lu6-more { font-size: 11px; font-weight: 800; color: #2a6ab8; }
+.lu6-btns { position: absolute; left: 14px; right: 210px; top: 322px; display: flex; justify-content: center; gap: 14px; }
+.lu6-btns .btn { min-width: 150px; font-size: 16px !important; }
+.lu6-tabs { position: absolute; left: 14px; right: 14px; top: 372px; display: flex; align-items: center; gap: 0; }
+.lu6-tabs button { padding: 4px 16px; border: 2px solid #e8c060; border-left-width: 0; background: rgba(255,253,244,.9); font: 800 13px 'Baloo 2', sans-serif; color: #3a2a10; cursor: pointer; }
+.lu6-tabs button:first-child { border-left-width: 2px; border-radius: 12px 0 0 12px; } .lu6-tabs button:nth-last-child(3) { border-radius: 0 12px 12px 0; }
+.lu6-tabs button.on { background: linear-gradient(#fff3a0, #f4c64a); }
+.lu6-tabs .lu6-flt { margin-left: 10px; border-left-width: 2px; border-radius: 12px; } .lu6-tabs .lu6-flt.on { background: linear-gradient(#bfe3ff, #6ab4ff); color: #fff; }
+.lu6-tabs .lu-cnt { margin-left: auto; font-size: 12px; font-weight: 800; color: #1b3a63; }
+.lu6-strip { position: absolute !important; left: 10px; right: 10px; top: 404px; bottom: 6px; display: flex !important; gap: 10px; overflow-x: auto; overflow-y: hidden; padding: 4px 4px 6px; }
+.lu6-card { position: relative; flex: 0 0 104px; height: 100%; padding: 0; border: 3px solid #e8c060; border-radius: 12px; overflow: hidden; background: #fff; cursor: pointer; --pc: #8fc8ff; box-shadow: 0 0 0 1.5px #fff, 0 3px 5px rgba(60,40,0,.25); }
+.lu6-card.t-UR { --pc: #ff3a5a; } .lu6-card.t-URP { --pc: #ff4af0; } .lu6-card.t-SSRP { --pc: #ff9a2a; } .lu6-card.t-SSR { --pc: #ffcf3a; } .lu6-card.t-SR { --pc: #c08aff; } .lu6-card.t-R { --pc: #6ab4ff; }
+.lu6-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: linear-gradient(var(--pc), #fff); }
+.lu6-card em { position: absolute; left: 4px; top: 2px; font: 900 13px 'Baloo 2', sans-serif; font-style: italic; color: #fff; -webkit-text-stroke: 3px var(--pc); paint-order: stroke; }
+.lu6-card b { position: absolute; left: 4px; right: 4px; bottom: 4px; padding: 1px 2px; border-radius: 8px; background: linear-gradient(#fffdf4, #f4e6c0); border: 1.5px solid #e8c060; font: 800 11.5px 'Baloo 2', sans-serif; color: #3a2a10; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lu6-card i { position: absolute; right: 4px; top: 4px; width: 24px; height: 24px; border-radius: 50%; background: #2ab450; color: #fff; font-style: normal; font-size: 13px; line-height: 22px; border: 2px solid #fff; }
+.lu6-card.in { border-color: #2ab450; box-shadow: 0 0 0 2px #fff, 0 0 10px rgba(40,200,90,.7); } .lu6-card.in img { filter: brightness(.85); }
+.lu6-setm .lu6-set { display: grid; grid-template-columns: 74px 1fr auto auto; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid rgba(60,100,160,.2); }
+.lu6-set span img { width: 32px; height: 32px; border-radius: 50%; margin-right: 2px; border: 1.5px solid #e8c060; }
+.lu6-ifs { display: flex; flex-wrap: wrap; gap: 6px; } .lu6-ifs button { display: flex; flex-direction: column; align-items: center; gap: 2px; width: 70px; padding: 6px 2px; border-radius: 12px; border: 2px solid #d6e8fa; background: #fff; cursor: pointer; }
+.lu6-ifs .sys-ico { width: 28px; height: 28px; } .lu6-ifs small { font-size: 10px; } .lu6-ifs button.on { border-color: #f4c64a; background: linear-gradient(#fff8d8, #ffe08a); }
+.lu6-bg { filter: saturate(1.05) brightness(1.06) blur(2px); transform: scale(1.03); }
+.lu6-bg::after { background: linear-gradient(180deg, rgba(200,232,255,.35), rgba(225,242,255,.6) 55%, rgba(235,246,255,.9)); }
+.lu6-slot.p0, .lu6-slot.p4 { height: 156px; } .lu6-slot.p1, .lu6-slot.p3 { height: 166px; } .lu6-slot.p2 { height: 190px; }
+.lu6-crown { position: static; font-size: 16px; margin-right: 3px; animation: none; }
+.lu6-name.cap { background: linear-gradient(#fff3a0, #f4c64a); border-color: #c08a10; font-size: 14px; }
+:root[data-theme="troi"] .resbar .ic.ic-img { width: 24px; height: 24px; margin: 0 2px 0 -4px; filter: drop-shadow(0 1px 1px rgba(0,0,0,.5)); }
+:root[data-theme="troi"] .h4-ic img { filter: drop-shadow(0 3px 3px rgba(20,60,120,.35)); }
+.h4-ic .ic.ic-img, .h4-ic small .ic.ic-img { width: 14px !important; height: 14px !important; margin: 0 1px 0 0 !important; }
