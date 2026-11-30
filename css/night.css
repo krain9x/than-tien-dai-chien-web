@@ -743,6 +743,67 @@
 :root[data-night] .tl9 .tl-card.no b { color: #c8d0f0 }
 :root[data-night] .lh9 .lh-ms .pb { background-color:#626487 !important }
 :root[data-night] .lh9 .tm-head > b { background-color:rgba(98,100,135,0.85) }
+:root[data-night] .ew-title h2 { background: url(../art/uikit/res_ribbon.webp) center / 100% 100% no-repeat }
+:root[data-night] .ew-title small { background-color:rgba(98,100,135,0.90);color: #f2eeff }
+:root[data-night] .ew-days { background: linear-gradient(#ff7a5a, #d8301a) }
+:root[data-night] .ew-main { background-color:rgba(98,100,135,0.90);box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 18px rgba(0,30,80,0.30) }
+:root[data-night] .ew-cur b { color: #f2eeff }
+:root[data-night] .ew-cur small { color: #f2eeff }
+:root[data-night] .ew-boss { background: radial-gradient(ellipse at 50% 60%, #626281, #5f5975 70%, #e8b890);box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 18px rgba(0,30,80,0.30) }
+:root[data-night] .ew-boss h4 { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat }
+:root[data-night] .ew-boss b { color: #f2eeff }
+:root[data-night] .ew-boss small { color: #c8d0f0 }
+:root[data-night] .ew-score { color: #ffffff }
+:root[data-night] .evr { color: #f2eeff }
+:root[data-night] .ew-feed b { color: #f2eeff }
+:root[data-night] .ew-feed small { color: #f2eeff }
+:root[data-night] .ew-st { background-color:#4b4e79 }
+:root[data-night] .ew-st b { color: #f2eeff }
+:root[data-night] .ew-st small { color: #c8d0f0 }
+:root[data-night] .ew-st.ready,
+:root[data-night] .ew-m.ready { background: linear-gradient(#fff8d8, #ffe08a);color:#3a2000 }
+:root[data-night] .ew-scroll { background: linear-gradient(#62627e, #5f5b70) }
+:root[data-night] .ew-scroll h4,
+:root[data-night] .ew-ms h4,
+:root[data-night] .ew-side h4 { color: #f2eeff }
+:root[data-night] .ew-hr { background-color:#626487 }
+:root[data-night] .ew-hr b { color: #f2eeff }
+:root[data-night] .ew-scroll small { color: #f2eeff }
+:root[data-night] .ew-seg b { color: #ffffff;text-shadow: 0 1px 2px #000000, 0 0 3px #000000 }
+:root[data-night] .ew-m { background-color:#4b4e79 }
+:root[data-night] .ew-m b { color: #f2eeff }
+:root[data-night] .ew-tile { background: linear-gradient(#626486, #5e5b72) }
+:root[data-night] .ew-tile small { color: #c8d0f0 }
+:root[data-night] .ew-tile.t-mon { background: linear-gradient(#5f5d8a, #564f86) }
+:root[data-night] .ew-tile.t-chest { background: linear-gradient(#62627c, #ffd870) }
+:root[data-night] .ew-tile.t-start { background: linear-gradient(#586481, #9ae0a0) }
+:root[data-night] .ew-go { color: #f2eeff }
+:root[data-night] .ew-tile.on { box-shadow: 0 0 0 3px #3a3f88, 0 0 14px #ffd34d }
+:root[data-night] .ew-dice { background-color:#4b4e79 }
+:root[data-night] .ew-dice small { color: #f2eeff }
+:root[data-night] .ew-dice > b { color: #f2eeff }
+:root[data-night] .ew-die { background: linear-gradient(#4b4e79, #484b76);color: #c8d0f0 }
+:root[data-night] .ew-hoyeu .ew-main { background-color:rgba(60,10,50,0.78) }
+:root[data-night] .ew-cf { background: linear-gradient(#626289, #625985) }
+:root[data-night] .ew-hoyeu .ew-dice { background-color:rgba(98,96,137,0.95) }
+:root[data-night] .ew-modal .xfer { background: linear-gradient(#626487, #5f5f7d) !important;box-shadow: 0 0 0 3px #3a3f88, 0 12px 26px rgba(0,30,80,0.40) !important }
+:root[data-night] .ew-modal h3 { background: url(../art/uikit/res_ribbon.webp) center / 100% 100% no-repeat }
+:root[data-night] .ew-rrow { background-color:#4b4e79 }
+:root[data-night] .ew-rrow.me { background-color:#5b618a }
+:root[data-night] .ew-rrow i { background-color:#464870;color: #f2eeff }
+:root[data-night] .ew-rrow i.n1 { color: #f2eeff }
+:root[data-night] .ew-rrow i.n2 { background: linear-gradient(#5d618a, #a8b4c8) }
+:root[data-night] .ew-rrow i.n3 { background: linear-gradient(#62566e, #c07040);color: #ffffff }
+:root[data-night] .ew-rrow b { color: #f2eeff }
+:root[data-night] .ew-rrow span { color: #f2eeff }
+:root[data-night] .ew-rr h4 { color: #f2eeff }
+:root[data-night] .ew-rrw { background-color:#4b4e79 }
+:root[data-night] .ew-rrw b { color: #f2eeff }
+:root[data-night] .ew-tree::before { background: radial-gradient(circle, rgba(98,96,116,0.95), rgba(98,90,134,0.50) 45%, transparent 70%) }
+:root[data-night] .ew-modal .sh6-card b { color: #f2eeff }
+:root[data-night] .ew-bandao .ew-cur { background-color:rgba(98,100,135,0.94) }
+:root[data-night] .ew-bandao .ew-feed { background-color:rgba(98,100,135,0.95);box-shadow: 0 0 0 2px #3a3f88, 0 6px 12px rgba(0,30,80,0.25) }
+:root[data-night] .ew-bandao .ew-stages { background-color:rgba(98,100,135,0.90);box-shadow: 0 0 0 2px #3a3f88 }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
