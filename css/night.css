@@ -874,6 +874,7 @@
 :root[data-night] .tds-qr { color: #f2eeff }
 :root[data-night] .tds-wside b { color: #f2eeff }
 :root[data-night] .tds-wside small { color: #f2eeff }
+:root[data-night] .gcx-vid { background-color:#000000 }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }

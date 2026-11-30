@@ -3467,3 +3467,5 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .tds-qs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .tds-qs .tds-q { flex-direction: column; align-items: center; text-align: center; margin: 0 !important; padding: 6px 8px !important; gap: 4px; }
 .tds-qs .tds-q > div { width: 100%; } .tds-qs .tds-q .btn { width: 100%; }
+.gcx-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2; background: #000; }
+.gcx .gcx-skip { z-index: 10; }
