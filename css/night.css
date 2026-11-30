@@ -807,6 +807,51 @@
 :root[data-night] .ew-tabs button { background-color:rgba(98,100,135,0.92);color: #f2eeff }
 :root[data-night] .ew-tabs button.on { background: linear-gradient(#ffe88a, #f4b020) }
 :root[data-night] .ew-tabs button i { color: #ffffff }
+:root[data-night] .td9-ft { background: url(../art/uikit/res_ribbon.webp) center / 100% 100% no-repeat }
+:root[data-night] .td9-cd { box-shadow: 0 2px 6px rgba(0,0,0,0.30) }
+:root[data-night] .td9-pan { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 3px #3a3f88, 0 10px 22px rgba(60,20,0,0.35) }
+:root[data-night] .td9-pan h3 { color: #f2eeff }
+:root[data-night] .td9-bar { color: #f2eeff }
+:root[data-night] .td9-bar b { color: #f2eeff }
+:root[data-night] .td9-tabs button { background-color:#5e5e7c;color: #f2eeff }
+:root[data-night] .td9-tabs button.on { background: linear-gradient(#5ab8ff, #1f78d6);box-shadow: 0 2px 6px rgba(30,100,200,0.35) }
+:root[data-night] .td9-row { background-color:#4b4e79 }
+:root[data-night] .td9-row.me { background-color:#5b618a }
+:root[data-night] .td9-row i { background-color:#464870;color: #f2eeff }
+:root[data-night] .td9-row i.n1 { background: linear-gradient(#ffe27a, #e0a020) }
+:root[data-night] .td9-row i.n2 { background: linear-gradient(#5d618a, #a8b4c8) }
+:root[data-night] .td9-row i.n3 { background: linear-gradient(#62566e, #c07040);color: #ffffff }
+:root[data-night] .td9-row img { background-color:#62617e }
+:root[data-night] .td9-row b { color: #f2eeff }
+:root[data-night] .td9-row span { color: #f2eeff }
+:root[data-night] .td9-me { color: #ffffff }
+:root[data-night] .td9-empty,
+:root[data-night] .td9-hide { color: #f2eeff }
+:root[data-night] .td9-hide b { color: #f2eeff }
+:root[data-night] .td9-ms { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 3px #3a3f88, 0 8px 18px rgba(60,20,0,0.30) }
+:root[data-night] .td9-mh { background: linear-gradient(#626383, #5f5c72);color: #f2eeff }
+:root[data-night] .td9-mh b { color: #f2eeff }
+:root[data-night] .td9-track::before { box-shadow: inset 0 1px 2px rgba(0,0,0,0.20) }
+:root[data-night] .td9-track > i { background: linear-gradient(90deg, #ffd34d, #f08a1a);color:#3a2000 }
+:root[data-night] .td9-ch small { background-color:#4b4e79;color: #f2eeff }
+:root[data-night] .td9-sv { color: #f2eeff }
+:root[data-night] .td9-rule p { color: #f2eeff }
+:root[data-night] .td9-rule b { color: #f2eeff }
+:root[data-night] .td9-nm { background-color:rgba(98,100,135,0.92) }
+:root[data-night] .td9-nm b { color: #f2eeff }
+:root[data-night] .td9-pan h3 { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat }
+:root[data-night] .td9-all { color: #c8d0f0 }
+:root[data-night] .td9-row i.n1,
+:root[data-night] .td9-row i.n2,
+:root[data-night] .td9-row i.n3 { border: 2px solid #4a509a }
+:root[data-night] .gcx-flash { background-color:#4b4e79 !important }
+:root[data-night] .pc9-t { color: #ffffff;text-shadow: 0 1px 1px rgba(0,0,0,0.40) }
+:root[data-night] .f-ssr .pc9-t { background: linear-gradient(#ffd34d, #e08a10) }
+:root[data-night] .f-ur .pc9-t { background: linear-gradient(90deg, #ff3a5a, #ff9a2a, #ffd34d);color:#3a2000 }
+:root[data-night] .pc9-n { color: #f2eeff }
+:root[data-night] .pc9-new,
+:root[data-night] .pc9-dup { color: #ffffff }
+:root[data-night] .td9-row.top { background: linear-gradient(90deg, #626384, #4b4e79) }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
