@@ -3131,3 +3131,27 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .pt9-anim .pet-big { position: absolute !important; inset: 0; width: 100% !important; height: 100% !important; max-width: none !important; margin: 0 !important; object-fit: contain; animation: none !important; }
 .pt9-anim .pet-big.f2 { animation: ptX 1.6s ease-in-out infinite alternate !important; } .pt9-anim .pet-big:not(.f2) { animation: ptY 1.6s ease-in-out infinite alternate !important; }
 @keyframes ptX { 0%, 35% { opacity: 0; } 65%, 100% { opacity: 1; } } @keyframes ptY { 0%, 35% { opacity: 1; } 65%, 100% { opacity: 0; } }
+/* Tiên Minh · Tàng Bảo Các */
+.tm9 .tm9-shop { grid-template-columns: repeat(5, 1fr); padding: 14px 4px 6px; } .tm9 .tm9-shop .sh6-img .ic, .tm9 .tm9-shop .sh6-img img { width: 70px !important; height: 70px !important; object-fit: contain; }
+.tm9.tm-shop .vc-body { padding: 0 calc(12px + var(--sar)) 0 calc(12px + var(--sal)); }
+.tm9.tm-shop .vc-body > .hint { text-align: center; padding: 4px 14px; border-radius: 14px; background: rgba(255,253,246,.94); border: 2px solid #e8c060; width: fit-content; margin: 4px auto; }
+/* Danh hiệu */
+.tt9 .fm-box { border-radius: 24px !important; border: 3px solid #e8c060 !important; background: linear-gradient(#fffdf6, #f6ecd2) !important; box-shadow: 0 0 0 3px #fff, 0 10px 24px rgba(0,30,80,.35) !important; width: min(560px, 90%); }
+.tt9 .fm-box h3 { margin: -30px auto 4px; width: fit-content; padding: 6px 60px 14px; background: url(../art/uikit/res_ribbon.webp) center / 100% 100% no-repeat; font: 900 22px 'Baloo 2', sans-serif; color: #8a2a06; text-shadow: 0 1px 0 #fff6c8; }
+.tt9 .fm-row { display: flex; align-items: center; gap: 10px; padding: 4px 12px; border-radius: 16px; background: #fff; border: 2px solid #ead8a8; margin-bottom: 6px; }
+.tt9 .fm-row.on { background: linear-gradient(#fffbe8, #fff3c8); border-color: #f4b020; box-shadow: 0 0 10px #ffd34d; } .tt9 .fm-row .fm-i { flex: 1; }
+.tt9 .fm-row b { font: 900 15px 'Baloo 2', sans-serif; color: #1b2a4a; } .tt9 .fm-row small { font: 700 11.5px 'Baloo 2', sans-serif; color: #5a4a30; }
+.tt9-b { width: 44px; height: 44px; object-fit: contain; flex: none; } .tt9 .fm-row.lock .tt9-b { filter: grayscale(1) brightness(1.1); opacity: .6; }
+/* Đào mỏ */
+.dn9.dn-mi .vc-body { position: absolute; left: calc(12px + var(--sal)); right: calc(12px + var(--sar)); top: 104px; bottom: 10px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.dn9.dn-mi .mi-grid { flex: 1; border-radius: 20px; border: 3px solid #e8c060; box-shadow: 0 0 0 2.5px #fff; background: url(../art/screens/mine.webp) center / cover; display: grid; grid-template-columns: repeat(6, 52px); gap: 6px; justify-content: center; align-content: center; padding: 12px; }
+.dn9.dn-mi .mi-c { border-radius: 12px; border: 2px solid rgba(255,230,160,.85); background: linear-gradient(#a07850, #6a4a2a); box-shadow: inset 0 -3px 0 rgba(0,0,0,.25), 0 2px 3px rgba(0,0,0,.3); aspect-ratio: 1; }
+.dn9.dn-mi .mi-c.op { background: rgba(255,250,235,.85); }
+.dn9.dn-mi .mi-grid { grid-template-columns: repeat(6, 40px) !important; gap: 4px !important; padding: 8px !important; justify-content: end; padding-right: 18% !important; } .dn9.dn-mi .mi-c img { width: 80%; height: 80%; }
+/* đá mỏ vẽ tay */
+.dn9.dn-mi .mi-c { background: url(../art/screens/mi_tile.webp) center / 100% 100% no-repeat !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important; filter: drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
+.dn9.dn-mi .mi-c:has(.mi-crack) { background-image: url(../art/screens/mi_crack.webp) !important; } .dn9.dn-mi .mi-c .mi-crack { display: none; }
+.dn9.dn-mi .mi-c.op { background: radial-gradient(circle, rgba(255,240,190,.9), rgba(120,80,40,.4) 70%) !important; border-radius: 10px !important; }
+.dn9.dn-mi .mi-grid { grid-template-columns: repeat(6, 46px) !important; gap: 2px !important; }
+.dn9.dn-mi .mi-c:not(:disabled):hover { transform: scale(1.06); }
+.dn9.dn-mi .mi-grid { grid-template-columns: repeat(6, 50px) !important; gap: 5px !important; } .dn9.dn-mi .mi-c { filter: drop-shadow(0 3px 2px rgba(0,0,0,.5)) brightness(1.12) saturate(1.1); }

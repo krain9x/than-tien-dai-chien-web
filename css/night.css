@@ -702,6 +702,17 @@
 :root[data-night] .dn9.dn-fi .vc-body > h4 { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat }
 :root[data-night] .fi9-col { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88 }
 :root[data-night] .fi9-col h4 { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat }
+:root[data-night] .tm9.tm-shop .vc-body > .hint { background-color:rgba(98,100,135,0.94) }
+:root[data-night] .tt9 .fm-box { background: linear-gradient(#626487, #5f5f7d) !important;box-shadow: 0 0 0 3px #3a3f88, 0 10px 24px rgba(0,30,80,0.35) !important }
+:root[data-night] .tt9 .fm-box h3 { background: url(../art/uikit/res_ribbon.webp) center / 100% 100% no-repeat }
+:root[data-night] .tt9 .fm-row { background-color:#4b4e79 }
+:root[data-night] .tt9 .fm-row.on { background: linear-gradient(#fffbe8, #fff3c8);color:#3a2000 }
+:root[data-night] .tt9 .fm-row b { color: #f2eeff }
+:root[data-night] .tt9 .fm-row small { color: #f2eeff }
+:root[data-night] .dn9.dn-mi .mi-grid { box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .dn9.dn-mi .mi-c { border: 2px solid rgba(255,230,160,0.85);box-shadow: inset 0 -3px 0 rgba(0,0,0,0.25), 0 2px 3px rgba(0,0,0,0.30) }
+:root[data-night] .dn9.dn-mi .mi-c.op { background-color:rgba(98,99,132,0.85) }
+:root[data-night] .dn9.dn-mi .mi-c.op { background: radial-gradient(circle, rgba(98,96,119,0.90), rgba(120,80,40,0.40) 70%) !important }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
