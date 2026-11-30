@@ -3337,3 +3337,6 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .ew-tabs { left: calc(12px + var(--sal)); top: 52px; }
 .ew9 .ew-title { top: 80px; height: 66px; } .ew9 .ew-title h2 { font-size: 24px; padding: 3px 60px 12px; } .ew9 .ew-title > small { display: none; }
 .ew9 .ew-main { top: 148px; }
+.result-modal.res-boss .res-cond, .result-modal.res-boss .res-stars { display: none !important; }
+.result-modal.res-boss .res-title { margin-bottom: 6px; }
+.result-modal .res6-mvp { transform: scale(.9); margin: -4px 0; }
