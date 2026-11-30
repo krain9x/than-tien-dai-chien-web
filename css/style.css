@@ -3469,3 +3469,20 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .tds-qs .tds-q > div { width: 100%; } .tds-qs .tds-q .btn { width: 100%; }
 .gcx-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2; background: #000; }
 .gcx .gcx-skip { z-index: 10; }
+.gcx-vid.gcx-br { opacity: 0; transform: scale(1.072) translateX(1%); transition: opacity .25s; } .gcx-vid.gcx-br.on { opacity: 1; }
+/* 30/11: tướng lộ diện kiểu AAA (SSR trở lên): pháp bảo rơi cắm xuống → hào quang Bát Quái xoay → tướng bật lên → chữ thư pháp */
+.gcx-card.lux .gcx-halo { position: absolute; left: 50%; top: 46%; width: min(78vh, 62vw); aspect-ratio: 1; transform: translate(-50%, -50%) scale(0); mix-blend-mode: screen; opacity: .95; animation: gcxHalo .6s .32s cubic-bezier(.2,1.5,.4,1) forwards, gcxSpin 18s .9s linear infinite; z-index: 1; }
+@keyframes gcxHalo { to { transform: translate(-50%, -50%) scale(1); } } @keyframes gcxSpin { from { transform: translate(-50%, -50%) rotate(0); } to { transform: translate(-50%, -50%) rotate(360deg); } }
+.gcx-card.lux .gcx-wpn { position: absolute; left: 50%; bottom: 6%; height: 74%; transform: translate(-50%, -140%); filter: drop-shadow(0 0 18px var(--gc)); animation: gcxWpn .34s cubic-bezier(.6,0,1,.6) forwards, gcxWpnOut .4s .55s ease-in forwards; z-index: 2; }
+@keyframes gcxWpn { 0% { transform: translate(-50%, -140%) scaleY(1.2); } 85% { transform: translate(-50%, 4%) scaleY(.92); } 100% { transform: translate(-50%, 0) scaleY(1); } }
+@keyframes gcxWpnOut { to { transform: translate(-50%, 0) scale(.6); opacity: 0; filter: brightness(3) drop-shadow(0 0 30px #fff); } }
+.gcx-card.lux .gcx-hero { z-index: 3; opacity: 0; animation: gcxHeroPop .5s .62s cubic-bezier(.2,1.6,.4,1) forwards, gcxHero 4s 1.2s ease-in-out infinite; }
+@keyframes gcxHeroPop { 0% { opacity: 0; transform: translateX(-50%) translateY(18%) scale(.55); filter: brightness(3) drop-shadow(0 0 30px var(--gc)); } 100% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); filter: drop-shadow(0 0 24px var(--gc)); } }
+.gcx-card.lux .gcx-name { z-index: 4; animation: gcxName .5s .95s both ease-out; }
+.gcx-card.lux .gcx-name h2 { font: 700 clamp(40px, 8vw, 84px)/1.05 'Dancing Script', cursive; color: #fff6d0; letter-spacing: 0; -webkit-text-stroke: 1.5px #8a4a00; text-shadow: 0 0 18px var(--gc), 0 4px 0 #5a2a00, 0 6px 14px rgba(0,0,0,.6); }
+.gcx-ttl { position: absolute; right: 6%; top: 22%; z-index: 4; writing-mode: vertical-rl; padding: 18px 10px; border-radius: 10px; background: linear-gradient(#a8201a, #6a0a08); border: 3px solid #ffd76a; box-shadow: 0 0 0 2px #5a1a00, 0 0 24px var(--gc); font: 800 clamp(16px, 2.6vw, 24px)/1.2 'Baloo 2', sans-serif; letter-spacing: 4px; color: #fff3c8; opacity: 0; animation: gcxTtl .5s 1.1s cubic-bezier(.2,1.4,.4,1) forwards; }
+@keyframes gcxTtl { from { opacity: 0; transform: translateY(-40px) rotate(-6deg); } to { opacity: 1; transform: none; } }
+.gcx-card.lux .gcx-tier { z-index: 5; }
+.gcx-card.lux .gcx-halo { mix-blend-mode: normal !important; opacity: .92 !important; filter: drop-shadow(0 0 30px rgba(255,210,90,.8)); }
+.gcx-card.lux .gcx-halo { transform: translate(-50%, -50%) !important; animation: gcxHalo2 .6s .32s cubic-bezier(.2,1.5,.4,1) backwards, gcxSpin2 18s .9s linear infinite !important; }
+@keyframes gcxHalo2 { from { scale: 0; } to { scale: 1; } } @keyframes gcxSpin2 { to { rotate: 360deg; } }
