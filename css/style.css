@@ -3126,3 +3126,8 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .fi9-col { position: absolute; right: 0; top: 0; bottom: 0; width: 300px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; padding: 8px; border-radius: 20px; background: linear-gradient(#fffdf6, #f6ecd2); border: 3px solid #e8c060; box-shadow: 0 0 0 2.5px #fff; }
 .fi9-col h4 { margin: 0; padding: 2px 0 6px; text-align: center; background: url(../art/uikit/title_plate.webp) center / 100% 100% no-repeat; font: 900 16px 'Baloo 2', sans-serif; color: #1b2a4a; }
 .fi9-col .vc-q { margin: 0 !important; padding: 4px 10px !important; }
+/* linh thú 2 khung hoà mờ */
+.pt9-anim { position: relative; z-index: 1; height: 70%; aspect-ratio: 1; margin: 0 auto 9%; animation: ptFloat 3s ease-in-out infinite; }
+.pt9-anim .pet-big { position: absolute !important; inset: 0; width: 100% !important; height: 100% !important; max-width: none !important; margin: 0 !important; object-fit: contain; animation: none !important; }
+.pt9-anim .pet-big.f2 { animation: ptX 1.6s ease-in-out infinite alternate !important; } .pt9-anim .pet-big:not(.f2) { animation: ptY 1.6s ease-in-out infinite alternate !important; }
+@keyframes ptX { 0%, 35% { opacity: 0; } 65%, 100% { opacity: 1; } } @keyframes ptY { 0%, 35% { opacity: 1; } 65%, 100% { opacity: 0; } }
