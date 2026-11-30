@@ -3328,3 +3328,4 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .ew-bandao .ew-stages { padding: 6px; border-radius: 18px; background: rgba(255,253,246,.9); border: 2.5px solid #e8c060; box-shadow: 0 0 0 2px #fff; }
 .ew-bandao .ew-st { padding: 2px 2px 4px; } .ew-bandao .ew-st img { width: 34px; height: 34px; }
 .ew-cur { position: relative; z-index: 3; }
+@keyframes ewBreath { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.03) translateY(-3px); } } .ew-boss img { animation: ewBreath 3s ease-in-out infinite !important; transform-origin: 50% 100%; }
