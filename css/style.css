@@ -3506,3 +3506,7 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .gcx-calli { filter: drop-shadow(0 0 1.5px #2a0e00) drop-shadow(0 0 1.5px #2a0e00) drop-shadow(0 3px 6px rgba(0,0,0,.7)) drop-shadow(0 0 16px rgba(255,190,60,.7)) !important; }
 .gcx-sealwrap { background: radial-gradient(circle, rgba(120,20,10,.55), rgba(20,0,0,.95)) !important; }
 .gcx-sl.gcx-sealwrap { position: absolute !important; inset: 0 !important; top: 0 !important; left: 0 !important; width: auto !important; height: auto !important; margin: 0 !important; transform: none !important; display: flex !important; align-items: center; justify-content: center; }
+/* 1/12: khung tên rõ hơn — dải mực đen có viền vàng trên/dưới */
+.gcx-card.lux .gcx-name { padding: 8px 80px 10px 4% !important; background: linear-gradient(90deg, rgba(12,4,0,.92) 0%, rgba(12,4,0,.85) 55%, rgba(12,4,0,0) 100%) !important; border-top: 2px solid; border-bottom: 2px solid; border-image: linear-gradient(90deg, #ffd76a, #ffd76a 55%, transparent) 1; }
+.gcx-card.lux .gcx-name small { display: inline-block; margin-bottom: 2px; padding: 1px 10px; border-radius: 8px; background: #a8201a; color: #fff3c8; font: 800 13px 'Baloo 2', sans-serif; letter-spacing: 1px; }
+.gcx-calli { width: min(46vw, 560px) !important; }
