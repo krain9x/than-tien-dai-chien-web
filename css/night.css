@@ -456,6 +456,90 @@
 :root[data-night] .cpk-i b { color: #f2eeff }
 :root[data-night] .cpk-i small { color: #c8d0f0 }
 :root[data-night] .cpk-need { color: #c8d0f0 }
+:root[data-theme="troi"][data-night] .screen.tr7 { background: url(../art/uikit/night_bg.webp) center 30% / cover !important }
+:root[data-night] .tr7-card { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .tr7-card::before { background: linear-gradient(135deg, #4e5e8a, #2a8ae0) }
+:root[data-night] .tr7-card.hot { box-shadow: 0 0 0 2.5px #3a3f88, 0 0 20px rgba(255,200,60,0.80), 0 10px 18px rgba(0,40,90,0.30) }
+:root[data-night] .tr7-dot { border: 2.5px solid #4a509a;box-shadow: 0 1px 3px rgba(0,0,0,0.40) }
+:root[data-night] .tr7-name { background: linear-gradient(#fff6c8, #f4c64a);box-shadow: 0 0 0 2px #3a3f88, 0 3px 6px rgba(0,0,0,0.25) }
+:root[data-night] .tr7-st { color: #ffffff }
+:root[data-night] .tr7-rw i { background: radial-gradient(circle, #4b4e79, #5e5d77) }
+:root[data-night] .tr7-card .lk { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 10V7a5 5 0 0110 0v3' fill='none' stroke='%23c08000' stroke-width='2.6'/%3E%3Crect x='4' y='10' width='16' height='12' rx='3' fill='%23ffc21a' stroke='%23a06000' stroke-width='1.5'/%3E%3C/svg%3E") center 2px / 30px no-repeat, rgba(20,30,60,.78) }
+:root[data-night] .tr7-pg { background-color:rgba(98,100,135,0.85) }
+:root[data-night] .tr7-pg i.on { background: #f0a020;color:#3a2000 }
+:root[data-night] .tr7-card.locked .lk { color: #ffffff !important;background-color: rgba(20,30,60,0.78) !important }
+:root[data-theme="troi"][data-night] .screen.tr8 { background: url(../art/uikit/night_bg.webp) center 30% / cover !important }
+:root[data-night] .tr8-desc { background-color:rgba(98,100,135,0.92);color: #f2eeff }
+:root[data-night] .tr8-note { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88 }
+:root[data-night] .tr8-note b { color: #f2eeff }
+:root[data-night] .tr8-note small { color: #f2eeff }
+:root[data-night] .pb8-card { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .pb8-ic { background: radial-gradient(circle, #4b4e79, #5e5d77);box-shadow: 0 0 0 2px #3a3f88 }
+:root[data-night] .pb8-name { color: #f2eeff }
+:root[data-night] .pb8-d { color: #f2eeff }
+:root[data-night] .pb8-go { background: url(../art/uikit/btn_sky.webp) center / 100% 100% no-repeat }
+:root[data-night] .pbd8-art { box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .pbd8-row { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 3px 6px rgba(0,0,0,0.15) }
+:root[data-night] .pbd8-badge { background: radial-gradient(circle at 35% 30%, #4b4e79, var(--c));box-shadow: 0 0 0 2px #3a3f88 }
+:root[data-night] .pbd8-n b { color: #f2eeff }
+:root[data-night] .pbd8-n small { color: #c8d0f0 }
+:root[data-night] .pbd8-rec small { color: #c8d0f0 }
+:root[data-night] .pbd8-rec b { color: #f2eeff }
+:root[data-night] .pbd8-rw { color: #f2eeff }
+:root[data-night] .pbd8-rw small { color: #f2eeff }
+:root[data-night] .pbd8-go { background: url(../art/uikit/btn_sky.webp) center / 100% 100% no-repeat }
+:root[data-night] .nan8-map { box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .nan8-node { background: radial-gradient(circle, #4b4e79, #625e72);box-shadow: 0 0 0 2.5px #3a3f88, 0 4px 8px rgba(0,0,0,0.35) }
+:root[data-night] .nan8-node b { background: linear-gradient(#fff6c8, #f4c64a) }
+:root[data-night] .nan8-node.last { box-shadow: 0 0 0 2.5px #3a3f88, 0 0 18px rgba(255,80,60,0.80) }
+:root[data-night] .nan8-node.done::after { color: #ffffff;border: 2px solid #4a509a }
+:root[data-night] .nan8-side { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .nan8-rec { background: linear-gradient(#fff6c8, #f4c64a) }
+:root[data-night] .nan8-rule { background-color:#4b4e79;color: #f2eeff }
+:root[data-night] .nan8-rule i { color: #ffffff }
+:root[data-night] .nan8-side p { color: #f2eeff }
+:root[data-night] .nan8-rwh { color: #f2eeff }
+:root[data-night] .rd8-stage { box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .rd8-name { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88 }
+:root[data-night] .rd8-name b { color: #f2eeff }
+:root[data-night] .rd8-ladder { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .rd8-t { background-color:#4b4e79 }
+:root[data-night] .rd8-t b { color: #f2eeff }
+:root[data-night] .rd8-t span { color: #f2eeff }
+:root[data-night] .rd8-t.ok { background-color:#5b6281 }
+:root[data-night] .rd8-t i { color: #ffffff;border: 2px solid #4a509a }
+:root[data-night] .rd8-rank { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88;color: #f2eeff }
+:root[data-night] .rd8-rank span { background-color:#4b4e79 }
+:root[data-night] .bc8-ban { box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .bc8-rule { background-color:rgba(98,100,135,0.94) }
+:root[data-night] .bc8-ico { background: radial-gradient(circle at 35% 30%, #584d8a, #6a2aa0) }
+:root[data-night] .bc8-rule small { color: #c8d0f0 }
+:root[data-night] .bc8-rule h3 { color: #f2eeff }
+:root[data-night] .bc8-rule p { color: #f2eeff }
+:root[data-night] .bc8-note { background-color:rgba(98,100,135,0.90);color: #f2eeff }
+:root[data-night] .bc8-t { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 1.5px #3a3f88 }
+:root[data-night] .bc8-t b { color: #f2eeff }
+:root[data-night] .bc8-t span { color: #f2eeff }
+:root[data-night] .bc8-t.ok { background: linear-gradient(#5d6483, #56617a) }
+:root[data-night] .bc8-t em { color: #ffffff;border: 2px solid #4a509a }
+:root[data-night] .rk8-tabs button { background-color:#626487;color: #f2eeff;box-shadow: 0 0 0 1.5px #3a3f88 }
+:root[data-night] .rk8-tabs button.on { color: #ffffff }
+:root[data-night] .rk8-p img { border: 3px solid #4a509a;background-color:#4b4e79;box-shadow: 0 0 0 2px #3a3f88 }
+:root[data-night] .rk8-p b { background-color:#626487;color: #f2eeff }
+:root[data-night] .rk8-p span { color: #ffffff }
+:root[data-night] .rk8-p i { background: linear-gradient(#fff6c8, #f4c64a) }
+:root[data-night] .rk8-r { background: linear-gradient(#626487, #5f5f7d) }
+:root[data-night] .rk8-r i { color: #f2eeff }
+:root[data-night] .rk8-r b { color: #f2eeff }
+:root[data-night] .rk8-r span { color: #c8d0f0 }
+:root[data-night] .rk8-r.me { background: linear-gradient(#58618a, #4c5b8a) }
+:root[data-night] .rk8-empty { background-color:rgba(98,100,135,0.95);color: #f2eeff }
+:root[data-night] .pbd8-badge { color: #ffffff;text-shadow: 0 1px 2px rgba(0,0,0,0.50) }
+:root[data-night] .rd8-cloud { background: radial-gradient(ellipse 30% 50% at 20% 50%, rgba(40,50,90,0.55), transparent 70%), radial-gradient(ellipse 25% 45% at 70% 40%, rgba(50,40,90,0.50), transparent 70%) }
+:root[data-night] .rd8-rain { background: repeating-linear-gradient(105deg, transparent 0 14px, rgba(81,93,138,0.22) 14px 15px) }
+:root[data-night] .rd8-flash { background: radial-gradient(ellipse at 60% 10%, rgba(87,96,138,0.95), rgba(69,84,138,0.30) 40%, transparent 70%) }
+:root[data-night] .rd8-spray { background: radial-gradient(2px 2px at 10% 70%, #4b4e79, transparent), radial-gradient(2px 2px at 30% 40%, #58628a, transparent), radial-gradient(3px 3px at 55% 80%, #4b4e79, transparent), radial-gradient(2px 2px at 75% 50%, #58628a, transparent), radial-gradient(2px 2px at 90% 75%, #4b4e79, transparent) }
+:root[data-night] .rd8-t.ready { background: linear-gradient(#fff8d8, #ffe08a);color:#3a2000 }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
