@@ -672,6 +672,36 @@
 :root[data-night] .dn9.dn-th .th-c.at { background: radial-gradient(circle, #fff6c8, #ffd34d);color:#3a2000 }
 :root[data-night] .dn9.dn-th .vc-body > p.hint { background: linear-gradient(#626487, #5f5f7d);color: #f2eeff }
 :root[data-night] .tdl9-mas { box-shadow: 0 0 0 2px #3a3f88 }
+:root[data-night] .pt9 .pet-list { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .pt9 .pet-c { background-color:#4b4e79 }
+:root[data-night] .pt9 .pet-c b { color: #f2eeff }
+:root[data-night] .pt9 .pet-c small { color: #c8d0f0 }
+:root[data-night] .pt9 .pet-c.on { background: linear-gradient(#fffbe8, #fff3c8);color:#3a2000 }
+:root[data-night] .pt9-stage { background: radial-gradient(ellipse at 50% 70%, rgba(98,99,128,0.90), rgba(75,78,121,0.00) 65%) }
+:root[data-night] .pt9-pan { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .pt9-pan h3 { color: #f2eeff }
+:root[data-night] .pt9-pan .pet-sk { color: #f2eeff }
+:root[data-night] .pt9-pan .pet-sk b { color: #f2eeff }
+:root[data-night] .pt9-pan .hint { color: #f2eeff }
+:root[data-night] .dp9 .dp-res span { background-color:rgba(98,100,135,0.94);color: #f2eeff;box-shadow: 0 0 0 1.5px #3a3f88 }
+:root[data-night] .dp9 .dp-b { background-color:rgba(98,100,135,0.95);box-shadow: 0 0 0 2px #3a3f88, 0 6px 12px rgba(0,30,80,0.30) }
+:root[data-night] .dp9 .dp-i b { color: #f2eeff }
+:root[data-night] .dp9 .dp-i b em { background-color:#62617a;color: #f2eeff }
+:root[data-night] .dp9 .dp-i small { color: #f2eeff }
+:root[data-night] .td9 .td-head { box-shadow: 0 0 0 2px #3a3f88 }
+:root[data-night] .td9 .td-card { background: linear-gradient(#626183, #625977);box-shadow: 0 0 0 2.5px #3a3f88, 0 6px 12px rgba(80,0,0,0.25) }
+:root[data-night] .td9 .td-art { background: radial-gradient(circle at 50% 70%, #62627e, #624d6e 70%, #c84020) }
+:root[data-night] .td9 .td-info h3 { color: #f2eeff }
+:root[data-night] .td9 .td-info small { color: #c8d0f0 }
+:root[data-night] .td9 .td-info p { color: #f2eeff }
+:root[data-night] .ac9-ic { background: radial-gradient(circle, #4b4e79, #625e72);box-shadow: 0 0 0 1.5px #3a3f88 }
+:root[data-night] .tm9.tm-home .tm9-art { box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .tm9 .vc-body h4 { color: #f2eeff }
+:root[data-night] .dn9.dn-fi .fi-pond { box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .pt9-stage::after { background: radial-gradient(ellipse, rgba(98,96,116,0.90), transparent 70%) }
+:root[data-night] .dn9.dn-fi .vc-body > h4 { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat }
+:root[data-night] .fi9-col { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .fi9-col h4 { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
