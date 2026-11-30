@@ -3329,3 +3329,11 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .ew-bandao .ew-st { padding: 2px 2px 4px; } .ew-bandao .ew-st img { width: 34px; height: 34px; }
 .ew-cur { position: relative; z-index: 3; }
 @keyframes ewBreath { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.03) translateY(-3px); } } .ew-boss img { animation: ewBreath 3s ease-in-out infinite !important; transform-origin: 50% 100%; }
+.ew-tabs { position: absolute; left: calc(150px + var(--sal)); right: calc(312px + var(--sar)); top: 8px; display: flex; gap: 6px; z-index: 6; }
+.ew-tabs button { flex: 1; position: relative; padding: 3px 4px 5px; border-radius: 12px; border: 2px solid #e8c060; background: rgba(255,253,246,.92); font: 800 12px 'Baloo 2', sans-serif; color: #1b2a4a; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ew-tabs button.on { background: linear-gradient(#ffe88a, #f4b020); color: #5a2a00; box-shadow: 0 0 10px #ffd34d; }
+.ew-tabs button i { position: absolute; right: 2px; top: -1px; padding: 0 5px; border-radius: 6px; background: #e04a3a; color: #fff; font: 800 9px/14px 'Baloo 2', sans-serif; font-style: normal; }
+.ew9 .ew-title { top: 58px; }
+.ew-tabs { left: calc(12px + var(--sal)); top: 52px; }
+.ew9 .ew-title { top: 80px; height: 66px; } .ew9 .ew-title h2 { font-size: 24px; padding: 3px 60px 12px; } .ew9 .ew-title > small { display: none; }
+.ew9 .ew-main { top: 148px; }

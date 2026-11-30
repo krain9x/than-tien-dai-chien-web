@@ -804,6 +804,9 @@
 :root[data-night] .ew-bandao .ew-cur { background-color:rgba(98,100,135,0.94) }
 :root[data-night] .ew-bandao .ew-feed { background-color:rgba(98,100,135,0.95);box-shadow: 0 0 0 2px #3a3f88, 0 6px 12px rgba(0,30,80,0.25) }
 :root[data-night] .ew-bandao .ew-stages { background-color:rgba(98,100,135,0.90);box-shadow: 0 0 0 2px #3a3f88 }
+:root[data-night] .ew-tabs button { background-color:rgba(98,100,135,0.92);color: #f2eeff }
+:root[data-night] .ew-tabs button.on { background: linear-gradient(#ffe88a, #f4b020) }
+:root[data-night] .ew-tabs button i { color: #ffffff }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
