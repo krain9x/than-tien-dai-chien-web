@@ -591,6 +591,87 @@
 :root[data-night] .tw7-row .tw7-lk { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28'%3E%3Cpath d='M6 12V8a6 6 0 0112 0v4' fill='none' stroke='%23c08000' stroke-width='3'/%3E%3Crect x='3' y='12' width='18' height='14' rx='3.5' fill='%23ffc21a' stroke='%239a6000' stroke-width='1.5'/%3E%3Ccircle cx='12' cy='18.5' r='2.2' fill='%239a6000'/%3E%3C/svg%3E") center / contain no-repeat;color:#3a2000 }
 :root[data-night] .tw7-row .tw7-f.cur::after { box-shadow: 0 0 14px #ffcf3a, inset 0 0 16px rgba(255,220,100,0.70) }
 :root[data-night] .tw7-row .tw7-lb { box-shadow: 0 0 0 1.5px #3a3f88, 0 2px 4px rgba(0,0,0,0.25) }
+:root[data-night] .ev9-ban { box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .ev9-days { background: linear-gradient(#fff6c8, #f4c64a) }
+:root[data-night] .ev9-d { color: #ffffff;text-shadow: 0 1px 2px #000000, 0 0 4px #000000 }
+:root[data-night] .ev9-cur { background-color:rgba(98,100,135,0.94) }
+:root[data-night] .ev9-cur b { color: #f2eeff }
+:root[data-night] .ev9-cur small { color: #f2eeff }
+:root[data-night] .ev9-bb { background: linear-gradient(90deg, rgba(20,30,90,0.92), rgba(60,20,120,0.92)) }
+:root[data-night] .ev9-shop { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .ev9-sh { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat }
+:root[data-night] .ev9-it { background-color:#4b4e79 }
+:root[data-night] .ev9-ic { background: radial-gradient(circle, #fff7d8, #ffe08a);color:#3a2000 }
+:root[data-night] .ev9-it b { color: #f2eeff }
+:root[data-night] .ev9-it small { color: #c8d0f0 }
+:root[data-night] .ev9-it button { background: url(../art/uikit/btn_sky.webp) center / 100% 100% no-repeat }
+:root[data-night] .tdl9 .tdl-head { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .tdl9 .tdl-head b { color: #f2eeff }
+:root[data-night] .tdl9 .tdl-head small { color: #f2eeff }
+:root[data-night] .tdl9 .tdl-head .bar { background-color:#5d5c77 }
+:root[data-night] .tdl9 .tdl-src { color: #f2eeff }
+:root[data-night] .tdl9-side b { color: #f2eeff }
+:root[data-night] .tdl9-side .n { background-color:#626487;color: #f2eeff }
+:root[data-night] .tdl9-side .g { color: #f2eeff }
+:root[data-night] .tdl9-lv { background: linear-gradient(#5ab8ff, #1f78d6);border: 2px solid #4a509a }
+:root[data-night] .tdl9-col.ok .tdl9-lv { color: #f2eeff }
+:root[data-night] .tdl9-c { background-color:#626488 }
+:root[data-night] .tdl9-c.g { background: linear-gradient(#fff6d8, #ffe08a);color:#3a2000 }
+:root[data-night] .tdl9-c b { color: #f2eeff }
+:root[data-night] .tdl9-c i { color: #c8d0f0 }
+:root[data-night] .tdl9-c em { color: #c8d0f0;background-color:rgba(75,78,121,0.60) }
+:root[data-night] .fb9 .fb-slot { background-color:rgba(98,100,135,0.90);box-shadow: 0 0 0 2px #3a3f88, 0 0 16px rgba(255,220,120,0.60) }
+:root[data-night] .fb9 .fb-slot i { color: #c8d0f0 }
+:root[data-night] .fb9 .fb-slot small { color: #f2eeff }
+:root[data-night] .fb9 .fb-slots .hint { background-color:rgba(98,100,135,0.92);color: #f2eeff }
+:root[data-night] .fb9 .fb-grid { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .fb9 .fb-it { background: radial-gradient(circle, #4b4e79, #5d5d8a);box-shadow: 0 2px 4px rgba(0,0,0,0.15) }
+:root[data-night] .fb9-lk { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 28'%3E%3Cpath d='M6 12V8a6 6 0 0112 0v4' fill='none' stroke='%23c08000' stroke-width='3'/%3E%3Crect x='3' y='12' width='18' height='14' rx='3.5' fill='%23ffc21a' stroke='%239a6000' stroke-width='1.5'/%3E%3C/svg%3E") center / contain no-repeat;color:#3a2000 }
+:root[data-night] .fb9-n { color: #f2eeff }
+:root[data-night] .fb9 .fb-it.sel { box-shadow: 0 0 0 3px #3a3f88, 0 0 14px #ffd34d }
+:root[data-night] .fb9 .fb-it span { color: #ffffff }
+:root[data-night] .fb9 .fb-info { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .fb9 .fb-info p { color: #f2eeff }
+:root[data-night] .fb9 .fb-info .hint { color: #f2eeff }
+:root[data-night] .tmb9-st { box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .tmb9-hp { background-color:rgba(98,100,135,0.94) }
+:root[data-night] .tmb9-hp small { color: #f2eeff }
+:root[data-night] .tmb9-rk { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .tmb9-r { background-color:#4b4e79 }
+:root[data-night] .tmb9-r i { color: #c8d0f0 }
+:root[data-night] .tmb9-r b { color: #f2eeff }
+:root[data-night] .tmb9-r span { color: #c8d0f0 }
+:root[data-night] .tmb9-ch { background: linear-gradient(#626487, #5f5f7d) }
+:root[data-night] .tmb9-ch b { color: #f2eeff }
+:root[data-night] .tmb9-ch small { color: #f2eeff }
+:root[data-night] .tmb9-ch button { background: linear-gradient(#5ab8ff, #1f78d6) }
+:root[data-night] .dq9-t { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 1.5px #3a3f88 }
+:root[data-night] .dq9-t b { color: #f2eeff }
+:root[data-night] .dq9-t small { color: #c8d0f0 }
+:root[data-night] .dq9-t i { color: #c8d0f0 }
+:root[data-night] .dq9-t.cur { background: linear-gradient(#fff6c8, #f4c64a);box-shadow: 0 0 0 2px #3a3f88, 0 0 12px #ffd34d;color:#3a2000 }
+:root[data-night] .dq9-pan { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2.5px #3a3f88, 0 8px 16px rgba(0,40,90,0.30) }
+:root[data-night] .dq9-pan .tw7-h { background: url(../art/uikit/night/title_plate.webp) center / 100% 100% no-repeat }
+:root[data-night] .dq9-x { color: #f2eeff }
+:root[data-night] .dq9-bar { background-color:#5d5c77 }
+:root[data-night] .dq9-nx { background-color:#4b4e79;color: #f2eeff }
+:root[data-night] .dq9-gain { background: linear-gradient(#fff6c8, #f4c64a) }
+:root[data-night] .dq9-li span { background-color:#4b4e79;color: #f2eeff }
+:root[data-night] .tk9 .meta-top { box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .tk9 .meta-top > span { background-color:rgba(98,100,135,0.94);color: #f2eeff }
+:root[data-night] .tk9 .bt-sys { background: linear-gradient(#626487, #5f5f7d);box-shadow: 0 0 0 2px #3a3f88 }
+:root[data-night] .tk9 .bt-sys h4 { color: #f2eeff }
+:root[data-night] .tk9 .bt-sys h4 small { color: #c8d0f0 }
+:root[data-night] .tk9 .bt-card { background-color:#4b4e79 }
+:root[data-night] .tk9 .bt-card.own { background: linear-gradient(#626383, #62617a) }
+:root[data-night] .tk9 .bt-card b { color: #f2eeff }
+:root[data-night] .tk9 > .hint { color: #f2eeff }
+:root[data-night] .dn9.dn-th .th-map { box-shadow: 0 0 0 2.5px #3a3f88 }
+:root[data-night] .dn9.dn-th .th-c { border: 2px solid rgba(74,80,154,0.80);background-color:rgba(170,190,230,0.75);box-shadow: inset 0 0 8px rgba(58,63,136,0.60) }
+:root[data-night] .dn9.dn-th .th-c.op { background-color:rgba(98,100,134,0.90) }
+:root[data-night] .dn9.dn-th .th-c.at { background: radial-gradient(circle, #fff6c8, #ffd34d);color:#3a2000 }
+:root[data-night] .dn9.dn-th .vc-body > p.hint { background: linear-gradient(#626487, #5f5f7d);color: #f2eeff }
+:root[data-night] .tdl9-mas { box-shadow: 0 0 0 2px #3a3f88 }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
