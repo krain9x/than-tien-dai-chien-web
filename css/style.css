@@ -3531,3 +3531,23 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 /* 1/12: màn che lúc khởi động (không lộ sảnh giữa các bước) */
 #bootCover { position: fixed; inset: 0; z-index: 150; background: radial-gradient(circle at 50% 45%, #3a2060 0%, #160a24 60%, #07030c 100%); transition: opacity .45s; }
 #bootCover.out { opacity: 0; pointer-events: none; }
+
+/* 1/12: Chạm để bắt đầu + đăng nhập bắt buộc */
+.ent-tap { position: fixed; inset: 0; z-index: 210; overflow: hidden; cursor: pointer; background: #160a24; transition: opacity .45s; }
+.ent-tap.out { opacity: 0; pointer-events: none; }
+.ent-tap .ent-logo.big { position: absolute; left: 50%; top: 10%; transform: translateX(-50%); }
+.tap-txt { position: absolute; left: 0; right: 0; bottom: 16%; text-align: center; font: 900 clamp(22px, 4.5vh, 34px) 'Baloo 2', sans-serif; color: #fff3c8; -webkit-text-stroke: 1.5px #5a2a00; text-shadow: 0 0 14px #ffb84a, 0 3px 6px #000; letter-spacing: 3px; animation: tapBlink 1.4s ease-in-out infinite; }
+@keyframes tapBlink { 50% { opacity: .35; transform: scale(.97); } }
+.lg-acc { display: flex; gap: 10px; } .lg-b { font: 800 15px 'Baloo 2', sans-serif !important; padding: 8px 18px !important; }
+.lg-g { background: linear-gradient(#fff, #e8eef8) !important; color: #2a3550 !important; } .lg-g b { color: #4285f4; margin-right: 4px; }
+.lg-acc.shake { animation: lgShake .4s; } @keyframes lgShake { 25% { transform: translateX(-8px); } 75% { transform: translateX(8px); } }
+.lg-spin { display: inline-block; width: 12px; height: 12px; border: 2px solid #ffe066; border-top-color: transparent; border-radius: 50%; animation: lgSpin .8s linear infinite; vertical-align: -2px; margin-right: 4px; } @keyframes lgSpin { to { transform: rotate(360deg); } }
+.acc-modal { z-index: 260; }
+.acc-box { width: min(420px, 92vw); padding: 18px 20px 14px; border-radius: 18px; background: linear-gradient(#fffaf0, #f4e7cc); border: 3px solid #e8c060; box-shadow: 0 10px 40px rgba(0,0,0,.6); font-family: 'Baloo 2', sans-serif; color: #3a2410; }
+.acc-box h3 { margin: 0 0 10px; text-align: center; font-size: 22px; color: #8a2a06; }
+.acc-box label { display: block; margin: 6px 0; font-weight: 800; font-size: 13px; } .acc-box input { display: block; width: 100%; box-sizing: border-box; margin-top: 3px; padding: 8px 10px; border-radius: 10px; border: 2px solid #d9b878; font: 600 15px sans-serif; background: #fff; }
+.acc-note { font-size: 12px; color: #7a5a30; margin: 6px 0; } .acc-err { min-height: 18px; color: #c0281a; font-weight: 800; font-size: 13px; margin: 4px 0; }
+.acc-sw { display: block; text-align: center; margin-top: 8px; color: #8a2a06; text-decoration: underline; cursor: pointer; font-weight: 700; }
+.ent-tap .ent-logo.big { width: min(52vw, 520px); height: auto; top: 8%; }
+.lg-acc .btn { min-width: 170px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; }
+.lg-acc .lg-g { flex-direction: row !important; } .lg-acc .lg-g b { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #fff; border: 1px solid #c9d3e6; font: 900 14px sans-serif; color: #4285f4; margin: 0 !important; }

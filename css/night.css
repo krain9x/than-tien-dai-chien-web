@@ -882,6 +882,15 @@
 :root[data-night] .gcx-card.lux .gcx-name { background: linear-gradient(90deg, rgba(12,4,0,0.92) 0%, rgba(12,4,0,0.85) 55%, rgba(12,4,0,0.00) 100%) !important }
 :root[data-night] .boss-ivw { background-color:#000000 }
 :root[data-night] .hd5-vid { background-color:rgba(20,10,0,0.70) }
+:root[data-night] .tap-txt { text-shadow: 0 0 14px #ffb84a, 0 3px 6px #000000 }
+:root[data-night] .lg-g { background: linear-gradient(#4b4e79, #5b5f88) !important;color: #f2eeff !important }
+:root[data-night] .acc-box { background: linear-gradient(#626386, #5e5d7b);box-shadow: 0 10px 40px rgba(0,0,0,0.60);color: #f2eeff }
+:root[data-night] .acc-box h3 { color: #f2eeff }
+:root[data-night] .acc-box input { background-color:#4b4e79 }
+:root[data-night] .acc-note { color: #c8d0f0 }
+:root[data-night] .acc-err { color: #c8d0f0 }
+:root[data-night] .acc-sw { color: #f2eeff }
+:root[data-night] .lg-acc .lg-g b { background-color:#4b4e79;border: 1px solid #4a509a }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
