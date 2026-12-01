@@ -3510,3 +3510,10 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .gcx-card.lux .gcx-name { padding: 8px 80px 10px 4% !important; background: linear-gradient(90deg, rgba(12,4,0,.92) 0%, rgba(12,4,0,.85) 55%, rgba(12,4,0,0) 100%) !important; border-top: 2px solid; border-bottom: 2px solid; border-image: linear-gradient(90deg, #ffd76a, #ffd76a 55%, transparent) 1; }
 .gcx-card.lux .gcx-name small { display: inline-block; margin-bottom: 2px; padding: 1px 10px; border-radius: 8px; background: #a8201a; color: #fff3c8; font: 800 13px 'Baloo 2', sans-serif; letter-spacing: 1px; }
 .gcx-calli { width: min(46vw, 560px) !important; }
+
+/* 1/12: video nền đăng nhập + phim mở đầu */
+.ent-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .8s; pointer-events: none; }
+.ent-vid.on { opacity: 1; }
+.prolog .pl-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .5s; }
+.prolog .pl-vid.on { opacity: 1; }
+.prolog .pl-cap, .prolog .pl-n, .prolog .gcx-skip { z-index: 2; }
