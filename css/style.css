@@ -3551,3 +3551,20 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .ent-tap .ent-logo.big { width: min(52vw, 520px); height: auto; top: 8%; }
 .lg-acc .btn { min-width: 170px; display: inline-flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap; }
 .lg-acc .lg-g { flex-direction: row !important; } .lg-acc .lg-g b { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #fff; border: 1px solid #c9d3e6; font: 900 14px sans-serif; color: #4285f4; margin: 0 !important; }
+
+/* 1/12: chọn đội trưởng đầu trận (VLĐMT) */
+.cap-pick { position: fixed; inset: 0; z-index: 300; background: rgba(10,6,20,.78); display: grid; place-items: center; animation: cpkIn .25s; }
+@keyframes cpkIn { from { opacity: 0; } }
+.cpk-box { width: min(94vw, 900px); padding: 18px 16px 14px; border-radius: 16px; background: linear-gradient(#3a2412, #1f130a); border: 2px solid #e6b85c; box-shadow: 0 10px 40px #000a; text-align: center; color: #ffe9b0; }
+.cpk-box h3 { margin: 0 0 4px; font: 900 26px 'Baloo 2', sans-serif; color: #ffd76a; text-shadow: 0 2px 0 #5a2a00; }
+.cpk-box p { margin: 0 0 12px; font: 600 14px 'Baloo 2', sans-serif; }
+.cpk-cards { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.cpk-c { position: relative; width: 140px; padding: 6px 6px 8px; border-radius: 12px; border: 2px solid #b98a3a; background: #2a1a0c; color: #fff1cc; cursor: pointer; transition: transform .12s; }
+.cpk-c:hover, .cpk-c:active { transform: translateY(-4px) scale(1.03); border-color: #ffd76a; }
+.cpk-c img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; display: block; }
+.cpk-c b { display: block; margin-top: 4px; font: 800 14px 'Baloo 2', sans-serif; }
+.cpk-c small { font: 600 12px 'Baloo 2', sans-serif; opacity: .8; }
+.cpk-c i { position: absolute; top: 4px; left: 4px; padding: 1px 6px; border-radius: 8px; background: #ffd76a; color: #4a2200; font: 800 10px 'Baloo 2', sans-serif; font-style: normal; }
+.cpk-note { display: block; margin-top: 10px; opacity: .75; font: 600 12px 'Baloo 2', sans-serif; }
+@media (max-height: 430px) { .cpk-c { width: 112px; } .cpk-box { padding: 10px; } .cpk-box h3 { font-size: 21px; } }
+#bAuto.lock { opacity: .45; filter: grayscale(1); }

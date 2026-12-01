@@ -891,6 +891,8 @@
 :root[data-night] .acc-err { color: #c8d0f0 }
 :root[data-night] .acc-sw { color: #f2eeff }
 :root[data-night] .lg-acc .lg-g b { background-color:#4b4e79;border: 1px solid #4a509a }
+:root[data-night] .cap-pick { background-color:rgba(10,6,20,0.78) }
+:root[data-night] .cpk-c i { color: #f2eeff }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
