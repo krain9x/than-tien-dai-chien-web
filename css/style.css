@@ -3846,3 +3846,12 @@ img.ri { width: 18px; height: 18px; vertical-align: middle; object-fit: contain;
 .rst-b { padding: 8px 14px; color: #3a2410; } .rst-b p { margin: 4px 0; } .rst-box .bg-res small { color: #1f8a2a; } .rst-box .bg-res b { color: #3a2410; }
 .hr6-res { margin-right: 8px; padding: 3px 10px; border-radius: 12px; background: linear-gradient(90deg, #ffe9a8, #fff6d8); border: 1px solid #e0b040; color: #7a4a10; font: 700 12px 'Baloo 2', sans-serif; white-space: nowrap; }
 .hr6-res b { color: #b8401a; } .hr6-res small { color: #8a6a4a; }
+/* 2/12 thẻ avatar theo phẩm: ảnh đã có khung + nhãn phẩm -> ẩn nhãn phẩm/khung CSS cũ */
+.lu6-card:has(img.avc) { background: none !important; border: 0 !important; box-shadow: none !important; overflow: visible; }
+.lu6-card img.avc { width: 100% !important; height: auto !important; aspect-ratio: 150 / 188; object-fit: contain !important; border-radius: 0 !important; position: relative; inset: auto; filter: none; }
+.lu6-card:has(img.avc) .avc-t { display: none; }
+.lu6-card.locked img.avc { filter: grayscale(1) brightness(.55); }
+.hr6-card:has(img.avc) .hr6-lv { left: auto !important; right: 6px !important; top: 30px !important; }
+.lu6-card:has(img.avc) > b { display: none; }
+.hr6-card:has(img.avc) .hr6-st { bottom: 10px !important; }
+.hr6-card:has(img.avc) .hr6-el { top: 5px; right: 5px; }
