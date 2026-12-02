@@ -3855,3 +3855,10 @@ img.ri { width: 18px; height: 18px; vertical-align: middle; object-fit: contain;
 .lu6-card:has(img.avc) > b { display: none; }
 .hr6-card:has(img.avc) .hr6-st { bottom: 10px !important; }
 .hr6-card:has(img.avc) .hr6-el { top: 5px; right: 5px; }
+.hb-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-bottom: 8px; }
+.hb-c { display: grid; justify-items: center; gap: 3px; padding: 8px; border-radius: 8px; border: 1px solid #e0c890; background: linear-gradient(180deg, #fff8e6, #f2e2c0); text-align: center; }
+.hb-c img { width: 52px; height: 52px; object-fit: contain; } .hb-c b { font-size: 12.5px; color: #3a2410; } .hb-c small { font-size: 11px; color: #8a6a4a; }
+.hb-c.st { background: linear-gradient(180deg, #f6f0ff, #e6dcf6); border-color: #c0a8e0; } .hb-sth { font-size: 34px; line-height: 52px; color: #7a4ab0; }
+.tm .tc-rev { display: block; margin-top: 2px; padding: 1px 4px; border-radius: 6px; background: linear-gradient(180deg, #ffe07a, #e09a10); color: #4a2000; font: 800 9.5px 'Baloo 2', sans-serif; font-style: normal; animation: tcRev 1s ease-in-out infinite alternate; }
+@keyframes tcRev { to { transform: scale(1.08); box-shadow: 0 0 8px #ffd34d; } }
+.res-rew span.dbl { color: #ffe066; text-shadow: 0 0 8px #ffb020; }

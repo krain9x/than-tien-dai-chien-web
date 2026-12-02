@@ -1038,6 +1038,12 @@
 :root[data-night] .hr6-res { background: linear-gradient(90deg, #625e70, #62627e);color: #f2eeff }
 :root[data-night] .hr6-res b { color: #c8d0f0 }
 :root[data-night] .hr6-res small { color: #c8d0f0 }
+:root[data-night] .hb-c { background: linear-gradient(180deg, #626283, #5e5c77) }
+:root[data-night] .hb-c b { color: #f2eeff }
+:root[data-night] .hb-c small { color: #c8d0f0 }
+:root[data-night] .hb-c.st { background: linear-gradient(180deg, #5f608a, #5a5a87) }
+:root[data-night] .hb-sth { color: #c8d0f0 }
+:root[data-night] .tm .tc-rev { color: #f2eeff }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
