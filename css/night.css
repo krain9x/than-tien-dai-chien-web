@@ -1032,6 +1032,12 @@
 :root[data-night] .bg-bar em { color: #ffffff;text-shadow: 0 1px 1px #000000 }
 :root[data-night] .bg-n { color: #f2eeff }
 :root[data-night] .bag-ft { background-color:#606181 }
+:root[data-night] .rst-b { color: #f2eeff }
+:root[data-night] .rst-box .bg-res small { color: #c8d0f0 }
+:root[data-night] .rst-box .bg-res b { color: #f2eeff }
+:root[data-night] .hr6-res { background: linear-gradient(90deg, #625e70, #62627e);color: #f2eeff }
+:root[data-night] .hr6-res b { color: #c8d0f0 }
+:root[data-night] .hr6-res small { color: #c8d0f0 }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
