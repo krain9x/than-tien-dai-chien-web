@@ -1020,6 +1020,7 @@
 :root[data-night] .sao5.fx.b-than i.on::after { background: radial-gradient(circle, rgba(98,99,128,0.80), transparent 65%) }
 :root[data-night] .sp-c.hon { background: linear-gradient(180deg, #626386, #5e5d8a) }
 :root[data-night] .hd5 .hd-body .sc-it img.hon-i { background-color:rgba(60,30,90,0.08) }
+:root[data-night] .hd5 .hd-body .sc-it .sc-hon { color: #c8d0f0 !important }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }

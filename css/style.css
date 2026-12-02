@@ -3823,3 +3823,4 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .sp-c.hon img { width: 56px; height: 56px; object-fit: contain; border: 0; } .sp-c.hon { background: linear-gradient(180deg, #fffaf0, #f3e6ff); }
 .hd5 .hd-body .sc-it img.hon-i { object-fit: contain; border-color: #c9a0ff; background: rgba(60,30,90,.08); }
 .spop-rows p i { font-style: normal; text-align: right; }
+.hd5 .hd-body .sc-it .sc-hon { color: #7a3aa0 !important; font-weight: 700; }
