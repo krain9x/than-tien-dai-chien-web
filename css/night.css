@@ -893,6 +893,73 @@
 :root[data-night] .lg-acc .lg-g b { background-color:#4b4e79;border: 1px solid #4a509a }
 :root[data-night] .cap-pick { background-color:rgba(10,6,20,0.78) }
 :root[data-night] .cpk-c i { color: #f2eeff }
+:root[data-night] .bg-modal.bgt { background-color:rgba(12,8,22,0.72) }
+:root[data-night] .bgt-wrap { background: linear-gradient(#626283, #5e5c77) }
+:root[data-night] .bgt-tab { background-color:#60607e;color: #f2eeff }
+:root[data-night] .bgt-tab.on { background: linear-gradient(#625d6e, #f5c35a) }
+:root[data-night] .bgt-head h3 { color: #f2eeff }
+:root[data-night] .bgt-x { color: #ffffff }
+:root[data-night] .bgt-root small { color: #c8d0f0 }
+:root[data-night] .bgt-lab { color: #c8d0f0 }
+:root[data-night] .bgt-n { background-color:#626386 }
+:root[data-night] .bgt-n b { color: #f2eeff }
+:root[data-night] .bgt-n.got { background-color:#62607b }
+:root[data-night] .bgt-n.t4.got { background-color:#5e5c8a }
+:root[data-night] .bgt-n.t5.got { background-color:#625b7d }
+:root[data-night] .bgt-pl { color: #c8d0f0 }
+:root[data-night] .bgt-pl small { color: #c8d0f0 }
+:root[data-night] .bgt-info { background: linear-gradient(#626487, #5f5e7a) }
+:root[data-night] .bgt-info h4 { color: #f2eeff }
+:root[data-night] .bgt-info em { color: #c8d0f0 }
+:root[data-night] .bgt-info p { color: #f2eeff }
+:root[data-night] .bgt-info.t4 h4 { color: #c8d0f0 }
+:root[data-night] .bgt-info.t5 h4 { color: #c8d0f0 }
+:root[data-night] .bgt-n.t3.got { background-color:#59608a }
+:root[data-night] .bgt-wrap { background: url(../art/ui/bg_bachgiam.webp) center / 100% 100% no-repeat, #60607d }
+:root[data-night] .bgt-info { background-color:rgba(98,99,134,0.82) }
+:root[data-night] .ck-panel { background-color:rgba(98,99,132,0.93) }
+:root[data-night] .ck-card { background: linear-gradient(#4b4e79, #5e5d7a) }
+:root[data-night] .ck-card b { color: #ffffff;text-shadow: 0 1px 2px #000000 }
+:root[data-night] .ck-card .ck-st { text-shadow: 0 1px 2px #000000 }
+:root[data-night] .ck-card .ck-st em { color: #ffffff }
+:root[data-night] .ck-card .ck-dot { border: 2px solid #4a509a }
+:root[data-night] .ck-filter button { background-color:#60607e;color: #f2eeff }
+:root[data-night] .ck-filter button.on { color: #ffffff }
+:root[data-night] .modal.ck-det,
+:root[data-night] .modal.ld-pick,
+:root[data-night] .modal.tk-res { background-color:rgba(12,8,22,0.72) }
+:root[data-night] .ck-det-box { background: url(../art/ui/bg_bachgiam.webp) center / 100% 100% no-repeat, #60607d }
+:root[data-night] .ck-card .ck-rar { color: #ffffff }
+:root[data-night] .ck-det-info h4 { background: linear-gradient(#625d6e, #f3c45a);color: #f2eeff }
+:root[data-night] .ck-stat { background-color:#626281;color: #f2eeff }
+:root[data-night] .ck-stat i { color: #c8d0f0 }
+:root[data-night] .ck-stat b.up { color: #c8d0f0 }
+:root[data-night] .ck-eff { background-color:#626281 }
+:root[data-night] .ck-eff p { color: #f2eeff }
+:root[data-night] .ck-rs { color: #f2eeff }
+:root[data-night] .ck-up { background-color:#62607c;color: #f2eeff }
+:root[data-night] .ck-up b.ok { color: #c8d0f0 }
+:root[data-night] .ck-up b.no { color: #c8d0f0 }
+:root[data-night] .ck-up.max { color: #c8d0f0 }
+:root[data-night] .ck-nav { background: linear-gradient(#625d6e, #e8b04a);color: #f2eeff }
+:root[data-night] .tk-txt h3 { color: #c8d0f0 }
+:root[data-night] .tk-txt p { color: #f2eeff }
+:root[data-night] .tk-own { color: #f2eeff }
+:root[data-night] .tk-own b { color: #c8d0f0 }
+:root[data-night] .tk-res-box,
+:root[data-night] .ld-pick-box { background: url(../art/ui/bg_bachgiam.webp) center / 100% 100% no-repeat, #60607d }
+:root[data-night] .tk-res-box h3,
+:root[data-night] .ld-pick-box h3 { color: #c8d0f0 }
+:root[data-night] .tk-r small { color: #f2eeff }
+:root[data-night] .tk-r.new small { color: #c8d0f0 }
+:root[data-night] .qt-row { background-color:#626281 }
+:root[data-night] .qt-lab { background: linear-gradient(#625d6e, #e8b04a);color: #f2eeff }
+:root[data-night] .qt-mile span { background-color:#464871;color: #c8d0f0 }
+:root[data-night] .qt-mile span.on { background: linear-gradient(90deg, #625d6e, #ffd36a);color: #f2eeff }
+:root[data-night] .qt-hint { color: #c8d0f0 }
+:root[data-night] .ld-slot { color: #f2eeff }
+:root[data-night] .ld-slot.add b { color: #c8d0f0 }
+:root[data-night] .ld-hint { color: #f2eeff }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
