@@ -1021,6 +1021,17 @@
 :root[data-night] .sp-c.hon { background: linear-gradient(180deg, #626386, #5e5d8a) }
 :root[data-night] .hd5 .hd-body .sc-it img.hon-i { background-color:rgba(60,30,90,0.08) }
 :root[data-night] .hd5 .hd-body .sc-it .sc-hon { color: #c8d0f0 !important }
+:root[data-night] .bag-w { background-color:rgba(98,99,133,0.94) }
+:root[data-night] .bag-tabs button { background-color:#5d5b77;color: #f2eeff }
+:root[data-night] .bag-tabs button.on { background-color:#4b4e79;color: #c8d0f0 }
+:root[data-night] .bag-body { background-color:#4b4e79 }
+:root[data-night] .bag-body h4 { color: #c8d0f0 }
+:root[data-night] .bag-body h4 small { color: #c8d0f0 }
+:root[data-night] .bg-c { background: linear-gradient(180deg, #626386, #5f5e7c) }
+:root[data-night] .bg-c b { color: #f2eeff }
+:root[data-night] .bg-bar em { color: #ffffff;text-shadow: 0 1px 1px #000000 }
+:root[data-night] .bg-n { color: #f2eeff }
+:root[data-night] .bag-ft { background-color:#606181 }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }

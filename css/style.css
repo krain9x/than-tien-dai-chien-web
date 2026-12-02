@@ -3824,3 +3824,21 @@ html, body { height: 100dvh; min-height: 100dvh; background-color: #1f140e; }
 .hd5 .hd-body .sc-it img.hon-i { object-fit: contain; border-color: #c9a0ff; background: rgba(60,30,90,.08); }
 .spop-rows p i { font-style: normal; text-align: right; }
 .hd5 .hd-body .sc-it .sc-hon { color: #7a3aa0 !important; font-weight: 700; }
+
+/* 2/12 MÀN TÚI */
+.bag-w { position: absolute; inset: 56px 16px 12px; display: flex; flex-direction: column; background: rgba(255,250,238,.94); border: 2px solid #d9b56a; border-radius: 10px; overflow: hidden; }
+.bag-tabs { display: flex; gap: 6px; padding: 8px 10px 0; } .bag-tabs button { padding: 6px 16px; border-radius: 8px 8px 0 0; border: 1px solid #d9b56a; border-bottom: 0; background: #efe1c0; color: #6a4a20; font: 800 14px 'Baloo 2', sans-serif; cursor: pointer; }
+.bag-tabs button.on { background: #fff; color: #a0421a; }
+.bag-body { flex: 1; overflow-y: auto; padding: 8px 12px; border-top: 1px solid #d9b56a; background: #fff; } .bag-body h4 { margin: 8px 0 4px; color: #a0421a; font: 800 14px 'Baloo 2', sans-serif; } .bag-body h4 small { color: #8a6a4a; font-weight: 600; }
+.bg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
+.bg-c { position: relative; display: grid; justify-items: center; gap: 3px; padding: 6px 4px 8px; border-radius: 8px; border: 1px solid #e3cf9e; background: linear-gradient(180deg, #fffaf0, #f6ead0); text-align: center; }
+.bg-c b { font-size: 12px; color: #3a2410; line-height: 1.15; } .bg-ic { position: relative; width: 58px; height: 58px; } .bg-ic img { width: 58px; height: 58px; object-fit: contain; border-radius: 6px; }
+.bg-c.t-SSR .bg-ic img, .bg-c.t-SSRP .bg-ic img { border: 2px solid #e8a81a; } .bg-c.t-UR .bg-ic img, .bg-c.t-URP .bg-ic img { border: 2px solid #d8342a; }
+.bg-role { position: absolute; right: -4px; bottom: -4px; width: 22px !important; height: 22px !important; }
+.bg-bar { position: relative; width: 92%; height: 14px; border-radius: 7px; background: #3a2a1a; overflow: hidden; } .bg-bar i { position: absolute; left: 0; top: 0; bottom: 0; background: linear-gradient(90deg, #3ab04a, #8fe08a); }
+.bg-bar em { position: relative; display: block; font: 700 10px/14px sans-serif; font-style: normal; color: #fff; text-shadow: 0 1px 1px #000; }
+.bg-n { font-weight: 800; color: #6a3a10; } .bg-c .btn.small { padding: 2px 10px; font-size: 12px; }
+.bag-ft { display: flex; justify-content: center; padding: 8px; border-top: 1px solid #e3cf9e; background: #fbf3e0; }
+.bg-res { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 8px; margin: 6px 0; } .bg-res div { display: grid; justify-items: center; gap: 2px; } .bg-res img { width: 56px; height: 56px; border-radius: 8px; border: 2px solid #e8b040; }
+.bg-res b { font-size: 11.5px; } .bg-res small { font-size: 11px; color: #8fe08a; } .bg-res .new small { color: #ffd76a; font-weight: 800; }
+img.ri { width: 18px; height: 18px; vertical-align: middle; object-fit: contain; }
