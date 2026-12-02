@@ -960,6 +960,64 @@
 :root[data-night] .ld-slot { color: #f2eeff }
 :root[data-night] .ld-slot.add b { color: #c8d0f0 }
 :root[data-night] .ld-hint { color: #f2eeff }
+:root[data-night] .sao-hd { background: linear-gradient(90deg, rgba(200,60,40,0.55), rgba(200,60,40,0.10)) }
+:root[data-night] .sao-st i { color: rgba(255,255,255,0.18) }
+:root[data-night] .sao-st i.on { text-shadow: 0 0 4px var(--c), 0 1px 0 #000000 }
+:root[data-night] .sao-lad { background-color:rgba(0,0,0,0.35) }
+:root[data-night] .sao-row i { color: rgba(255,255,255,0.15) }
+:root[data-night] .sao-row i.nx { color: #ffffff }
+:root[data-night] .sao-gain { background-color:rgba(75,78,121,0.06) }
+:root[data-night] .sc-it.hien span { background-color:rgba(255,90,74,0.12) }
+:root[data-night] .tp-m { background-color:rgba(0,0,0,0.55) }
+:root[data-night] .tp-box { background-color:#5e5f7e;box-shadow: 0 10px 40px #000000 }
+:root[data-night] .tp-x { color: #ffffff }
+:root[data-night] .tp-n { background-color:rgba(0,0,0,0.04);border-left: 4px solid #99aaaa;color: #c8d0f0 }
+:root[data-night] .tp-n.on { color: #c8d0f0;background-color:rgba(60,160,60,0.08) }
+:root[data-night] .tp-n.k-ttinh { background-color:rgba(255,200,60,0.12) }
+:root[data-night] .tp-t b { color: #f2eeff }
+:root[data-night] .tp-t em { color: #c8d0f0 }
+:root[data-night] .tp-n.on .tp-t em { color: #c8d0f0 }
+:root[data-night] .tt-c.on { box-shadow: 0 0 14px rgba(255,200,60,0.50) }
+:root[data-night] .tt-c h5 { color: #ffffff }
+:root[data-night] .hd5 .hd-body .sao,
+:root[data-night] .hd5 .hd-body .sao p,
+:root[data-night] .hd5 .hd-body .sao small { color: #f2eeff }
+:root[data-night] .hd5 .hd-body .sao b { color: #f2eeff }
+:root[data-night] .hd5 .hd-body .sao-st i { color: rgba(242,238,255,0.22) !important }
+:root[data-night] .hd5 .hd-body .sao-st i.on { text-shadow: 0 0 3px var(--c), 0 1px 0 rgba(0,0,0,0.60) }
+:root[data-night] .hd5 .hd-body .sao-hd { background: linear-gradient(90deg, rgba(216,52,42,0.18), rgba(216,52,42,0.00)) }
+:root[data-night] .hd5 .hd-body .sao-hd small { color: #c8d0f0 }
+:root[data-night] .hd5 .hd-body .sao-lad { background-color:rgba(60,40,20,0.08) }
+:root[data-night] .hd5 .hd-body .sao-row i { color: rgba(242,238,255,0.20) !important }
+:root[data-night] .hd5 .hd-body .sao-row i.nx { color: #ffffff !important }
+:root[data-night] .hd5 .hd-body .sao-gain { background-color:rgba(60,40,20,0.06) }
+:root[data-night] .hd5 .hd-body .sao-gain h4 { color: #c8d0f0 }
+:root[data-night] .hd5 .hd-body .sao-gain em { color: #c8d0f0 }
+:root[data-night] .hd5 .hd-body .sao-new b { color: #f2eeff }
+:root[data-night] .hd5 .hd-body .sc-it small { color: #f2eeff }
+:root[data-night] .hd5 .hd-body .sao .hint { color: #c8d0f0 }
+:root[data-night] .sao-nm { color: #c8d0f0 }
+:root[data-night] .sao-max { color: #c8d0f0 }
+:root[data-night] .hd5 .hd-body .sc-it.no small,
+:root[data-night] .hd5 .hd-body small.no { color: #c8d0f0 }
+:root[data-night] .hn-f { background: radial-gradient(circle, #5f5d7a, #b89260);color: #f2eeff }
+:root[data-night] .sp-c { background-color:#626386 }
+:root[data-night] .sp-c b { color: #f2eeff }
+:root[data-night] .sp-c small { color: #c8d0f0 }
+:root[data-night] .sp-c.on { box-shadow: 0 0 8px rgba(232,168,26,0.60) }
+:root[data-night] .sp-c em { color: #ffffff }
+:root[data-night] .sp-ft { border-top: 1px solid #4a509a }
+:root[data-night] .sao-pop { background-color:rgba(0,0,0,0.65) }
+:root[data-night] .spop { background: radial-gradient(ellipse at top, rgba(255,200,80,0.35), transparent 60%), linear-gradient(180deg, #3a2410, #1c1208);box-shadow: 0 0 30px rgba(255,190,60,0.45) }
+:root[data-night] .sao-pop.cross .spop { border-color: #4a509a;box-shadow: 0 0 40px rgba(58,63,136,0.55) }
+:root[data-night] .sao-pop.cross h3 { color: #ffffff }
+:root[data-night] .spop-sk { background-color:rgba(255,210,100,0.12) }
+:root[data-night] .hd5 .hd-body .sc-it small { color: #f2eeff !important }
+:root[data-night] .hd5 .hd-body .sc-it.no small,
+:root[data-night] .hd5 .hd-body small.no { color: #c8d0f0 !important }
+:root[data-night] .sao5.fx.b-tien i.on::after { background: radial-gradient(circle, rgba(75,78,121,0.75), rgba(98,84,138,0.25) 45%, transparent 70%) }
+:root[data-night] .sao5.fx.b-than i.on::before { background: repeating-conic-gradient(rgba(98,95,110,0.70) 0 7deg, transparent 7deg 30deg) }
+:root[data-night] .sao5.fx.b-than i.on::after { background: radial-gradient(circle, rgba(98,99,128,0.80), transparent 65%) }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
