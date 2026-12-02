@@ -49,3 +49,42 @@
 :root.ui2[data-theme] .hd5-tabs { left: 512px !important; right: 46px !important; }
 :root.ui2[data-theme] .bag-tabs { padding-left: 46px !important; }
 :root.ui2[data-theme] .hd5-tabs button { clip-path: none !important; text-align: center !important; }
+:root.ui2[data-theme] .btn:disabled { filter: grayscale(.6) brightness(.8); opacity: .8; }
+:root.ui2[data-theme] .bag-ft .btn.gold:disabled { background: linear-gradient(#3a4a6a, #26324c) !important; color: #a8bcd9 !important; border-color: rgba(226,186,100,.4) !important; }
+
+/* ===================== B2: áp toàn bộ màn hình ===================== */
+/* màu chức năng theo màn */
+:root.ui2 .panel-screen { --u2-ac: #4fd6c4; --u2-ac2: #1f7f76; }
+:root.ui2 .sh6, :root.ui2 .bag { --u2-ac: #ffc04a; --u2-ac2: #b86a10; }
+:root.ui2 .ac9, :root.ui2 .evh9, :root.ui2 .tdl9 { --u2-ac: #ff8a5a; --u2-ac2: #b8361a; }
+:root.ui2 .tw7, :root.ui2 .mp6 { --u2-ac: #ff6a4a; --u2-ac2: #a8241a; }
+:root.ui2 .pt9, :root.ui2 .dp9 { --u2-ac: #6fe08a; --u2-ac2: #1f8a4a; }
+:root.ui2 .fb9 { --u2-ac: #c08aff; --u2-ac2: #6a2ac0; }
+/* nền màn: phủ lam đêm mờ lên tranh để bảng nổi khối */
+:root.ui2[data-theme] .screen.panel-screen { background: linear-gradient(180deg, rgba(10,18,40,.62), rgba(10,18,40,.78)), url(../art/uikit/home_bg.webp) center / cover !important; }
+/* khung lớn -> lam đêm viền vàng */
+:root.ui2[data-theme] :is(.mp-pan, .pt9-pan, .pet-list, .tw7-pan, .td9-pan, .fb-grid, .buff-box, .tdl-head, .fb-info) {
+  background: linear-gradient(180deg, rgba(26,38,66,.93), rgba(18,26,48,.95)) !important; border: 2px solid var(--u2-gold) !important; border-radius: 14px !important;
+  box-shadow: 0 0 0 3px rgba(8,12,26,.5), inset 0 0 0 1px rgba(255,232,170,.2), 0 10px 22px rgba(0,0,16,.4) !important; color: var(--u2-txt) !important; }
+:root.ui2[data-theme] :is(.mp-pan, .pt9-pan, .pet-list, .tw7-pan, .td9-pan, .fb-grid, .buff-box, .tdl-head, .fb-info) :is(b, h3, h4, h5, strong, label, .t, .nm) { color: #fff3cf !important; text-shadow: 0 1px 2px rgba(0,0,0,.55); }
+:root.ui2[data-theme] :is(.mp-pan, .pt9-pan, .pet-list, .tw7-pan, .td9-pan, .fb-grid, .buff-box, .tdl-head, .fb-info) :is(small, p, span, em, i, div) { color: inherit; }
+:root.ui2[data-theme] :is(.mp-pan, .pt9-pan, .tw7-pan, .td9-pan, .buff-box, .fb-info) :is(small, p, em) { color: var(--u2-mut) !important; }
+/* thẻ nội dung -> giấy lụa có vân, viền vàng, chữ mực */
+:root.ui2[data-theme] :is(.q-row, .sh6-card, .m30d, .tdl9-c, .dp-b, .fb-it, .pet-c, .tr8-note, .lu6-side, .mp-rec, .mp-rws, .pb8-card) {
+  background: url(../art/ui2/paper.webp) center / 180px !important; border: 1.5px solid #c9a35a !important; box-shadow: inset 0 0 14px rgba(160,120,40,.2), 0 3px 8px rgba(0,0,16,.3) !important; }
+:root.ui2[data-theme] :is(.q-row, .sh6-card, .m30d, .tdl9-c, .dp-b, .fb-it, .pet-c, .tr8-note, .lu6-side, .mp-rec, .mp-rws) :is(b, strong) { color: #5a2a0a !important; text-shadow: none !important; }
+:root.ui2[data-theme] .pet-c.on, :root.ui2[data-theme] .fb-it.on, :root.ui2[data-theme] .m30d.on { box-shadow: 0 0 0 2px var(--u2-ac), 0 0 12px var(--u2-ac) !important; }
+/* tab -> lam đêm, tab chọn mang màu chức năng */
+:root.ui2[data-theme] :is(.q-tabs, .sh6-tabs, .tr8-tabs) button, :root.ui2[data-theme] .q-tabs button[data-qt] { background: linear-gradient(#2a3d66, #1f2d4f) !important; border: 1.5px solid rgba(226,186,100,.55) !important; color: #dce6f5 !important; text-shadow: 0 1px 2px #000 !important; }
+:root.ui2[data-theme] :is(.q-tabs, .sh6-tabs, .tr8-tabs) button.on, :root.ui2[data-theme] .q-tabs button[data-qt].on { background: linear-gradient(var(--u2-ac), var(--u2-ac2)) !important; color: #fff !important; border-color: var(--u2-gold2) !important; box-shadow: 0 0 10px color-mix(in srgb, var(--u2-ac) 60%, transparent) !important; }
+/* phân loại tự động (js u2Scan): u2-pn = khung lớn lam đêm, u2-dk = ô tối trong khung, u2-pp = thẻ giấy lụa */
+:root.ui2[data-theme] .u2-pn { background: linear-gradient(180deg, rgba(26,38,66,.93), rgba(18,26,48,.95)) !important; border-color: var(--u2-gold) !important; color: var(--u2-txt) !important;
+  box-shadow: 0 0 0 2px rgba(8,12,26,.45), inset 0 0 0 1px rgba(255,232,170,.2), 0 10px 22px rgba(0,0,16,.4) !important; }
+:root.ui2[data-theme] .u2-dk { background: linear-gradient(#26375e, #1d2b4b) !important; border-color: rgba(226,186,100,.45) !important; color: #e8eef8 !important; box-shadow: inset 0 1px 0 rgba(255,255,255,.08) !important; }
+:root.ui2[data-theme] .u2-pp { background: url(../art/ui2/paper.webp) center / 180px !important; border-color: #c9a35a !important; box-shadow: inset 0 0 14px rgba(160,120,40,.2), 0 3px 8px rgba(0,0,16,.3) !important; color: var(--u2-ink) !important; }
+:root.ui2[data-theme] :is(.u2-pn, .u2-dk) :is(b, h3, h4, h5, strong, label) { color: #fff3cf !important; text-shadow: 0 1px 2px rgba(0,0,0,.55) !important; }
+:root.ui2[data-theme] :is(.u2-pn, .u2-dk) :is(small, p, em, span, i, div):not(.u2-pp):not(.u2-pp *):not(button):not(button *) { color: #d6e0f0 !important; }
+:root.ui2[data-theme] .u2-pp :is(b, strong) { color: #5a2a0a !important; text-shadow: none !important; }
+:root.ui2[data-theme] .u2-pp :is(small, p, em, span):not(button *) { color: #4a3a28 !important; }
+:root.ui2[data-theme] .u2-pp :is(*):not(button):not(button *):not(.rar):not(.tag) { color: #3a2a18 !important; text-shadow: none !important; }
+:root.ui2[data-theme] .u2-pp :is(b, strong) { color: #5a2a0a !important; }
