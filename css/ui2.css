@@ -941,3 +941,29 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 :root.ui2[data-theme] .result-modal.lose:has(.df9) .res-stars { zoom: .7; margin: -6px 0 !important; }
 :root.ui2[data-theme] .result-modal.lose:has(.df9) .res-rew { padding-top: 4px !important; }
 .df9-g button { padding: 4px 8px !important; } .df9-g small { display: none !important; } .df9-g img { width: 28px !important; height: 28px !important; }
+/* Khai Thiên Thất Nhật + Đua Top (3/12) */
+.kt9-tabs { display: flex; gap: 8px; margin-bottom: 8px; }
+.kt9-tabs button { position: relative; flex: 1; padding: 8px 6px; border-radius: 12px; border: 1.5px solid #3a4660; background: #252e42; color: #aeb8cc; font: 800 15px 'Baloo 2', sans-serif; cursor: pointer; }
+.kt9-tabs button.on { background: linear-gradient(#e0503a, #8e1610); color: #fff6d0; border-color: #ffd77a; box-shadow: 0 0 12px rgba(255,120,80,.45); }
+.kt9-tabs .dot { position: absolute; top: 4px; right: 8px; width: 10px; height: 10px; border-radius: 50%; background: #ff3b30; border: 2px solid #fff; }
+.kt9 .hd-tabs button { font-size: 12px !important; }
+.ev9 { display: flex; flex-direction: column; gap: 8px; }
+.ev9-h b { font: 900 18px 'Baloo 2', sans-serif; color: #f2c85b; } .ev9-h small { margin-left: 10px; font: 700 13px 'Baloo 2', sans-serif; color: #aeb8cc; }
+.ev9-b { display: grid; grid-template-columns: 1.1fr 1fr; gap: 12px; }
+.ev9-rk { display: flex; flex-direction: column; gap: 3px; padding: 8px; border-radius: 12px; background: #1b2231; border: 1px solid #3a4660; }
+.ev9-rw { display: flex; flex-direction: column; gap: 6px; }
+.ev9-rw > b { font: 900 15px 'Baloo 2', sans-serif; color: #f2c85b; }
+.ev9-rk .tg-br, .ev9-rk .tg-br span, .ev9-rk .tg-br em { color: #f3f5fa !important; } .ev9-rk .tg-br { background: #252e42 !important; }
+.ru9 { display: grid !important; grid-template-columns: 1fr 1.1fr; grid-template-rows: auto minmax(0, 1fr); gap: 12px; padding: 0 14px 12px !important; height: 100%; box-sizing: border-box; }
+.ru9 > .topbar-menu { grid-column: 1 / -1; position: relative !important; }
+.ru9-l, .ru9-r { display: flex; flex-direction: column; gap: 10px; padding: 12px 14px; border-radius: 16px; overflow-y: auto; background: linear-gradient(180deg, rgba(40,56,92,.6), rgba(10,16,34,.86)), url(../art/ui2/lacquer.webp) 0 0 / 300px; border: 2px solid var(--mc); color: #f8f4e8; }
+.ru9-cyc { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+.ru9-cyc span { display: flex; flex-direction: column; align-items: center; padding: 4px 2px; border-radius: 10px; border: 1px solid #3a4660; background: #1b2231; font: 700 10.5px 'Baloo 2', sans-serif; color: #aeb8cc; text-align: center; opacity: .6; }
+.ru9-cyc span b { font-size: 11.5px; color: var(--c); } .ru9-cyc span.on { opacity: 1; border-color: var(--c); box-shadow: 0 0 10px var(--c); }
+.ru9-pt { display: flex; flex-direction: column; align-items: center; } .ru9-pt small { font: 800 12px 'Baloo 2', sans-serif; color: #aeb8cc; } .ru9-pt b { font: 900 38px/1 'Baloo 2', sans-serif; color: var(--mc); text-shadow: 0 0 12px rgba(0,0,0,.5); } .ru9-pt span { font: 700 12px 'Baloo 2', sans-serif; color: #cfe0f5; }
+.ru9-ms { position: relative; height: 74px; margin: 0 24px 0 10px; } .ru9-ms > small { font: 800 12px 'Baloo 2', sans-serif; color: #f2c85b; } .ru9-ms .dc9-bar { top: 34px; } .ru9-ms .dc9-ch { top: 14px; }
+:root.ui2[data-theme] :is(.ru9, .kt9) .btn { border-radius: 12px !important; font: 800 15px 'Baloo 2', sans-serif !important; background: linear-gradient(180deg, #34507e, #18264a) !important; border: 2px solid #e2ba64 !important; color: #fff3cf !important; }
+:root.ui2[data-theme] :is(.ru9, .kt9) .btn.gold { background: linear-gradient(180deg, #e0a838, #8a5410) !important; border-color: #ffd77a !important; }
+:root.ui2[data-theme] :is(.ru9, .kt9) .btn::before, :root.ui2[data-theme] :is(.ru9, .kt9) .btn::after { display: none !important; }
+:root.ui2[data-theme] :is(.ru9, .kt9) .btn:disabled { filter: grayscale(.7) brightness(.8); }
+.kt9-pick { max-height: 60vh !important; }
