@@ -987,5 +987,5 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 .eq-up .ic-img, .tg-row small .ic-img { width: 16px !important; height: 16px !important; }
 :root.ui2[data-theme] .bag-w .bg-c { container-type: inline-size; } :root.ui2[data-theme] .bag-w .bg-n { top: calc(100cqw - 22px) !important; bottom: auto !important; }
 /* 3/12: tướng có chuyển động đứng (Veo) — tắt nháy 2 dáng + nhịp thở giả */
-.hd5-hero .p1.ia { animation: none; opacity: 1; }
+.hd5-hero .p1.ia { animation: none; opacity: 1; position: absolute; inset: auto; bottom: 0; left: 0; width: 100%; height: auto; aspect-ratio: 228 / 260; background-size: 800% 600%; background-repeat: no-repeat; filter: drop-shadow(0 8px 10px rgba(0,0,0,.35)); }
 .hd5-hero:has(.ia) { animation: none; }
