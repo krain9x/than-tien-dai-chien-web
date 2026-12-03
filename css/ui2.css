@@ -991,3 +991,6 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 .hd5-hero:has(.ia) { animation: none; }
 /* 3/12: mô tả kỹ năng ẩn, bấm kỹ năng mới hiện */
 .hd5-tip.hide { display: none !important; }
+/* 3/12: ô mô tả nổi cạnh kỹ năng vừa bấm */
+.hd5-tip.hd5-tip2 { position: absolute !important; bottom: auto !important; right: auto !important; width: 240px !important; z-index: 20 !important; box-shadow: 0 6px 18px rgba(0,0,0,.45); }
+.hd5-tip.hd5-tip2::after { content: ''; position: absolute; right: -8px; top: 50%; margin-top: -7px; border: 7px solid transparent; border-right: 0; border-left: 8px solid var(--u2-gold, #e8c060); }
