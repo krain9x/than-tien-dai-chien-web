@@ -878,3 +878,37 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 :root.ui2[data-theme] .hd-up .hu-row b { color: #fff3cf !important; } :root.ui2[data-theme] .hd-up .hu-row small { color: #cfe0f5 !important; }
 :root.ui2[data-theme] .hd-up .hu-row .up { color: #7dffb0 !important; }
 :root.ui2[data-theme] .hd-up .hu-row[hidden] { display: none !important; }
+/* ===== TÚI + THẦN TƯỚNG: bảng màu TRUNG TÍNH cố định (3/12) — không phụ thuộc giao diện sáng/tối =====
+   nền: xám xanh đậm #1b2231 / thẻ #252e42 / viền #3a4660 · chữ: #f3f5fa (chính) #aeb8cc (phụ) · nhấn: vàng #f2c85b
+   phẩm: q1 lục #3fae5a · q2 lam #3f86d8 · q3 tím #8a5ad8 · q4 cam #e08a2a · q5 đỏ cam #e0503a · q6 đỏ thần #c8283a */
+:root { --nt-bg: #1b2231; --nt-card: #252e42; --nt-card2: #2c3650; --nt-line: #3a4660; --nt-tx: #f3f5fa; --nt-tx2: #aeb8cc; --nt-acc: #f2c85b; }
+:root.ui2[data-theme] :is(.bag-w, .hd5-panel) { background: linear-gradient(180deg, rgba(31,39,56,.97), rgba(22,28,42,.98)) !important; border: 2px solid #4a5674 !important; box-shadow: 0 0 0 3px rgba(0,0,0,.35), 0 14px 30px rgba(0,0,0,.5) !important; }
+:root.ui2[data-theme] :is(.bag-w, .hd5-panel)::before, :root.ui2[data-theme] :is(.bag-w, .hd5-panel)::after { opacity: .55; }
+:root.ui2[data-theme] :is(.bag-w, .hd5-panel) :is(h3, h4) { color: var(--nt-acc) !important; text-shadow: none !important; border-color: var(--nt-line) !important; }
+:root.ui2[data-theme] :is(.bag-w, .hd5-panel) :is(.u2-pp, .u2-dk, .u2-pn, .hu-row, .pot, .pot-r, .hd-stats > div, .bg-c, .hd-skills .hs) { background: var(--nt-card) !important; border: 1px solid var(--nt-line) !important; box-shadow: none !important; color: var(--nt-tx) !important; border-radius: 10px !important; }
+:root.ui2[data-theme] :is(.bag-w, .hd5-panel) :is(.u2-pp, .u2-dk, .u2-pn, .hu-row, .pot, .pot-r, .hd-stats > div, .bg-c, .hd-skills .hs) :is(b, strong, i, h4, h5) { color: var(--nt-tx) !important; text-shadow: none !important; }
+:root.ui2[data-theme] :is(.bag-w, .hd5-panel) :is(.u2-pp, .u2-dk, .u2-pn, .hu-row, .pot, .pot-r, .hd-stats > div, .bg-c, .hd-skills .hs) :is(small, span:not(.bg-n):not(.hs-i), p) { color: var(--nt-tx2) !important; text-shadow: none !important; }
+:root.ui2[data-theme] .hd5-panel .pot { padding: 8px 10px !important; } :root.ui2[data-theme] .hd5-panel .pot-r { margin-top: 5px; padding: 5px 10px !important; background: var(--nt-card2) !important; opacity: .55; }
+:root.ui2[data-theme] .hd5-panel .pot-r.on { opacity: 1; border-left: 3px solid var(--nt-acc) !important; } :root.ui2[data-theme] .hd5-panel .pot-r.on b { color: var(--nt-acc) !important; }
+:root.ui2[data-theme] .hd5-panel .hd-stats b { color: #fff !important; font-size: 17px !important; } :root.ui2[data-theme] .hd5-panel .hd-stats span { color: var(--nt-tx2) !important; }
+:root.ui2[data-theme] .hd5-panel .hd5-tabs button, :root.ui2[data-theme] .bag-tabs button { background: var(--nt-card) !important; border: 1px solid var(--nt-line) !important; color: var(--nt-tx2) !important; box-shadow: none !important; }
+:root.ui2[data-theme] .hd5-panel .hd5-tabs button.on, :root.ui2[data-theme] .bag-tabs button.on { background: linear-gradient(#3a4a6e, #2c3854) !important; color: var(--nt-acc) !important; border-color: var(--nt-acc) !important; }
+:root.ui2[data-theme] .hd5-panel .hd6-up { bottom: 8px !important; }
+:root.ui2[data-theme] .hd5-panel .hd6-up small { color: #fff3cf !important; }
+:root.ui2[data-theme] .hd5-panel .xp9-bar { border-color: var(--nt-line) !important; }
+/* ô vật phẩm kiểu thẻ: icon to trên nền màu phẩm, số ở góc, tên ở dưới */
+:root.ui2[data-theme] .bag-w .bg-grid { grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)) !important; gap: 10px !important; }
+:root.ui2[data-theme] .bag-w .bg-c { padding: 0 0 6px !important; gap: 4px !important; background: transparent !important; border: 0 !important; overflow: visible; }
+:root.ui2[data-theme] .bag-w .bg-ic { width: 100% !important; height: auto !important; aspect-ratio: 1; display: grid; place-items: center; border-radius: 10px; border: 2px solid rgba(255,255,255,.22); box-shadow: inset 0 0 14px rgba(0,0,0,.35), 0 3px 6px rgba(0,0,0,.4);
+  background: radial-gradient(circle at 50% 35%, var(--q1, #4a5a7a), var(--q2, #252e42)); }
+:root.ui2[data-theme] .bag-w .bg-ic img, :root.ui2[data-theme] .bag-w .bg-ic .ic-img { width: 72% !important; height: 72% !important; object-fit: contain; border: 0 !important; background: none !important; margin: 0 !important; filter: drop-shadow(0 3px 3px rgba(0,0,0,.45)); }
+:root.ui2[data-theme] .bag-w .bg-c > b { font-size: 12px !important; font-weight: 700; line-height: 1.2; text-align: center; color: var(--nt-tx) !important; }
+:root.ui2[data-theme] .bag-w .bg-n { position: absolute; right: 6px; top: calc(100% - 46px); font: 900 14px 'Baloo 2', sans-serif !important; color: #fff !important; text-shadow: 0 1px 2px #000, 0 0 3px #000 !important; }
+:root.ui2[data-theme] .bag-w .bg-c:has(.bg-bar) .bg-n { top: auto; }
+:root.ui2[data-theme] .bag-w .bg-bar { width: 100%; } :root.ui2[data-theme] .bag-w .bg-bar em { color: #fff !important; }
+.bg-c.q1 { --q1: #5ad07a; --q2: #1f6a35; } .bg-c.q2 { --q1: #5aa8f0; --q2: #1d4a86; } .bg-c.q3 { --q1: #b088f0; --q2: #4a2a8a; } .bg-c.q4 { --q1: #f0ac50; --q2: #8a4a12; } .bg-c.q5 { --q1: #f07a5a; --q2: #8a2414; } .bg-c.q6 { --q1: #f05a6a; --q2: #7a0e1e; }
+.bg-c.qf-R { --q1: #5aa8f0; --q2: #1d4a86; } .bg-c.qf-SR { --q1: #b088f0; --q2: #4a2a8a; } .bg-c.qf-SSR { --q1: #f0ac50; --q2: #8a4a12; } .bg-c.qf-SSRP { --q1: #f07a5a; --q2: #8a2414; } .bg-c.qf-UR, .bg-c.qf-URP { --q1: #f05a6a; --q2: #7a0e1e; }
+.bg-c.t-R { --q1: #5aa8f0; --q2: #1d4a86; } .bg-c.t-SR { --q1: #b088f0; --q2: #4a2a8a; } .bg-c.t-SSR { --q1: #f0ac50; --q2: #8a4a12; } .bg-c.t-SSRP { --q1: #f07a5a; --q2: #8a2414; } .bg-c.t-UR, .bg-c.t-URP { --q1: #f05a6a; --q2: #7a0e1e; }
+.bg9-tip { margin: 10px 4px 0; font: 600 12.5px 'Baloo 2', sans-serif; color: var(--nt-tx2); }
+:root.ui2[data-theme] .bag-w .bg-c .btn.small { font-size: 12px !important; padding: 2px 12px !important; }
+.xp9-cost { display: flex; align-items: center; gap: 4px; font: 700 12.5px "Baloo 2", sans-serif; color: #aeb8cc; } .xp9-cost b { color: #f2c85b; } .xp9-cost b.no { color: #ff7a6a; } .xp9-cost .ic-img { width: 16px !important; height: 16px !important; }
