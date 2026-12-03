@@ -497,3 +497,26 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 :root.ui2[data-theme] .tc7 .tm-state:has(small) > * { background: none !important; padding: 0 !important; font-size: 10px !important; }
 :root.ui2[data-theme] .tc7 .tm-state small { color: #cfe0f5 !important; }
 :root.ui2[data-theme] .result-modal .res-hero em { font-size: 12.5px !important; }
+/* ===== B5 (3/12): CHUYỂN ĐỘNG + CHẤM 2 CẤP ===== */
+/* nút: nhún khi bấm, bật lại khi thả (dùng thuộc tính scale riêng nên không đè transform sẵn có) */
+:root.ui2 :is(.btn, .h4-ic, .ic-btn, .hud-round, .h4-c, .h4-main, .h4-go, .h4-gear, .h4-mx, .resbar span, .h4-track, .hc2, .tb4-back) { transition: scale .18s cubic-bezier(.3,1.8,.5,1); }
+:root.ui2 :is(.btn, .h4-ic, .ic-btn, .hud-round, .h4-gear, .h4-mx, .resbar span, .tb4-back):active { scale: .9; transition-duration: .06s; }
+:root.ui2 :is(.h4-c, .h4-main, .h4-track, .hc2):active { scale: .97; transition-duration: .06s; }
+:root.ui2 .h4-ic:active img, :root.ui2 .h4-main:active, :root.ui2 .h4-c:active { transform: none !important; }
+/* màn mở: mờ dần + trượt nhẹ; khung/bảng nổi lên */
+@keyframes u2Fade { from { opacity: 0; } }
+@keyframes u2Rise { from { opacity: 0; translate: 0 14px; scale: .97; } }
+@keyframes u2Pop { 0% { opacity: 0; scale: .86; } 70% { opacity: 1; scale: 1.02; } 100% { scale: 1; } }
+:root.ui2 .screen { animation: u2Fade .22s ease-out; }
+:root.ui2 :is(.hd5-panel, .bag-w, .u2-frame, .h4-cards, .h4-nav) { animation: u2Rise .32s cubic-bezier(.2,.9,.3,1) both; }
+:root.ui2 .h4-nav { animation-delay: .06s; } :root.ui2 .h4-cards { animation-delay: .03s; }
+:root.ui2 :is(.pz-panel, .res-box) { animation: u2Pop .34s cubic-bezier(.2,.9,.3,1) both; }
+:root.ui2 .res-box { animation-delay: .5s; } :root.ui2 .result-modal .res-btns { animation: u2Rise .3s ease-out .7s both; }
+:root.ui2 .result-modal .res-rew span { animation: u2Pop .3s ease-out both; }
+:root.ui2 .result-modal .res-rew span:nth-child(1) { animation-delay: .62s; } :root.ui2 .result-modal .res-rew span:nth-child(2) { animation-delay: .7s; } :root.ui2 .result-modal .res-rew span:nth-child(3) { animation-delay: .78s; } :root.ui2 .result-modal .res-rew span:nth-child(n+4) { animation-delay: .86s; }
+:root.ui2 .cp6 .cp-card { animation: u2Pop .3s cubic-bezier(.2,.9,.3,1) both; } :root.ui2 .cp6 .cp-card:nth-child(2) { animation-delay: .06s; } :root.ui2 .cp6 .cp-card:nth-child(3) { animation-delay: .12s; }
+/* chấm 2 cấp: đỏ = có thưởng/việc cần làm (nhịp đập nhẹ), vàng = tính năng mới */
+@keyframes u2Dot { 0%, 100% { scale: 1; } 50% { scale: 1.22; } }
+:root.ui2[data-theme] .home4 .dot:not(.dot2) { animation: u2Dot 1.6s ease-in-out infinite; }
+:root.ui2[data-theme] .home4 .dot.dot2 { background: radial-gradient(circle at 40% 35%, #fff3b0, #f0b020) !important; border-color: #fff !important; box-shadow: 0 0 6px rgba(255,210,80,.8) !important; animation: none; }
+@media (prefers-reduced-motion: reduce) { :root.ui2 * { animation-duration: .01s !important; animation-iteration-count: 1 !important; transition-duration: .01s !important; } }
