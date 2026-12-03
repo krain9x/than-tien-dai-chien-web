@@ -986,3 +986,6 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 :root.ui2[data-theme] .bag-tabs button { font-size: 13px !important; padding-left: 10px !important; padding-right: 10px !important; }
 .eq-up .ic-img, .tg-row small .ic-img { width: 16px !important; height: 16px !important; }
 :root.ui2[data-theme] .bag-w .bg-c { container-type: inline-size; } :root.ui2[data-theme] .bag-w .bg-n { top: calc(100cqw - 22px) !important; bottom: auto !important; }
+/* 3/12: tướng có chuyển động đứng (Veo) — tắt nháy 2 dáng + nhịp thở giả */
+.hd5-hero .p1.ia { animation: none; opacity: 1; }
+.hd5-hero:has(.ia) { animation: none; }
