@@ -1040,3 +1040,38 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 .eq9-set { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; } .eq9-set img { width: 20px; height: 20px; } .eq9-set b { color: var(--nt-tx, #fff); }
 .eq9-set span { font-size: 11.5px; padding: 2px 7px; border-radius: 7px; background: var(--nt-card, #252e42); color: #7d889e; } .eq9-set span.on { color: #b9e6a0; background: rgba(95,224,138,.12); }
 @media (max-height: 460px) { .eq9 { height: 95%; } .eq9-col { flex-basis: 116px; } .eq9-sl .eq-ic { width: 36px; height: 36px; flex-basis: 36px; } .eq9-cur { min-height: 76px; } }
+
+/* ===== 4/12 ĐỢT SỬA GIAO DIỆN (báo cáo agy) ===== */
+/* 1. Màn đăng nhập: lớp phủ tối đáy màn để chữ phụ đọc được; nút Google đồng bộ kiểu nút game */
+.ent-login::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 26%; pointer-events: none; z-index: 1;
+  background: linear-gradient(180deg, rgba(16,12,28,0) 0%, rgba(16,12,28,.78) 55%, rgba(16,12,28,.92) 100%); }
+.ent-login .ent-mid, .ent-login .ent-ver, .ent-login .ent-warn2, .ent-login .ent-top { z-index: 2; }
+.ent-login .ent-tos, .ent-login .ent-acc { color: #f3ede2; text-shadow: 0 1px 3px #000; }
+.ent-login .ent-acc a { color: #ffd24c; font-weight: 800; }
+:root .lg-g, :root[data-night] .lg-g { background: linear-gradient(180deg, #3b2a52, #2b1b3c) !important; color: #fff4d6 !important; border: 2px solid #e6b85c !important; border-radius: 22px !important; box-shadow: 0 3px 0 #1a1024 !important; }
+.lg-acc .lg-g b { background: #fff !important; color: #4285f4 !important; border: 0 !important; }
+.ent-top .ent-ib { background: rgba(43,27,56,.82) !important; border: 1.5px solid #e6b85c !important; color: #ffe9b0 !important; }
+/* 2. Chiêu mộ: khung chữ thông tin có nền mờ tối, chữ không chìm vào tranh */
+.gc2-info { background: linear-gradient(180deg, rgba(20,12,34,.72), rgba(20,12,34,.55)); border: 1px solid rgba(230,184,92,.45); border-radius: 14px; padding: 10px 12px !important; backdrop-filter: blur(2px); }
+.gc2-info .gc2-desc, .gc2-info .gc2-type, .gc2-info .gc2-feat small, .gc2-info .gc2-tok { color: #f3ede2 !important; text-shadow: 0 1px 2px #000; }
+/* 3. Linh Thú: tên linh thú chưa có vẫn đọc rõ; nút hành động rõ ràng */
+.pt9 .pet-c b { color: #2d1b0e !important; text-shadow: none !important; }
+.pt9 .pet-c.no b { color: #5c4d3c !important; }
+.pt9 .pet-c small { color: #6a5a40 !important; }
+:root.ui2[data-theme] .pt9 .pet-c b, :root.ui2[data-theme][data-night] .pt9 .pet-c b { color: #2d1b0e !important; text-shadow: none !important; } :root.ui2[data-theme] .pt9 .pet-c.no b { color: #5c4d3c !important; } :root.ui2[data-theme] .pt9 .pet-c small { color: #6a5a40 !important; }
+.pt9 .pet-btns { display: grid !important; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pt9 .pet-btns .btn { margin: 0 !important; min-height: 44px; font-weight: 800; }
+.pt9 .pet-btns .btn:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.pt9 .pet-btns .btn:disabled { opacity: .55; filter: grayscale(.4); }
+/* 4. Thanh tiến độ nhiệm vụ: rãnh tối, phần đầy mới sáng (0/5 không còn trông như đầy) */
+.lh9-bar, :root[data-night] .lh9-bar { background: #232b3e !important; box-shadow: inset 0 1px 2px rgba(0,0,0,.5); }
+/* 5. Bản đồ ải: số thể lực trên nút Vào trận nổi rõ; tên chương 1 dòng */
+.mp-go small { display: inline-flex; align-items: center; gap: 2px; margin-left: 6px; padding: 1px 8px; border-radius: 10px; background: rgba(60,8,10,.65); color: #fff !important; font-weight: 900; text-shadow: 0 1px 0 #4a090c; }
+.mp6.v2 .mp-ch b { white-space: nowrap !important; text-overflow: ellipsis; max-height: none !important; line-height: 1.2 !important; bottom: 15px !important; }
+.mp-chs { -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent); mask-image: linear-gradient(90deg, #000 92%, transparent); }
+/* 6. Trang bị: ô trống xám mờ, không hiện huy hiệu bộ */
+.eq9-sl.empty .eq-ic { filter: grayscale(1); opacity: .35; }
+.eq9-sl.empty .eq-ic .eq-set { display: none; }
+/* 7. Thiếu tài nguyên: nút mua/nâng cấp báo đỏ */
+.cant-afford small, .cant-afford .price, small.cant-afford { color: #ff6b6b !important; }
+.sh6-buy.cant-afford { color: #ffb3b3 !important; filter: saturate(.6); }
