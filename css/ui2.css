@@ -967,3 +967,22 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 :root.ui2[data-theme] :is(.ru9, .kt9) .btn::before, :root.ui2[data-theme] :is(.ru9, .kt9) .btn::after { display: none !important; }
 :root.ui2[data-theme] :is(.ru9, .kt9) .btn:disabled { filter: grayscale(.7) brightness(.8); }
 .kt9-pick { max-height: 60vh !important; }
+/* Kho vật phẩm (3/12) */
+.it9-c { cursor: pointer; } .it9-c:hover .bg-ic { filter: brightness(1.15); }
+.it9-dot { position: absolute; top: -3px; right: -3px; width: 11px; height: 11px; border-radius: 50%; background: #ff3b30; border: 2px solid #fff; }
+.it9-h { display: flex; gap: 14px; align-items: center; } .it9-big { width: 92px !important; height: 92px !important; flex: none; display: grid; place-items: center; border-radius: 14px; }
+.it9-big img { width: 76% !important; height: 76% !important; }
+.it9-h small { font: 700 12px 'Baloo 2', sans-serif; color: #aeb8cc; } .it9-h b { display: block; font: 900 26px/1 'Baloo 2', sans-serif; color: #fff; } .it9-h p { margin: 4px 0 0; font: 600 13.5px/1.4 'Baloo 2', sans-serif; color: #dfe8f5; }
+.it9-q { display: flex; align-items: center; gap: 6px; padding: 8px; border-radius: 12px; background: #1b2231; border: 1px solid #3a4660; }
+.it9-q button:not(.btn) { min-width: 36px; height: 32px; border-radius: 8px; border: 1px solid #4a5674; background: #252e42; color: #f3f5fa; font: 800 14px 'Baloo 2', sans-serif; cursor: pointer; }
+.it9-q > b { min-width: 34px; text-align: center; font: 900 20px 'Baloo 2', sans-serif; color: #f2c85b; } .it9-q .btn { margin-left: auto; }
+.it9-sh { margin: 4px 0 0; font: 900 14px 'Baloo 2', sans-serif; color: #f2c85b; } .tg-row.lk { opacity: .55; }
+.q1t { color: #7fe8a0 !important; } .q2t { color: #8ec4ff !important; } .q3t { color: #c8a8ff !important; } .q4t { color: #ffc070 !important; } .q5t { color: #ff9a7a !important; } .q6t { color: #ff7a8a !important; }
+.it9-sel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; } .it9-sel button { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px; border-radius: 12px; border: 1px solid #4a5674; background: #252e42; cursor: pointer; }
+.it9-sel b { font: 900 15px 'Baloo 2', sans-serif; color: #f3f5fa; } .it9-sel small { font: 700 11.5px 'Baloo 2', sans-serif; color: #aeb8cc; } .it9-sel img { width: 44px; height: 44px; object-fit: contain; }
+.it9-salv { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; padding: 8px 10px; border-radius: 12px; background: #252e42; border: 1px solid #3a4660; }
+.it9-salv > b { font: 900 14px 'Baloo 2', sans-serif; color: #f2c85b; } .it9-salv .btn { display: inline-flex !important; align-items: center; gap: 3px; } .it9-salv .ic-img { width: 16px !important; height: 16px !important; }
+.it9-sv { font: 700 11px 'Baloo 2', sans-serif; color: #ff9a7a !important; cursor: pointer; } [data-salv1] { cursor: pointer; }
+:root.ui2[data-theme] .bag-tabs button { font-size: 13px !important; padding-left: 10px !important; padding-right: 10px !important; }
+.eq-up .ic-img, .tg-row small .ic-img { width: 16px !important; height: 16px !important; }
+:root.ui2[data-theme] .bag-w .bg-c { container-type: inline-size; } :root.ui2[data-theme] .bag-w .bg-n { top: calc(100cqw - 22px) !important; bottom: auto !important; }
