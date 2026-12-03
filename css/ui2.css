@@ -989,3 +989,5 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 /* 3/12: tướng có chuyển động đứng (Veo) — tắt nháy 2 dáng + nhịp thở giả */
 .hd5-hero .p1.ia { animation: none; opacity: 1; position: absolute; top: auto; right: auto; bottom: 0; left: 0; width: 100%; height: 85.5%; background-size: 800% 600%; background-repeat: no-repeat; }
 .hd5-hero:has(.ia) { animation: none; }
+/* 3/12: mô tả kỹ năng ẩn, bấm kỹ năng mới hiện */
+.hd5-tip.hide { display: none !important; }
