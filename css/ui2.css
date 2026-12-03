@@ -861,3 +861,20 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 .dc9, .wb9, .ll9 { grid-template-rows: auto minmax(0, 1fr); padding: 0 14px 12px !important; height: 100%; box-sizing: border-box; }
 :is(.dc9, .wb9, .ll9) > .topbar-menu { grid-column: 1 / -1; position: relative !important; }
 .ll9-board { height: 100%; width: auto; max-width: 100%; justify-self: center; aspect-ratio: 1; }
+/* Kinh nghiệm tướng (3/12) */
+.xp9 { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+.xp9-bar { position: relative; height: 18px; border-radius: 10px; background: rgba(6,12,28,.8); border: 1.5px solid #e2ba64; overflow: hidden; }
+.xp9-bar i { position: absolute; left: 0; top: 0; bottom: 0; background: linear-gradient(90deg, #5ae07a, #f6d68a); box-shadow: 0 0 10px rgba(120,255,160,.5); }
+.xp9-bar span { position: relative; display: block; text-align: center; font: 800 12px/18px 'Baloo 2', sans-serif; color: #fff; text-shadow: 0 1px 2px #000; }
+.xp9-dan { display: flex; gap: 6px; flex-wrap: wrap; }
+.xp9-dan span { display: flex; align-items: center; gap: 2px; padding: 1px 8px 1px 2px; border-radius: 12px; background: rgba(6,12,28,.6); border: 1px solid var(--c); }
+.xp9-dan em { font: 800 12.5px 'Baloo 2', sans-serif; font-style: normal; color: #fff3cf; }
+.dan-ic { width: 24px !important; height: 24px !important; object-fit: contain; }
+.res-xp { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; font: 800 13.5px 'Baloo 2', sans-serif; color: #b8ffcf; }
+.res-xp span { display: flex; align-items: center; gap: 4px; } .res-xp .dan-ic { width: 20px !important; height: 20px !important; }
+.res-xp .up img { width: 26px; height: 26px; border-radius: 6px; border: 1.5px solid #f6d68a; } .res-xp .up b { color: #ffd34d; margin-right: 4px; }
+.res-xp .acc { color: #ffd34d; text-shadow: 0 0 8px rgba(255,210,80,.6); }
+:root.ui2[data-theme] .hd-up .hu-row { background: linear-gradient(180deg, rgba(40,56,92,.55), rgba(10,16,34,.8)) !important; border: 1.5px solid rgba(226,186,100,.5) !important; border-radius: 12px !important; color: #f8f4e8 !important; }
+:root.ui2[data-theme] .hd-up .hu-row b { color: #fff3cf !important; } :root.ui2[data-theme] .hd-up .hu-row small { color: #cfe0f5 !important; }
+:root.ui2[data-theme] .hd-up .hu-row .up { color: #7dffb0 !important; }
+:root.ui2[data-theme] .hd-up .hu-row[hidden] { display: none !important; }
