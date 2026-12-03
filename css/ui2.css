@@ -912,3 +912,32 @@ body:has(.modal) .hint-tap2 { display: none !important; }
 .bg9-tip { margin: 10px 4px 0; font: 600 12.5px 'Baloo 2', sans-serif; color: var(--nt-tx2); }
 :root.ui2[data-theme] .bag-w .bg-c .btn.small { font-size: 12px !important; padding: 2px 12px !important; }
 .xp9-cost { display: flex; align-items: center; gap: 4px; font: 700 12.5px "Baloo 2", sans-serif; color: #aeb8cc; } .xp9-cost b { color: #f2c85b; } .xp9-cost b.no { color: #ff7a6a; } .xp9-cost .ic-img { width: 16px !important; height: 16px !important; }
+/* Cộng Hưởng / Gợi ý thua (3/12) */
+.rs9-top { display: flex; align-items: center; gap: 8px; padding: 8px; border-radius: 12px; background: #252e42; border: 1px solid #3a4660; }
+.rs9-top span { position: relative; } .rs9-top img, .rs9-s img { width: 56px; height: 56px; border-radius: 10px; border: 2px solid #f2c85b; object-fit: cover; display: block; }
+.rs9-top em, .rs9-s em { position: absolute; left: 0; right: 0; bottom: -2px; text-align: center; font: 900 11px 'Baloo 2', sans-serif; font-style: normal; color: #fff; text-shadow: 0 1px 2px #000; }
+.rs9-lv { margin-left: auto; text-align: center; } .rs9-lv small { display: block; font: 700 11px 'Baloo 2', sans-serif; color: #aeb8cc; } .rs9-lv b { font: 900 30px/1 'Baloo 2', sans-serif; color: #f2c85b; }
+.rs9-g { display: flex; flex-wrap: wrap; gap: 8px; }
+.rs9-s { position: relative; width: 64px; height: 64px; border-radius: 12px; border: 1.5px dashed #4a5674; background: #1b2231; display: grid; place-items: center; cursor: pointer; padding: 0; color: #aeb8cc; }
+.rs9-s b { font: 900 26px 'Baloo 2', sans-serif; color: #6a7898; } .rs9-s.on { border-style: solid; border-color: #4fd6c4; } .rs9-s.on img { border-color: #4fd6c4; width: 60px; height: 60px; }
+.rs9-s i { position: absolute; top: -6px; right: -6px; width: 18px; height: 18px; border-radius: 50%; background: #c2503a; color: #fff; font: 800 11px/18px 'Baloo 2', sans-serif; font-style: normal; }
+.rs9-s.lk { cursor: default; opacity: .55; } .rs9-s.lk small { font: 700 10px 'Baloo 2', sans-serif; text-align: center; }
+.rs9-pick { display: flex; flex-wrap: wrap; gap: 6px; max-height: 190px; overflow-y: auto; padding: 8px; border-radius: 12px; background: #1b2231; border: 1px solid #3a4660; }
+.rs9-pick button { position: relative; display: flex; flex-direction: column; align-items: center; width: 70px; padding: 4px 2px; border-radius: 10px; border: 1px solid #3a4660; background: #252e42; cursor: pointer; }
+.rs9-pick img { width: 52px; height: 52px; border-radius: 8px; object-fit: cover; } .rs9-pick small { font: 700 10px 'Baloo 2', sans-serif; color: #f3f5fa; white-space: nowrap; overflow: hidden; max-width: 66px; } .rs9-pick em { font: 800 10px 'Baloo 2', sans-serif; font-style: normal; color: #f2c85b; }
+.rs9-btn { margin-right: 8px; background: linear-gradient(#2a8a6a, #145040) !important; border: 1.5px solid #8fe0c8 !important; color: #eafff8 !important; }
+.df9 { width: min(560px, 92%); padding: 10px 14px; border-radius: 14px; background: rgba(27,34,49,.95); border: 1.5px solid #e0503a; }
+.df9 > b { font: 900 16px 'Baloo 2', sans-serif; color: #ffb0a0; } .df9 > small { margin-left: 10px; font: 700 12.5px 'Baloo 2', sans-serif; color: #aeb8cc; } .df9 em { font-style: normal; color: #f3f5fa; } .df9 em.no { color: #ff7a6a; }
+.df9-g { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.df9-g button { display: flex; align-items: center; gap: 6px; padding: 6px 8px; border-radius: 10px; border: 1px solid #3a4660; background: #252e42; cursor: pointer; text-align: left; }
+.df9-g img { width: 34px; height: 34px; object-fit: contain; flex: none; } .df9-g b { display: block; font: 800 12.5px 'Baloo 2', sans-serif; color: #f3f5fa; } .df9-g small { display: block; font: 600 11px 'Baloo 2', sans-serif; color: #aeb8cc; } .df9-g i { margin-left: auto; color: #f2c85b; font-style: normal; font-weight: 900; }
+:root.ui2[data-theme] .result-modal.lose:has(.df9) :is(.res-team, > .hint) { display: none !important; }
+:root.ui2[data-theme] .result-modal.lose:has(.df9) .res-stars span { font-size: 40px !important; }
+:root.ui2[data-theme] .result-modal.lose:has(.df9) .res-box { gap: 4px !important; padding: 8px 14px !important; }
+:root.ui2[data-theme] .result-modal.lose:has(.df9) .res-rew span { min-height: 44px !important; }
+.df9 { padding: 8px 12px !important; } .df9-g { margin-top: 6px !important; }
+:root.ui2[data-theme] .result-modal.lose:has(.df9) p.hint, :root.ui2[data-theme] .result-modal.lose:has(.df9) .res-team { display: none !important; }
+:root.ui2[data-theme] .result-modal.lose:has(.df9) .res-title { zoom: .7; }
+:root.ui2[data-theme] .result-modal.lose:has(.df9) .res-stars { zoom: .7; margin: -6px 0 !important; }
+:root.ui2[data-theme] .result-modal.lose:has(.df9) .res-rew { padding-top: 4px !important; }
+.df9-g button { padding: 4px 8px !important; } .df9-g small { display: none !important; } .df9-g img { width: 28px !important; height: 28px !important; }
