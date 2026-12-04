@@ -119,3 +119,16 @@
 :root.ui2[data-theme] .home4 .h4-side .h4-ic span::before, :root.ui2[data-theme] .home4 .h4-side .h4-ic span::after { display: none !important; }
 :root.ui2[data-theme] .home4 .dot { border: 1.5px solid #f5c869 !important; background: radial-gradient(circle at 40% 35%, #ff6a50, #e0241a) !important; width: 10px !important; height: 10px !important; }
 :root.ui2[data-theme] .home4::before { display: none !important; }   /* vòng neo chân: vị trí lệch → tắt, làm lại bằng canvas sau */
+/* --- 4/12 phản hồi chủ game: nhóm icon KHÔNG khung (icon tròn viền vàng nổi + nhãn viên thuốc tối bên dưới), chân thẻ màu tối như cũ --- */
+:root.ui2[data-theme] .h4-side, :root.ui2[data-theme] .home4 .h4-acts, :root.ui2[data-theme] .h4-nav { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }
+:root.ui2[data-theme] :is(.h4-nav, .home4 .h4-acts)::before, :root.ui2[data-theme] :is(.h4-nav, .home4 .h4-acts)::after { display: none !important; }
+:root.ui2[data-theme] .home4 .h4-acts > .h4-ic + .h4-ic, :root.ui2[data-theme] .h4-nav > .h4-ic + .h4-ic, :root.ui2[data-theme] .h4-side .h4-ic + .h4-ic { border: 0 !important; padding-top: 0 !important; }
+:root.ui2[data-theme] .h4-side .h4-ic { flex-direction: column !important; padding: 0 !important; min-height: 0; gap: 0 !important; }
+:root.ui2[data-theme] :is(.h4-side, .home4 .h4-acts, .h4-nav) .h4-ic img { border-radius: 50% !important; background: radial-gradient(circle at 50% 35%, #34507e, #18264a) !important; box-shadow: 0 0 0 2px var(--tc-gold), 0 3px 8px rgba(0,0,0,.45) !important; }
+:root.ui2[data-theme] .home4 :is(.h4-side, .h4-acts, .h4-nav) .h4-ic span { display: inline-block; margin-top: -6px !important; padding: 2px 10px 3px !important; border-radius: 10px !important;
+  background: rgba(14,20,36,.88) !important; border: 1px solid rgba(230,185,92,.35) !important; color: #fff8eb !important; font-size: 13px !important; font-weight: 800; text-shadow: none !important; position: relative; z-index: 1; }
+/* chân thẻ Thử Luyện / Chiêu Mộ: dải tối như bảng cũ */
+:root.ui2[data-theme] .h4-c b { background: linear-gradient(180deg, rgba(8,12,24,0), rgba(8,12,24,.78) 40%, rgba(8,12,24,.92)) !important; color: #fff8eb !important; text-shadow: 0 2px 4px rgba(0,0,0,.9) !important; border-top: 0 !important; }
+:root.ui2[data-theme] .home4 :is(.h4-side, .h4-acts, .h4-nav) { box-shadow: none !important; background: none !important; border: 0 !important; }
+:root.ui2[data-theme] .home4 .h4-side .h4-ic img { width: 46px !important; height: 46px !important; }
+:root.ui2[data-theme] .home4 .h4-side { gap: 10px !important; }
