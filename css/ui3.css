@@ -9,7 +9,7 @@
 }
 
 /* ---------- LỀ AN TOÀN (tai thỏ / màn cong) ---------- */
-:root.ui2 .screen { padding-left: max(env(safe-area-inset-left), 0px); padding-right: max(env(safe-area-inset-right), 0px); }
+/* (bỏ 4/12: game đã có --sal/--sar cho tai thỏ, thêm nữa thành lùi 2 lần) */
 
 /* ---------- NÚT: 1 hệ thống 3 cấp ---------- */
 /* Chính (đỏ son, viền vàng): gold / red / big */
