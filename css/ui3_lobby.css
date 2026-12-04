@@ -14,35 +14,44 @@
 :root.ui2[data-theme] .home4.h4-v3 .h4-prof { top: 8px !important; left: 10px !important; }
 :root.ui2[data-theme] .home4.h4-v3 .h4-gear { top: 13px !important; width: 44px !important; height: 44px !important; }
 
-/* Thanh tài nguyên trên phải */
-:root.ui2[data-theme] .home4.h4-v3 > .resbar { top: 8px !important; right: 14px !important; gap: 6px !important; }
-:root.ui2[data-theme] .home4.h4-v3 > .resbar span { min-height: 32px !important; font-size: 14.5px !important; padding: 1px 10px 1px 6px !important; background: rgba(13, 20, 38, .86) !important; border: 1px solid rgba(230, 185, 92, .62) !important; }
+/* Thanh tài nguyên trên phải: cùng bề rộng 372px với khối thẻ phải, chừa đủ chỗ cho dấu + */
+:root.ui2[data-theme] .home4.h4-v3 > .resbar {
+  top: 8px !important; right: 14px !important; width: 372px !important; gap: 5px !important; justify-content: space-between !important;
+}
+:root.ui2[data-theme] .home4.h4-v3 > .resbar span {
+  min-height: 28px !important; height: 28px !important; font-size: 12.5px !important;
+  padding: 0 22px 0 6px !important;
+  background: rgba(13, 20, 38, .88) !important; border: 1.5px solid rgba(230, 185, 92, .72) !important;
+}
 
-/* Hệ thống nút icon tròn không khung bao — gọn, thoáng sân đài tướng, chạm >= 44px */
-:root.ui2[data-theme] .home4.h4-v3 :is(.h4-side, .h4-acts, .h4-nav, .h4-dock) {
+/* Hệ thống nút icon tròn không khung bao — gọn, thoáng sân đài tướng, vùng chạm >= 44px */
+:root.ui2[data-theme] .home4.h4-v3 :is(.h4-side, .h4-acts, .h4-nav) {
   background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 :is(.h4-side, .h4-acts, .h4-dock) .h4-ic {
   position: relative; display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: center;
-  min-width: 56px !important; min-height: 52px !important; padding: 0 2px !important; margin: 0 !important;
+  width: auto !important; min-width: 56px !important; min-height: 50px !important; padding: 0 2px !important; margin: 0 !important;
   background: none !important; border: 0 !important; box-shadow: none !important; cursor: pointer;
-  transition: transform .14s ease, filter .14s ease;
 }
-:root.ui2[data-theme] .home4.h4-v3 :is(.h4-side, .h4-acts, .h4-dock) .h4-ic:active:not(.locked) { transform: scale(.93); }
+:root.ui2[data-theme] .home4.h4-v3 .h4-ic::before { display: none !important; }
 :root.ui2[data-theme] .home4.h4-v3 .h4-ic .h4-iw {
-  position: relative; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%;
-  background: radial-gradient(circle at 50% 32%, #314d7c 0%, #162344 76%, #0f1830 100%);
-  border: 1.5px solid var(--tc-gold);
-  box-shadow: inset 0 1px 0 rgba(255, 236, 179, .38), 0 4px 10px rgba(4, 8, 20, .55);
+  position: relative !important; display: grid !important; place-items: center !important;
+  width: 42px !important; height: 42px !important; padding: 0 !important; margin: 0 !important;
+  border-radius: 50% !important; font-style: normal !important;
+  background: radial-gradient(circle at 50% 32%, #314d7c 0%, #162344 76%, #0f1830 100%) !important;
+  border: 1.5px solid var(--tc-gold) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 236, 179, .38), 0 4px 10px rgba(4, 8, 20, .55) !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-ic .h4-iw img {
-  width: 34px !important; height: 34px !important; object-fit: contain !important;
-  border-radius: 50% !important; background: none !important; box-shadow: none !important; border: 0 !important; margin: 0 !important;
+  width: 34px !important; height: 34px !important; padding: 0 !important; margin: 0 !important;
+  object-fit: contain !important; border-radius: 50% !important;
+  background: none !important; box-shadow: none !important; border: 0 !important; filter: none !important;
 }
-:root.ui2[data-theme] .home4.h4-v3 .h4-ic > span:last-of-type {
+:root.ui2[data-theme] .home4.h4-v3 .h4-ic > span {
   display: inline-block !important; margin-top: -6px !important; padding: 1.5px 8px 2px !important;
-  border-radius: 9px !important; background: rgba(12, 18, 34, .9) !important;
-  border: 1px solid rgba(230, 185, 92, .38) !important;
+  min-width: 0 !important; border-radius: 9px !important;
+  background: rgba(12, 18, 34, .92) !important;
+  border: 1px solid rgba(230, 185, 92, .42) !important;
   color: var(--tc-t-dark) !important; font: 800 11.5px/1.15 'Baloo 2', sans-serif !important;
   white-space: nowrap !important; text-shadow: 0 1px 2px rgba(0, 0, 0, .85) !important; position: relative; z-index: 2;
 }
@@ -56,20 +65,22 @@
 
 /* 1A. Cột trái gọn: Xếp Hạng · Tiên Minh · Hộp Thư · Thành Tựu · Tiên Lục */
 :root.ui2[data-theme] .home4.h4-v3 > .h4-side {
-  position: absolute !important; left: 10px !important; top: 66px !important; bottom: auto !important;
-  display: flex !important; flex-direction: column !important; align-items: center !important; gap: 6px !important; z-index: 6;
+  position: absolute !important; left: 10px !important; top: 72px !important; bottom: auto !important;
+  width: auto !important; display: flex !important; flex-direction: column !important; align-items: center !important; gap: 5px !important; z-index: 6;
 }
-:root.ui2[data-theme] .home4.h4-v3 > .h4-side .h4-ic { min-width: 64px !important; min-height: 52px !important; }
-:root.ui2[data-theme] .home4.h4-v3 > .h4-side .h4-ic .h4-iw { width: 40px; height: 40px; }
+:root.ui2[data-theme] .home4.h4-v3 > .h4-side .h4-ic { min-width: 64px !important; min-height: 49px !important; }
+:root.ui2[data-theme] .home4.h4-v3 > .h4-side .h4-ic .h4-iw { width: 40px !important; height: 40px !important; }
 :root.ui2[data-theme] .home4.h4-v3 > .h4-side .h4-ic .h4-iw img { width: 32px !important; height: 32px !important; }
 
 /* 1B. Hàng trên phải: Sự kiện & ưu đãi */
 :root.ui2[data-theme] .home4.h4-v3 > .h4-acts {
-  position: absolute !important; right: 14px !important; top: 47px !important; left: auto !important;
-  display: flex !important; flex-direction: row !important; align-items: center !important; gap: 8px !important; z-index: 6;
+  position: absolute !important; right: 14px !important; top: 44px !important; left: auto !important;
+  width: auto !important; max-width: none !important;
+  display: flex !important; flex-direction: row !important; align-items: center !important; justify-content: flex-end !important;
+  gap: 8px !important; z-index: 6;
 }
-:root.ui2[data-theme] .home4.h4-v3 > .h4-acts .h4-ic { min-width: 60px !important; min-height: 50px !important; }
-:root.ui2[data-theme] .home4.h4-v3 > .h4-acts .h4-ic .h4-iw { width: 40px; height: 40px; }
+:root.ui2[data-theme] .home4.h4-v3 > .h4-acts .h4-ic { min-width: 60px !important; min-height: 49px !important; }
+:root.ui2[data-theme] .home4.h4-v3 > .h4-acts .h4-ic .h4-iw { width: 40px !important; height: 40px !important; }
 :root.ui2[data-theme] .home4.h4-v3 > .h4-acts .h4-ic .h4-iw img { width: 32px !important; height: 32px !important; }
 
 /* 1C. Cụm tiện ích nhanh trên thanh nhiệm vụ góc dưới trái (Treo Máy · Thu Hoạch · Du Ngoạn) */
@@ -80,25 +91,23 @@
 .home4.h4-v3 .h4-qk {
   position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
   min-width: 58px; min-height: 48px; padding: 0 2px; border: 0; background: none; cursor: pointer;
-  transition: transform .14s ease;
 }
-.home4.h4-v3 .h4-qk:active:not(.locked) { transform: scale(.93); }
 .home4.h4-v3 .h4-qk img {
-  width: 36px; height: 36px; padding: 3px; border-radius: 50%; object-fit: contain;
-  background: radial-gradient(circle at 50% 32%, #29456e, #121c36);
-  border: 1.5px solid rgba(230, 185, 92, .85);
-  box-shadow: 0 3px 8px rgba(0, 0, 0, .5);
+  width: 38px; height: 38px; padding: 3px; border-radius: 50%; object-fit: contain;
+  background: radial-gradient(circle at 50% 32%, #314d7c 0%, #162344 76%, #0f1830 100%);
+  border: 1.5px solid var(--tc-gold);
+  box-shadow: inset 0 1px 0 rgba(255, 236, 179, .35), 0 3px 8px rgba(0, 0, 0, .5);
 }
 .home4.h4-v3 .h4-qk span {
   margin-top: -5px; padding: 1px 7px 1.5px; border-radius: 8px;
-  background: rgba(12, 18, 34, .9); border: 1px solid rgba(230, 185, 92, .35);
+  background: rgba(12, 18, 34, .92); border: 1px solid rgba(230, 185, 92, .38);
   color: var(--tc-t-dark); font: 800 10.5px/1.15 'Baloo 2', sans-serif; white-space: nowrap; position: relative; z-index: 2;
 }
 .home4.h4-v3 .h4-qk .dot { position: absolute !important; top: 0 !important; right: 6px !important; left: auto !important; z-index: 4; }
 
 /* Thanh nhiệm vụ chính góc dưới trái */
 :root.ui2[data-theme] .home4.h4-v3 .h4-track {
-  left: 10px !important; bottom: 8px !important; width: 256px !important; max-width: 256px !important;
+  left: 10px !important; bottom: 8px !important; width: 254px !important; max-width: 254px !important;
   min-height: 46px !important; padding: 4px 10px 4px 8px !important; border-radius: 13px !important;
   background: linear-gradient(180deg, rgba(20, 30, 56, .92), rgba(12, 18, 36, .95)) !important;
   border: 1.5px solid rgba(230, 185, 92, .78) !important;
@@ -108,37 +117,36 @@
 
 /* 1D. KHỐI THẺ BÊN PHẢI (.h4-cards): 1 thẻ Ải lớn trên + (2 thẻ nhỏ xếp dọc trái + 1 thẻ Chiêu Mộ cao phải) dưới */
 :root.ui2[data-theme] .home4.h4-v3 .h4-cards {
-  position: absolute !important; right: 14px !important; top: 105px !important; bottom: auto !important;
-  width: 372px !important; display: flex !important; flex-direction: column !important; gap: 9px !important; z-index: 6;
+  position: absolute !important; right: 14px !important; top: 102px !important; bottom: auto !important;
+  width: 372px !important; display: flex !important; flex-direction: column !important; gap: 8px !important; z-index: 6;
 }
 
 /* Thẻ Ải hiện tại lớn ở trên */
 :root.ui2[data-theme] .home4.h4-v3 .h4-main {
-  position: relative !important; width: 100% !important; height: 142px !important; min-height: 142px !important; margin: 0 !important;
-  padding: 8px 12px 9px !important; border-radius: 16px !important; overflow: hidden !important;
+  position: relative !important; width: 100% !important; height: 138px !important; min-height: 138px !important; margin: 0 !important;
+  padding: 7px 12px 8px !important; border-radius: 16px !important; overflow: hidden !important;
   background-size: cover !important; background-position: center 28% !important;
   border: 2px solid var(--tc-gold) !important;
   box-shadow: inset 0 0 0 1px rgba(255, 235, 175, .3), 0 8px 22px rgba(4, 8, 22, .62) !important;
   display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: space-between !important;
-  cursor: pointer; transition: transform .15s ease, box-shadow .15s ease;
+  cursor: pointer;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-main::before {
   content: '' !important; position: absolute !important; inset: 0 !important; pointer-events: none; z-index: 0;
-  background: linear-gradient(180deg, rgba(10, 16, 34, .66) 0%, rgba(10, 16, 34, .22) 42%, rgba(8, 12, 26, .9) 100%) !important;
+  background: linear-gradient(180deg, rgba(10, 16, 34, .68) 0%, rgba(10, 16, 34, .22) 42%, rgba(8, 12, 26, .9) 100%) !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-main.boss {
   border-color: #ffcf66 !important;
   box-shadow: inset 0 0 0 1px rgba(255, 190, 120, .4), 0 0 18px rgba(235, 80, 55, .35), 0 8px 22px rgba(4, 8, 22, .65) !important;
 }
-:root.ui2[data-theme] .home4.h4-v3 .h4-main:active { transform: scale(.985); }
 :root.ui2[data-theme] .home4.h4-v3 .h4-main > * { position: relative !important; z-index: 1; }
 :root.ui2[data-theme] .home4.h4-v3 .h4-main .h4-mtop {
   width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 6px;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-main .h4-ch {
   font: 700 11.5px/1.2 'Baloo 2', sans-serif; font-style: normal; color: #ffe7a8;
-  padding: 2px 9px; border-radius: 9px; background: rgba(10, 16, 34, .76); border: 1px solid rgba(230, 185, 92, .45);
-  max-width: 235px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  padding: 2px 9px; border-radius: 9px; background: rgba(10, 16, 34, .78); border: 1px solid rgba(230, 185, 92, .45);
+  max-width: 240px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-main .h4-st {
   position: static !important; padding: 2px 9px !important; border-radius: 9px !important;
@@ -146,18 +154,19 @@
   font: 800 11.5px/1.2 'Baloo 2', sans-serif !important; color: #fff6dc !important; white-space: nowrap;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-main > b {
-  position: static !important; margin: 2px 0 0 !important; font: 800 20px/1.12 'Baloo 2', sans-serif !important;
+  position: static !important; margin: 1px 0 0 !important; font: 800 20px/1.1 'Baloo 2', sans-serif !important;
   color: #fffaf0 !important; text-shadow: 0 2px 6px rgba(0, 0, 0, .95) !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-main > small {
-  position: static !important; margin: -2px 0 2px !important; padding: 1px 10px !important; border-radius: 8px !important;
-  background: rgba(8, 13, 28, .68) !important; color: #d6e3fa !important;
-  font: 700 12px/1.2 'Baloo 2', sans-serif !important;
+  position: static !important; margin: -2px 0 1px !important; padding: 1px 10px !important; border-radius: 8px !important;
+  background: rgba(8, 13, 28, .72) !important; color: #d6e3fa !important;
+  font: 700 11.5px/1.2 'Baloo 2', sans-serif !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-main .h4-go {
   position: static !important; display: inline-flex !important; align-items: center; justify-content: center;
-  min-height: 36px; padding: 4px 26px 5px !important; border-radius: 18px !important;
-  background: linear-gradient(180deg, #f25d46 0%, var(--tc-red1) 48%, var(--tc-red2) 100%) !important;
+  height: 36px !important; min-height: 36px !important; padding: 4px 26px 5px !important; border-radius: 18px !important;
+  background: linear-gradient(100deg, transparent 42%, rgba(255, 240, 200, .42) 50%, transparent 58%) 0 0 / 300% 100% no-repeat,
+              linear-gradient(180deg, #f25d46 0%, var(--tc-red1) 48%, var(--tc-red2) 100%) !important;
   border: 1.5px solid #ffd97d !important; color: #fffdf7 !important;
   font: 800 15.5px/1.1 'Baloo 2', sans-serif !important; letter-spacing: .2px;
   text-shadow: 0 1px 2px rgba(75, 8, 0, .8) !important;
@@ -166,8 +175,8 @@
 
 /* Lưới dưới: 2 thẻ nhỏ xếp dọc bên trái + 1 thẻ cao Chiêu Mộ bên phải */
 :root.ui2[data-theme] .home4.h4-v3 .h4-sub {
-  display: grid !important; grid-template-columns: 1fr 1fr !important; grid-template-rows: 86px 86px !important;
-  gap: 9px !important; width: 100% !important; height: 181px !important;
+  display: grid !important; grid-template-columns: 1fr 1fr !important; grid-template-rows: 85px 85px !important;
+  gap: 8px !important; width: 100% !important; height: 178px !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-c {
   position: relative !important; width: 100% !important; height: 100% !important; min-height: 0 !important;
@@ -175,9 +184,8 @@
   background-size: cover !important; background-position: center 30% !important;
   border: 1.5px solid var(--tc-gold) !important;
   box-shadow: inset 0 0 0 1px rgba(255, 231, 163, .28), 0 6px 16px rgba(4, 8, 20, .55) !important;
-  cursor: pointer; transition: transform .15s ease;
+  cursor: pointer;
 }
-:root.ui2[data-theme] .home4.h4-v3 .h4-c:active:not(.locked) { transform: scale(.97); }
 :root.ui2[data-theme] .home4.h4-v3 #hPhoban { grid-column: 1; grid-row: 1; }
 :root.ui2[data-theme] .home4.h4-v3 #hDautruong { grid-column: 1; grid-row: 2; }
 :root.ui2[data-theme] .home4.h4-v3 #hGacha {
@@ -186,17 +194,18 @@
   box-shadow: inset 0 0 0 1px rgba(255, 240, 190, .42), 0 0 14px rgba(255, 194, 76, .35), 0 6px 16px rgba(4, 8, 20, .58) !important;
 }
 
-/* Bố cục trong 2 thẻ nhỏ (Phó Bản, Đấu Trường) */
+/* Bố cục trong 2 thẻ nhỏ (Phó Bản, Đấu Trường): phủ tối bên trái để chữ nổi sắc nét trên nền tranh */
 :root.ui2[data-theme] .home4.h4-v3 :is(.h4-c-pb, .h4-c-ar)::before {
-  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
-  background: linear-gradient(100deg, rgba(10, 16, 34, .92) 0%, rgba(12, 20, 42, .74) 56%, rgba(12, 20, 42, .22) 100%);
+  content: '' !important; position: absolute !important; inset: 0 !important; pointer-events: none; z-index: 0;
+  background: linear-gradient(100deg, rgba(8, 13, 28, .94) 0%, rgba(12, 20, 42, .82) 58%, rgba(12, 20, 42, .22) 100%) !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 :is(.h4-c-pb, .h4-c-ar) {
-  display: flex !important; flex-direction: row !important; align-items: center !important;
+  display: flex !important; flex-direction: row !important; align-items: center !important; justify-content: flex-start !important;
   gap: 8px !important; padding: 0 10px !important; text-align: left !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 :is(.h4-c-pb, .h4-c-ar) .h4-ci {
-  position: relative !important; z-index: 1; width: 42px !important; height: 42px !important; flex: none;
+  position: relative !important; left: auto !important; top: auto !important; z-index: 1;
+  width: 40px !important; height: 40px !important; flex: none;
   object-fit: contain !important; margin: 0 !important;
   filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .65)) !important;
 }
@@ -205,22 +214,23 @@
 }
 :root.ui2[data-theme] .home4.h4-v3 :is(.h4-c-pb, .h4-c-ar) .h4-ct b {
   position: static !important; padding: 0 !important; background: none !important; border: 0 !important;
-  font: 800 18px/1.1 'Baloo 2', sans-serif !important; color: #fff8eb !important;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, .9) !important; text-align: left !important;
+  font: 800 17.5px/1.1 'Baloo 2', sans-serif !important; color: #fff8eb !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, .95) !important; text-align: left !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 :is(.h4-c-pb, .h4-c-ar) .h4-ct small {
-  font: 700 11px/1.2 'Baloo 2', sans-serif; color: #c7d6f2;
+  font: 700 11px/1.2 'Baloo 2', sans-serif; color: #d2e0fa;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .9);
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 
 /* Bố cục trong thẻ cao Chiêu Mộ */
 :root.ui2[data-theme] .home4.h4-v3 #hGacha::before {
-  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
-  background: radial-gradient(circle at 50% 36%, rgba(255, 215, 110, .22), transparent 62%);
+  content: '' !important; position: absolute !important; inset: 0 !important; pointer-events: none; z-index: 0;
+  background: radial-gradient(circle at 50% 36%, rgba(255, 215, 110, .22), transparent 62%) !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 #hGacha .h4-fh {
   position: absolute !important; left: 50% !important; bottom: 26px !important; top: auto !important; right: auto !important;
-  transform: translateX(-50%) !important; height: 152px !important; width: auto !important; max-width: 132% !important;
+  transform: translateX(-50%) !important; height: 150px !important; width: auto !important; max-width: 132% !important;
   object-fit: contain !important; z-index: 1; filter: drop-shadow(0 4px 10px rgba(0, 0, 0, .65));
 }
 :root.ui2[data-theme] .home4.h4-v3 #hGacha .h4-gtag {
@@ -245,30 +255,32 @@
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-c .dot { top: 7px !important; right: 7px !important; left: auto !important; z-index: 4; }
 
-/* 1E. DOCK DƯỚI: 7 mục nuôi tướng + 1 nút to Động Phủ bên phải */
+/* 1E. DOCK DƯỚI: 7 mục nuôi tướng + 1 nút to Động Phủ bên phải (ghi đè width: 360px cũ của ui2.css) */
 :root.ui2[data-theme] .home4.h4-v3 > .h4-nav {
   position: absolute !important; right: 14px !important; left: auto !important; bottom: 8px !important; transform: none !important;
-  display: flex !important; flex-direction: row !important; align-items: flex-end !important; gap: 10px !important; z-index: 6;
+  width: auto !important; max-width: none !important;
+  display: flex !important; flex-direction: row !important; align-items: flex-end !important; justify-content: flex-end !important;
+  gap: 9px !important; z-index: 6;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-dock {
-  display: flex !important; flex-direction: row !important; align-items: center !important; gap: 5px !important;
-  padding: 5px 10px 4px !important; border-radius: 18px !important;
-  background: linear-gradient(180deg, rgba(16, 24, 46, .66), rgba(10, 15, 30, .82)) !important;
-  border: 1px solid rgba(230, 185, 92, .34) !important;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, .42) !important;
+  display: flex !important; flex-direction: row !important; align-items: center !important; gap: 4px !important;
+  padding: 5px 9px 4px !important; border-radius: 18px !important;
+  background: linear-gradient(180deg, rgba(16, 24, 46, .72), rgba(10, 15, 30, .86)) !important;
+  border: 1px solid rgba(230, 185, 92, .38) !important;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .44) !important;
 }
-:root.ui2[data-theme] .home4.h4-v3 .h4-dock .h4-ic { min-width: 64px !important; min-height: 54px !important; }
-:root.ui2[data-theme] .home4.h4-v3 .h4-dock .h4-ic .h4-iw { width: 42px; height: 42px; }
+:root.ui2[data-theme] .home4.h4-v3 .h4-dock .h4-ic { width: 62px !important; min-width: 62px !important; min-height: 52px !important; }
+:root.ui2[data-theme] .home4.h4-v3 .h4-dock .h4-ic .h4-iw { width: 42px !important; height: 42px !important; }
 :root.ui2[data-theme] .home4.h4-v3 .h4-dock .h4-ic .h4-iw img { width: 34px !important; height: 34px !important; }
-:root.ui2[data-theme] .home4.h4-v3 .h4-dock .h4-ic > span:last-of-type { font-size: 11.5px !important; padding: 1.5px 7px 2px !important; }
+:root.ui2[data-theme] .home4.h4-v3 .h4-dock .h4-ic > span { font-size: 11px !important; padding: 1.5px 7px 2px !important; }
 
 /* Nút lớn Động Phủ (tương đương Gia Viên ở góc phải dock mẫu) */
 .home4.h4-v3 .h4-dp {
-  position: relative; width: 84px; height: 78px; padding: 0; border-radius: 20px; overflow: visible;
+  position: relative; width: 82px; height: 76px; padding: 0; border-radius: 20px; overflow: visible;
   background: none; border: 0; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: flex-end;
-  transition: transform .15s ease;
+  transition: scale .18s cubic-bezier(.3, 1.8, .5, 1);
 }
-.home4.h4-v3 .h4-dp:active:not(.locked) { transform: scale(.94); }
+.home4.h4-v3 .h4-dp:active:not(.locked) { scale: .93; transition-duration: .06s; }
 .home4.h4-v3 .h4-dp-bg {
   position: absolute; left: 4px; right: 4px; top: 0; bottom: 8px; border-radius: 50%;
   background-size: cover; background-position: center;
@@ -280,56 +292,73 @@
   background: radial-gradient(circle at 50% 35%, rgba(255, 235, 175, .15), rgba(10, 16, 34, .48));
 }
 .home4.h4-v3 .h4-dp img {
-  position: relative; z-index: 1; width: 50px; height: 50px; margin-bottom: -4px; object-fit: contain;
+  position: relative; z-index: 1; width: 48px; height: 48px; margin-bottom: -4px; object-fit: contain;
   filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .65));
 }
 .home4.h4-v3 .h4-dp b {
   position: relative; z-index: 2; padding: 2px 10px 2.5px; border-radius: 10px;
   background: linear-gradient(180deg, #ffe28a, #dfa02c); border: 1px solid #fff3c4;
-  color: #3a1d06; font: 800 12.5px/1.1 'Baloo 2', sans-serif; white-space: nowrap;
+  color: #3a1d06; font: 800 12px/1.1 'Baloo 2', sans-serif; white-space: nowrap;
   box-shadow: 0 3px 8px rgba(0, 0, 0, .5);
 }
-.home4.h4-v3 .h4-dp .dot { position: absolute !important; top: 2px !important; right: 6px !important; left: auto !important; z-index: 4; }
+.home4.h4-v3 .h4-dp .dot { position: absolute !important; top: 2px !important; right: 5px !important; left: auto !important; z-index: 4; }
 
-/* 1F. Trạng thái khoá theo cấp trên sảnh: rõ điều kiện, không đè chữ */
+/* 1F. Trạng thái khoá theo cấp trên sảnh:
+   - Nút phụ viền màn (cột trái / hàng trên): ẩn khi chưa mở để sảnh tân thủ thoáng gọn (mở tới đâu hiện tới đó).
+   - Khối thẻ chính, tiện ích Du Ngoạn và thanh Dock dưới: giữ cố định vị trí + làm mờ icon + huy hiệu 🔒 rõ điều kiện. */
+:root.ui2[data-theme] .home4.h4-v3 > :is(.h4-side, .h4-acts) .h4-ic.locked {
+  display: none !important;
+}
+:root.ui2[data-theme] .home4.h4-v3 :is(.h4-ic, .h4-qk, .h4-dp).locked {
+  filter: none !important;
+}
 :root.ui2[data-theme] .home4.h4-v3 .h4-ic.locked .h4-iw,
 :root.ui2[data-theme] .home4.h4-v3 .h4-qk.locked img,
 :root.ui2[data-theme] .home4.h4-v3 .h4-dp.locked .h4-dp-bg,
 :root.ui2[data-theme] .home4.h4-v3 .h4-dp.locked img {
-  filter: grayscale(.82) brightness(.65) !important;
+  filter: grayscale(.88) brightness(.6) !important;
 }
-:root.ui2[data-theme] .home4.h4-v3 :is(.h4-ic, .h4-qk).locked > span:last-of-type {
-  color: #9fb0cf !important; border-color: rgba(160, 178, 212, .3) !important;
+:root.ui2[data-theme] .home4.h4-v3 :is(.h4-ic, .h4-qk).locked > span {
+  color: #a6b6d4 !important; border-color: rgba(160, 178, 212, .32) !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 .h4-dp.locked b {
-  background: rgba(16, 23, 42, .92) !important; border-color: rgba(230, 185, 92, .4) !important; color: #aebdd9 !important;
+  background: rgba(14, 21, 40, .94) !important; border-color: rgba(230, 185, 92, .42) !important; color: #b5c3de !important;
 }
 :root.ui2[data-theme] .home4.h4-v3 :is(.h4-ic, .h4-qk, .h4-dp).locked .lk {
   position: absolute !important; top: -4px !important; left: 50% !important; right: auto !important; bottom: auto !important;
   transform: translateX(-50%) !important; z-index: 5; font-style: normal !important;
   padding: 0 5px 1px !important; border-radius: 7px !important;
-  background: rgba(8, 12, 24, .92) !important; border: 1px solid rgba(230, 185, 92, .62) !important;
-  color: #ffd98a !important; font: 800 9.5px/1.25 'Baloo 2', sans-serif !important; white-space: nowrap !important;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, .6) !important;
+  background: rgba(8, 12, 24, .94) !important; border: 1px solid rgba(230, 185, 92, .68) !important;
+  color: #ffe299 !important; font: 800 9.5px/1.25 'Baloo 2', sans-serif !important; white-space: nowrap !important;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, .65) !important;
 }
-:root.ui2[data-theme] .home4.h4-v3 .h4-dp.locked .lk { top: 2px !important; font-size: 10.5px !important; padding: 1px 7px !important; }
+:root.ui2[data-theme] .home4.h4-v3 .h4-dp.locked .lk { top: 1px !important; font-size: 10px !important; padding: 1px 7px !important; }
 :root.ui2[data-theme] .home4.h4-v3 .h4-c.locked {
-  filter: grayscale(.68) brightness(.8) !important; border-color: rgba(230, 185, 92, .45) !important;
+  filter: none !important; border-color: rgba(180, 196, 224, .45) !important;
 }
+:root.ui2[data-theme] .home4.h4-v3 .h4-c.locked::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background: rgba(8, 12, 24, .48); backdrop-filter: grayscale(.85); -webkit-backdrop-filter: grayscale(.85);
+}
+:root.ui2[data-theme] .home4.h4-v3 .h4-c.locked .h4-ci { filter: grayscale(.85) brightness(.72) !important; }
+:root.ui2[data-theme] .home4.h4-v3 .h4-c.locked .h4-ct b { color: #d5e0f2 !important; }
+:root.ui2[data-theme] .home4.h4-v3 .h4-c.locked .h4-ct small { color: #9db0cf !important; }
 :root.ui2[data-theme] .home4.h4-v3 .h4-c.locked .lk {
   position: absolute !important; top: 6px !important; right: 6px !important; left: auto !important; bottom: auto !important;
   transform: none !important; z-index: 5; font-style: normal !important;
-  padding: 1px 8px 2px !important; border-radius: 8px !important;
-  background: rgba(8, 12, 24, .92) !important; border: 1px solid rgba(230, 185, 92, .68) !important;
-  color: #ffe094 !important; font: 800 10.5px/1.25 'Baloo 2', sans-serif !important; white-space: nowrap !important;
+  padding: 1.5px 8px 2px !important; border-radius: 8px !important;
+  background: rgba(8, 12, 24, .94) !important; border: 1px solid rgba(230, 185, 92, .72) !important;
+  color: #ffe299 !important; font: 800 10.5px/1.2 'Baloo 2', sans-serif !important; white-space: nowrap !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, .6) !important;
 }
 
 /* Màn hẹp (16:9 · W ≈ 960px): tự co nhẹ khoảng cách để dock không chạm thanh nhiệm vụ */
 @media (max-aspect-ratio: 16/9) {
+  :root.ui2[data-theme] .home4.h4-v3 > .resbar,
   :root.ui2[data-theme] .home4.h4-v3 .h4-cards { width: 344px !important; }
   :root.ui2[data-theme] .home4.h4-v3 .h4-dock { gap: 2px !important; padding: 4px 7px !important; }
-  :root.ui2[data-theme] .home4.h4-v3 .h4-dock .h4-ic { min-width: 57px !important; }
-  :root.ui2[data-theme] .home4.h4-v3 .h4-track { width: 232px !important; max-width: 232px !important; }
+  :root.ui2[data-theme] .home4.h4-v3 .h4-dock .h4-ic { width: 56px !important; min-width: 56px !important; }
+  :root.ui2[data-theme] .home4.h4-v3 .h4-track { width: 228px !important; max-width: 228px !important; }
 }
 
 /* ==================== 2. MÀN TỔNG HỢP KIỂU THẺ CAO (.hub9) ==================== */
@@ -342,10 +371,10 @@
 .hub9-body {
   position: absolute; inset: 0;
   padding: 58px calc(16px + var(--sar)) 14px calc(14px + var(--sal));
-  display: grid; grid-template-columns: 166px minmax(0, 1fr); gap: 14px; align-items: stretch;
+  display: grid; grid-template-columns: 204px minmax(0, 1fr); gap: 14px; align-items: stretch;
 }
 
-/* Cột tab dọc bên trái */
+/* Cột tab dọc bên trái — rộng đủ để tên và dòng phụ nằm gọn trên 1 dòng, không cắt dấu ... */
 .hub9-tabs {
   display: flex; flex-direction: column; gap: 8px; padding: 8px;
   border-radius: 16px;
@@ -367,8 +396,8 @@
   background: radial-gradient(circle at 50% 35%, #2f4978, #14203d);
   border: 1px solid rgba(230, 185, 92, .55); padding: 2px;
 }
-.hub9-tl { display: flex; flex-direction: column; min-width: 0; flex: 1; }
-.hub9-tl b { font: 800 13.5px/1.15 'Baloo 2', sans-serif; color: var(--tc-t-dark); }
+.hub9-tl { display: flex; flex-direction: column; min-width: 0; flex: 1; gap: 1px; }
+.hub9-tl b { font: 800 13px/1.18 'Baloo 2', sans-serif; color: var(--tc-t-dark); white-space: nowrap; }
 .hub9-tl small { font: 600 10.5px/1.18 'Baloo 2', sans-serif; color: var(--tc-t-dark2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hub9-tab .dot { position: absolute !important; top: 6px !important; right: 6px !important; left: auto !important; }
 :root.ui2[data-theme] .hub9-tab.on {
@@ -378,10 +407,11 @@
 }
 :root.ui2[data-theme] .hub9-tab.on .hub9-tl b { color: #3a1d06 !important; }
 :root.ui2[data-theme] .hub9-tab.on .hub9-tl small { color: #5c3410 !important; font-weight: 700; }
+:root.ui2[data-theme] .hub9-tab.on .dot { border-color: #fff !important; box-shadow: 0 1px 4px rgba(0, 0, 0, .55) !important; }
 
 /* Hàng thẻ cao có tranh bên phải */
 .hub9-row {
-  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(174px, 1fr);
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(170px, 1fr);
   gap: 12px; height: 100%; min-height: 0;
   overflow-x: auto; overflow-y: hidden; padding: 2px 2px 4px;
   scrollbar-width: none;
@@ -426,7 +456,7 @@
 .hub9-tag {
   position: absolute; top: 10px; left: 10px; z-index: 4;
   padding: 2.5px 10px 3px; border-radius: 10px;
-  background: rgba(10, 16, 34, .86);
+  background: rgba(10, 16, 34, .88);
   border: 1px solid color-mix(in srgb, var(--mc, #e6b95c) 65%, #e6b95c);
   color: #fff6dc; font: 800 11.5px/1.2 'Baloo 2', sans-serif;
   box-shadow: 0 3px 8px rgba(0, 0, 0, .45);
@@ -444,7 +474,7 @@
   background: linear-gradient(90deg, transparent, rgba(230, 185, 92, .75), transparent);
 }
 .hub9-name {
-  font: 800 18.5px/1.12 'Baloo 2', sans-serif; color: #fffaf0;
+  font: 800 18px/1.12 'Baloo 2', sans-serif; color: #fffaf0;
   text-shadow: 0 2px 6px rgba(0, 0, 0, .95);
 }
 .hub9-sub {
@@ -453,7 +483,7 @@
 }
 .hub9-rw {
   margin-top: 6px; width: 100%; padding: 5px 8px; border-radius: 11px;
-  background: rgba(16, 25, 48, .86);
+  background: rgba(16, 25, 48, .88);
   border: 1px solid rgba(230, 185, 92, .32);
   display: flex; align-items: center; justify-content: center; gap: 6px;
 }
@@ -469,12 +499,14 @@
 .hub9-rwi > i img,
 .hub9-rwi > i .ic-img { width: 21px !important; height: 21px !important; object-fit: contain !important; margin: 0 !important; }
 
-/* Thẻ chưa mở khoá: hiện mờ + ổ khoá + điều kiện */
+/* Thẻ chưa mở khoá: hiện mờ + ổ khoá + điều kiện (không áp filter lên thẻ cha để huy hiệu khoá giữ độ nét) */
+:root.ui2[data-theme] .hub9-card.locked {
+  filter: none !important; border-color: rgba(150, 168, 204, .42);
+}
 .hub9-card.locked .hub9-art,
-.hub9-card.locked .hub9-fg { filter: grayscale(.82) brightness(.48); }
-.hub9-card.locked { border-color: rgba(150, 168, 204, .4); }
+.hub9-card.locked .hub9-fg { filter: grayscale(.85) brightness(.46); }
 .hub9-card.locked .hub9-name { color: #d5def0; }
-.hub9-card.locked .hub9-rw { opacity: .72; }
+.hub9-card.locked .hub9-rw { opacity: .72; filter: grayscale(.6); }
 .hub9-lock {
   position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); z-index: 5;
   display: flex; flex-direction: column; align-items: center; gap: 5px; width: 86%;
@@ -483,14 +515,14 @@
   width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
   font-style: normal; font-size: 21px;
   background: radial-gradient(circle at 50% 35%, rgba(36, 52, 88, .95), rgba(12, 18, 36, .98));
-  border: 1.5px solid rgba(230, 185, 92, .72);
+  border: 1.5px solid rgba(230, 185, 92, .75);
   box-shadow: 0 6px 16px rgba(0, 0, 0, .65);
 }
 .hub9-lock span {
   padding: 3px 12px 3.5px; border-radius: 10px;
-  background: rgba(8, 12, 24, .92); border: 1px solid rgba(230, 185, 92, .62);
-  color: #ffe094; font: 800 12px/1.2 'Baloo 2', sans-serif; white-space: nowrap;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, .55);
+  background: rgba(8, 12, 24, .94); border: 1px solid rgba(230, 185, 92, .68);
+  color: #ffe299; font: 800 12px/1.2 'Baloo 2', sans-serif; white-space: nowrap;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .6);
 }
 
 /* Thẻ chưa ra mắt: "?" + "Xin hãy đón chờ" */
@@ -509,7 +541,7 @@
 }
 .hub9-qmark span {
   padding: 3px 14px 4px; border-radius: 11px;
-  background: rgba(10, 16, 34, .9); border: 1px solid rgba(230, 185, 92, .52);
+  background: rgba(10, 16, 34, .92); border: 1px solid rgba(230, 185, 92, .56);
   color: #e4ecfc; font: 700 12.5px/1.2 'Baloo 2', sans-serif; white-space: nowrap;
 }
 .hub9-wait {
