@@ -3908,3 +3908,4 @@ img.ri { width: 18px; height: 18px; vertical-align: middle; object-fit: contain;
 .tk-scroll::before { content: 'THỈNH KINH'; font: 900 clamp(18px, 3.2vw, 34px)/1 serif; letter-spacing: .3em; color: #7a3d12; opacity: 0; animation: tkTxt .5s .9s forwards; text-shadow: 0 0 12px rgba(var(--tc),.9); }
 .tk-scroll::after { content: ''; position: absolute; inset: -3px -18px; border-left: 16px solid #6b3f14; border-right: 16px solid #6b3f14; border-radius: 10px; }
 @keyframes tkTxt { to { opacity: 1; } }
+.h4-av video { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
