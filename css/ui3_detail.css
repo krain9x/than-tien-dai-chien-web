@@ -1,208 +1,170 @@
 /* ==========================================================================
    MÀN "CHI TIẾT TƯỚNG" (.screen.hd5) & "ĐỘI HÌNH" (.screen.lu4.lu6:not(.hr6))
-   HỆ THỐNG THIẾT KẾ "THIÊN CUNG KIM NGỌC"
-   Phạm vi cô lập tuyệt đối — KHÔNG ảnh hưởng .screen.hr6 hay màn hình khác.
-   KHÔNG thay đổi vị trí / kích thước / tỉ lệ tướng trên đài (.hd5-hero, canvas, .hd5-shd).
+   PHẦN A: BỐ CỤC TỐI GIẢN, THOÁNG ĐÃNG CHO CHI TIẾT TƯỚNG (.screen.hd5)
+   - Giữ nguyên tuyệt đối vị trí/tỉ lệ tướng trên đài (.hd5-stage, .hd5-hero, canvas, .hd5-shd, .hd6-ped)
+   - Mũi tên trái/phải đổi tướng cạnh đài
+   - Bảng phải tối trong mờ phẳng, ít ô, chữ trắng, 1 nút chính ở đáy
+   - Thanh tab dọc sát mép phải
+   Mọi bộ chọn bắt đầu bằng :root.ui2[data-theme]
    ========================================================================== */
 
 /* ==========================================================================
    PHẦN A — MÀN CHI TIẾT TƯỚNG (.screen.hd5)
    ========================================================================== */
 
-/* ---------- A1. NỀN TIÊN CẢNH, ÁNH ĐÊM & TOP BAR ---------- */
+/* ---------- A1. NỀN CẢNH THOÁNG & THANH TOP BAR PHẲNG ---------- */
 :root.ui2[data-theme] .screen.hd5 {
-  --hd-navy: #121A2E;
-  --hd-card: #1C2946;
-  --hd-card-hi: #26375D;
-  --hd-gold: #E6B95C;
-  --hd-gold-hi: #FFE7A3;
-  --hd-ink: #3A1D06;
-  --hd-txt: #FFF8EB;
-  --hd-mut: #B4C3DF;
   background: url(../art/uikit/night_bg.webp) center 32% / cover no-repeat !important;
-  color: #FFF8EB !important;
+  color: #F8FAFC !important;
   overflow: hidden !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 > .hd5-bg {
+  opacity: 0 !important;
+  pointer-events: none !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 > .hd5-shade {
   background:
     linear-gradient(
-      90deg,
-      rgba(7, 12, 26, 0.80) 0%,
-      rgba(9, 15, 32, 0.42) 21%,
-      rgba(9, 15, 32, 0.05) 39%,
-      rgba(7, 12, 26, 0.48) 100%
-    ),
-    linear-gradient(
       180deg,
-      rgba(6, 10, 24, 0.34) 0%,
-      rgba(6, 10, 24, 0) 18%,
-      rgba(6, 10, 24, 0) 78%,
-      rgba(6, 10, 24, 0.68) 100%
+      rgba(8, 12, 24, 0.42) 0%,
+      rgba(8, 12, 24, 0.02) 20%,
+      rgba(8, 12, 24, 0.02) 78%,
+      rgba(6, 10, 22, 0.48) 100%
     ) !important;
   backdrop-filter: none !important;
   -webkit-backdrop-filter: none !important;
   animation: none !important;
 }
 
-/* Thanh Top Bar đồng bộ chuẩn ui3_heroes.css */
 :root.ui2[data-theme] .screen.hd5 > .topbar-menu.tb4 {
   height: 48px !important;
   padding: 4px calc(var(--sar, 0px) + 12px) 0 calc(var(--sal, 0px) + 4px) !important;
-  background: linear-gradient(180deg, rgba(8, 14, 32, 0.46) 0%, rgba(8, 14, 32, 0) 100%) !important;
+  background: linear-gradient(180deg, rgba(8, 12, 24, 0.56) 0%, rgba(8, 12, 24, 0) 100%) !important;
   border-bottom: 0 !important;
   box-shadow: none !important;
-  z-index: 6 !important;
+  z-index: 10 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 > .topbar-menu.tb4 .tb4-back {
   position: relative !important;
-  width: 46px !important;
-  height: 42px !important;
-  margin: 2px 0 0 8px !important;
-  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.55)) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 > .topbar-menu.tb4 .tb4-back::before {
-  content: '' !important;
-  position: absolute !important;
-  inset: -4px !important;
+  width: 44px !important;
+  height: 40px !important;
+  margin: 2px 0 0 6px !important;
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.5)) !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 > .topbar-menu.tb4 h2 {
-  margin-left: -14px !important;
-  padding: 5px 54px 7px 26px !important;
+  margin-left: -12px !important;
+  padding: 5px 50px 7px 24px !important;
   background: url(../art/uikit/title_plate.webp) center / 100% 100% no-repeat !important;
-  filter: sepia(0.22) saturate(1.32) brightness(1.02) drop-shadow(0 3px 8px rgba(0, 0, 0, 0.5)) !important;
-  color: #4A2206 !important;
-  font: 800 20px/1.15 'Baloo 2', sans-serif !important;
-  text-shadow: 0 1px 0 rgba(255, 250, 235, 0.88) !important;
+  color: #3E1D06 !important;
+  font: 800 19px/1.15 'Baloo 2', sans-serif !important;
+  text-shadow: 0 1px 0 rgba(255, 250, 235, 0.8) !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 > .topbar-menu.tb4 .resbar {
-  gap: 7px !important;
+  gap: 6px !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 > .topbar-menu.tb4 .resbar span {
-  min-height: 30px !important;
-  height: 30px !important;
-  padding: 0 26px 0 7px !important;
-  border-radius: 15px !important;
-  background: linear-gradient(180deg, rgba(22, 34, 62, 0.94), rgba(14, 21, 40, 0.96)) !important;
-  border: 1.5px solid #E6B95C !important;
-  color: #FFF8EB !important;
-  font: 800 13.5px/28px 'Baloo 2', sans-serif !important;
+  min-height: 28px !important;
+  height: 28px !important;
+  padding: 0 25px 0 8px !important;
+  border-radius: 14px !important;
+  background: rgba(10, 16, 30, 0.68) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #F8FAFC !important;
+  font: 700 13px/26px 'Baloo 2', sans-serif !important;
   font-variant-numeric: tabular-nums !important;
-  box-shadow: inset 0 1px 0 rgba(255, 231, 163, 0.28), 0 3px 8px rgba(0, 0, 0, 0.45) !important;
+  box-shadow: none !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 > .topbar-menu.tb4 .resbar span::after {
   filter: none !important;
-  background: radial-gradient(circle at 38% 32%, #FFE58F, #E5A93B 65%, #B87914) !important;
-  color: #3A1D06 !important;
-  border: 1px solid #FFF3C4 !important;
+  background: rgba(232, 185, 92, 0.9) !important;
+  color: #261204 !important;
+  border: 0 !important;
 }
 
-/* Nút xem Tranh động (#hdVid): đặt gọn cạnh biển tiêu đề, vùng chạm ≥ 44px */
+/* Nút xem Tranh động (#hdVid): mảnh, không viền vàng dày */
 :root.ui2[data-theme] .screen.hd5 > .hd5-vid {
   position: absolute !important;
-  left: calc(234px + var(--sal, 0px)) !important;
-  top: 9px !important;
+  left: calc(228px + var(--sal, 0px)) !important;
+  top: 10px !important;
   transform: none !important;
-  height: 32px !important;
-  padding: 0 13px !important;
+  height: 28px !important;
+  padding: 0 12px !important;
   display: inline-flex !important;
   align-items: center !important;
-  gap: 5px !important;
-  border-radius: 16px !important;
-  background: linear-gradient(180deg, rgba(28, 43, 78, 0.94) 0%, rgba(16, 24, 45, 0.96) 100%) !important;
-  border: 1.5px solid #E6B95C !important;
-  color: #FFE7A3 !important;
-  font: 800 12.5px/1 'Baloo 2', sans-serif !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 231, 163, 0.28), 0 3px 8px rgba(0, 0, 0, 0.48) !important;
-  z-index: 7 !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 > .hd5-vid::before {
-  content: '' !important;
-  position: absolute !important;
-  inset: -7px -4px !important;
+  gap: 4px !important;
+  border-radius: 14px !important;
+  background: rgba(10, 16, 30, 0.68) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  color: #FDE68A !important;
+  font: 700 12px/1 'Baloo 2', sans-serif !important;
+  box-shadow: none !important;
+  z-index: 11 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 > .hd5-vid:hover {
-  background: linear-gradient(180deg, #324C88 0%, #1E2E54 100%) !important;
-  border-color: #FFE082 !important;
-  color: #FFF8EB !important;
+  background: rgba(232, 189, 100, 0.24) !important;
+  color: #FFFFFF !important;
 }
 
-/* ---------- A2. CỤM ĐỊNH DANH TƯỚNG BÊN TRÁI (.hd5-id) ---------- */
+/* ---------- A2. ĐỊNH DANH NỔI GỌN TRÊN TRÁI & MŨI TÊN TRÁI/PHẢI ---------- */
 :root.ui2[data-theme] .screen.hd5 .hd5-id {
-  left: calc(14px + var(--sal, 0px)) !important;
-  top: 54px !important;
-  max-width: 248px !important;
-  padding: 8px 16px 10px 12px !important;
-  gap: 4px !important;
-  border-radius: 4px 14px 14px 4px !important;
-  background: linear-gradient(
-    95deg,
-    rgba(12, 19, 38, 0.92) 0%,
-    rgba(15, 24, 46, 0.74) 68%,
-    rgba(15, 24, 46, 0) 100%
-  ) !important;
-  border-left: 3px solid var(--tc, #E6B95C) !important;
+  left: calc(18px + var(--sal, 0px)) !important;
+  top: 56px !important;
+  max-width: 240px !important;
+  padding: 0 !important;
+  gap: 3px !important;
+  background: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
   z-index: 4 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-tier {
-  font: italic 900 38px/0.92 'Baloo 2', sans-serif !important;
+  font: italic 900 40px/0.9 'Baloo 2', sans-serif !important;
   letter-spacing: -0.5px !important;
-  filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.85)) drop-shadow(0 0 10px var(--tc2, rgba(230, 185, 92, 0.45))) !important;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.85)) drop-shadow(0 0 10px var(--tc2, rgba(230, 185, 92, 0.4))) !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-nm h2 {
   margin: 0 !important;
-  color: #FFF8EB !important;
-  font: 800 24px/1.08 'Baloo 2', sans-serif !important;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.92), 0 0 10px rgba(0, 0, 0, 0.55) !important;
+  color: #FFFFFF !important;
+  font: 800 26px/1.08 'Baloo 2', sans-serif !important;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9), 0 1px 2px rgba(0, 0, 0, 0.95) !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-nm small {
-  margin: 2px 0 4px !important;
-  color: #B8C8E6 !important;
-  font: 700 11.5px/1.25 'Baloo 2', sans-serif !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.88) !important;
+  margin: 1px 0 3px !important;
+  color: #CBD5E1 !important;
+  font: 600 11.5px/1.25 'Baloo 2', sans-serif !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9) !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-nm .sao5 {
   margin-top: 1px !important;
-  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.85)) !important;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85)) !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-no {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 4px !important;
-  width: fit-content !important;
-  margin-top: 2px !important;
-  padding: 2px 10px !important;
-  border-radius: 10px !important;
-  background: rgba(20, 31, 58, 0.92) !important;
-  border: 1px solid rgba(230, 185, 92, 0.62) !important;
-  color: #FFE7A3 !important;
-  font: 800 11px/1.25 'Baloo 2', sans-serif !important;
+  display: inline-block !important;
+  padding: 0 !important;
+  background: none !important;
+  border: 0 !important;
+  color: #FCD34D !important;
+  font: 700 12.5px/1.2 'Baloo 2', sans-serif !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92) !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-no::before {
-  content: '✦' !important;
-  color: #E6B95C !important;
-  font-size: 10px !important;
-}
-
-/* Thẻ Vai trò · Ngũ hành · Phe đồng bộ Lam Đêm viền Vàng */
 :root.ui2[data-theme] .screen.hd5 .hd5-tags {
   gap: 5px !important;
-  margin-top: 2px !important;
+  margin-top: 3px !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-tags .tag {
@@ -210,14 +172,14 @@
   align-items: center !important;
   gap: 3px !important;
   height: 22px !important;
-  padding: 0 8px 0 6px !important;
-  border-radius: 11px !important;
-  background: linear-gradient(180deg, rgba(28, 42, 74, 0.94), rgba(16, 25, 46, 0.96)) !important;
-  border: 1px solid rgba(230, 185, 92, 0.65) !important;
-  color: #FFF8EB !important;
-  font: 700 11px/1 'Baloo 2', sans-serif !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 231, 163, 0.18), 0 2px 5px rgba(0, 0, 0, 0.35) !important;
+  padding: 0 7px 0 5px !important;
+  border-radius: 4px !important;
+  background: rgba(10, 16, 30, 0.52) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #E2E8F0 !important;
+  font: 600 11px/1 'Baloo 2', sans-serif !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8) !important;
+  box-shadow: none !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-tags .tag .sys-ico {
@@ -226,195 +188,115 @@
   object-fit: contain !important;
 }
 
-/* Lệnh bài Lực Chiến & Cấp độ */
-:root.ui2[data-theme] .screen.hd5 .hd5-pw {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 7px !important;
-  margin-top: 5px !important;
-  padding: 4px 10px 4px 10px !important;
-  border-radius: 13px !important;
-  background: linear-gradient(90deg, rgba(26, 40, 74, 0.96) 0%, rgba(16, 24, 45, 0.94) 100%) !important;
-  border: 1.5px solid #E6B95C !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 231, 163, 0.28),
-    0 4px 10px rgba(0, 0, 0, 0.52) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-pw small {
-  color: #B4C3DF !important;
-  font: 800 11px/1 'Baloo 2', sans-serif !important;
-  letter-spacing: 0.2px !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-pw b {
-  color: #FFD466 !important;
-  font: 900 20px/1 'Baloo 2', sans-serif !important;
-  font-variant-numeric: tabular-nums !important;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-pw span {
-  padding: 2px 7px !important;
-  border-radius: 8px !important;
-  background: linear-gradient(180deg, #FFE082 0%, #E5A93B 100%) !important;
-  border: 1px solid #FFF3C4 !important;
-  color: #3A1D06 !important;
-  font: 800 11px/1.15 'Baloo 2', sans-serif !important;
-  font-variant-numeric: tabular-nums !important;
-  text-shadow: none !important;
-}
-
-/* ---------- A3. CỘT NGỌC KỸ NĂNG NỔI CẠNH TƯỚNG (.hd5-sk & .hd5-tip) ---------- */
-:root.ui2[data-theme] .screen.hd5 .hd5-sk {
-  left: 412px !important;
-  top: 100px !important;
-  gap: 6px !important;
-  z-index: 6 !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-ski {
-  position: relative !important;
-  width: 56px !important;
-  min-height: 52px !important;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: center !important;
-  justify-content: center !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-ski span {
-  width: 42px !important;
-  height: 42px !important;
-  border-radius: 50% !important;
-  border: 2px solid #E6B95C !important;
-  background: radial-gradient(circle at 38% 30%, #2D4373 0%, #141E36 100%) !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 245, 210, 0.38),
-    0 4px 10px rgba(0, 0, 0, 0.62) !important;
-  overflow: hidden !important;
-  transition: transform 0.14s ease, box-shadow 0.16s ease !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-ski.k-ult span {
-  width: 46px !important;
+/* Mũi tên Trái / Phải đổi tướng bên cạnh đài */
+:root.ui2[data-theme] .screen.hd5 .hd5-arr {
+  position: absolute !important;
+  top: 252px !important;
+  width: 36px !important;
   height: 46px !important;
-  border: 2.5px solid #FFE082 !important;
-  background: radial-gradient(circle at 38% 30%, #8E241C 0%, #3A0E10 100%) !important;
-  box-shadow:
-    0 0 12px rgba(255, 208, 90, 0.62),
-    inset 0 1px 0 rgba(255, 245, 210, 0.55),
-    0 4px 10px rgba(0, 0, 0, 0.68) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-ski span img {
-  width: 100% !important;
-  height: 100% !important;
-  object-fit: cover !important;
-  border-radius: 50% !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-ski small {
-  position: relative !important;
-  z-index: 2 !important;
-  margin-top: -5px !important;
-  padding: 1px 6px 2px !important;
+  padding: 0 !important;
   border-radius: 8px !important;
-  background: rgba(12, 18, 34, 0.94) !important;
-  border: 1px solid rgba(230, 185, 92, 0.58) !important;
-  color: #FFF8EB !important;
-  font: 800 9.5px/1.15 'Baloo 2', sans-serif !important;
-  text-shadow: none !important;
+  background: rgba(10, 16, 30, 0.46) !important;
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  color: #F8FAFC !important;
+  font: 900 28px/1 'Baloo 2', sans-serif !important;
+  display: grid !important;
+  place-items: center !important;
+  cursor: pointer !important;
+  z-index: 6 !important;
+  transition: background 0.14s ease, transform 0.12s ease !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-ski:hover span,
-:root.ui2[data-theme] .screen.hd5 .hd5-ski.on span {
-  transform: scale(1.1) !important;
-  border-color: #FFF3C4 !important;
-  box-shadow: 0 0 0 2px #E6B95C, 0 0 14px rgba(255, 212, 102, 0.85) !important;
+:root.ui2[data-theme] .screen.hd5 .hd5-arr.prev {
+  left: calc(96px + var(--sal, 0px)) !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-ski.on small {
-  background: linear-gradient(180deg, #FFE082 0%, #E5A93B 100%) !important;
-  border-color: #FFF3C4 !important;
-  color: #3A1D06 !important;
+:root.ui2[data-theme] .screen.hd5 .hd5-arr.next {
+  left: calc(446px + var(--sal, 0px)) !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-tip {
-  width: 248px !important;
-  padding: 9px 12px 10px !important;
-  border-radius: 12px !important;
-  background:
-    linear-gradient(180deg, rgba(24, 36, 66, 0.97) 0%, rgba(15, 22, 42, 0.98) 100%) !important;
-  border: 1.5px solid #E6B95C !important;
-  border-left: 4px solid #FFE082 !important;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.65) !important;
-  z-index: 12 !important;
+:root.ui2[data-theme] .screen.hd5 .hd5-arr:hover {
+  background: rgba(232, 189, 100, 0.28) !important;
+  border-color: rgba(255, 224, 130, 0.65) !important;
+  color: #FFFFFF !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-tip i {
-  display: inline-block !important;
-  margin-bottom: 2px !important;
-  color: #FFD466 !important;
-  font: 800 11px/1.2 'Baloo 2', sans-serif !important;
+:root.ui2[data-theme] .screen.hd5 .hd5-arr:active {
+  transform: scale(0.92) !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-tip b {
-  color: #FFF8EB !important;
-  font: 800 15px/1.2 'Baloo 2', sans-serif !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-tip p {
-  margin-top: 3px !important;
-  color: #D2DEF4 !important;
-  font: 600 12px/1.38 'Baloo 2', sans-serif !important;
-}
-
-/* ---------- A4. KHAY CHUYỂN NHANH TƯỚNG ĐÁY TRÁI (.hd5-roster) ---------- */
-:root.ui2[data-theme] .screen.hd5 .hd5-roster {
-  left: calc(14px + var(--sal, 0px)) !important;
-  bottom: 10px !important;
-  width: fit-content !important;
-  max-width: 448px !important;
-  height: 54px !important;
-  padding: 4px 7px !important;
-  gap: 6px !important;
-  align-items: center !important;
+/* Lực chiến đặt gọn ngay dưới chân tướng */
+:root.ui2[data-theme] .screen.hd5 .hd5-fpw {
+  position: absolute !important;
+  left: 295px !important;
+  top: 450px !important;
+  transform: translateX(-50%) !important;
+  display: inline-flex !important;
+  align-items: baseline !important;
+  gap: 7px !important;
+  padding: 2px 14px !important;
   border-radius: 14px !important;
-  background:
-    linear-gradient(180deg, rgba(22, 33, 58, 0.95) 0%, #121A2E 100%),
-    url(../art/ui2/lacquer.webp) 0 0 / 240px !important;
-  border: 1.5px solid #E6B95C !important;
-  box-shadow:
-    0 0 0 2px rgba(6, 10, 22, 0.58),
-    inset 0 1px 0 rgba(255, 231, 163, 0.22),
-    0 8px 20px rgba(0, 0, 0, 0.55) !important;
+  background: linear-gradient(90deg, transparent, rgba(8, 13, 24, 0.64) 20%, rgba(8, 13, 24, 0.64) 80%, transparent) !important;
+  pointer-events: none !important;
+  white-space: nowrap !important;
+  z-index: 5 !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-fpw span {
+  color: #CBD5E1 !important;
+  font: 700 12px/1 'Baloo 2', sans-serif !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92) !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-fpw b {
+  color: #FFD666 !important;
+  font: 900 23px/1 'Baloo 2', sans-serif !important;
+  font-variant-numeric: tabular-nums !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.95) !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-fpw em {
+  font-style: normal !important;
+  color: #E2E8F0 !important;
+  font: 700 11.5px/1 'Baloo 2', sans-serif !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9) !important;
+}
+
+/* Dải chuyển nhanh tướng đã sở hữu dưới đáy trái (phẳng, không viền vàng dày) */
+:root.ui2[data-theme] .screen.hd5 .hd5-roster {
+  left: calc(16px + var(--sal, 0px)) !important;
+  bottom: 6px !important;
+  width: fit-content !important;
+  max-width: 460px !important;
+  height: 44px !important;
+  padding: 3px 5px !important;
+  gap: 5px !important;
+  align-items: center !important;
+  border-radius: 7px !important;
+  background: rgba(9, 14, 26, 0.56) !important;
+  backdrop-filter: blur(5px) !important;
+  -webkit-backdrop-filter: blur(5px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  box-shadow: none !important;
   z-index: 5 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-roster button {
   position: relative !important;
-  flex: 0 0 44px !important;
-  width: 44px !important;
-  height: 44px !important;
-  border-radius: 10px !important;
-  border: 2px solid #4DA6FF !important;
-  background: radial-gradient(circle at 50% 34%, #243963 0%, #101A30 100%) !important;
-  box-shadow: inset 0 0 0 1px rgba(255, 248, 225, 0.28), 0 2px 5px rgba(0, 0, 0, 0.45) !important;
-  opacity: 0.86 !important;
+  flex: 0 0 36px !important;
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 6px !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  background: rgba(15, 23, 42, 0.8) !important;
+  box-shadow: none !important;
+  opacity: 0.82 !important;
   overflow: hidden !important;
-  transition: transform 0.14s ease, opacity 0.14s ease, box-shadow 0.14s ease !important;
+  transition: transform 0.12s ease, opacity 0.12s ease !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-roster button.t-URP { border-color: #FF6B8B !important; }
-:root.ui2[data-theme] .screen.hd5 .hd5-roster button.t-UR  { border-color: #FF6E3A !important; }
-:root.ui2[data-theme] .screen.hd5 .hd5-roster button.t-SSRP { border-color: #FFD447 !important; }
-:root.ui2[data-theme] .screen.hd5 .hd5-roster button.t-SSR { border-color: #F2B728 !important; }
-:root.ui2[data-theme] .screen.hd5 .hd5-roster button.t-SR  { border-color: #C074FF !important; }
-:root.ui2[data-theme] .screen.hd5 .hd5-roster button.t-R   { border-color: #4DA6FF !important; }
-:root.ui2[data-theme] .screen.hd5 .hd5-roster button.t-A   { border-color: #48C784 !important; }
-
-/* Cắt khung viền & chữ nướng sẵn của avcard để mặt chibi rõ nét trong ô 44x44px */
 :root.ui2[data-theme] .screen.hd5 .hd5-roster button img.avc {
   position: absolute !important;
   left: -17% !important;
@@ -427,402 +309,362 @@
   object-position: center top !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-roster button:hover:not(.on) {
-  opacity: 1 !important;
-  transform: translateY(-1px) !important;
-}
-
 :root.ui2[data-theme] .screen.hd5 .hd5-roster button.on {
   opacity: 1 !important;
-  transform: translateY(-2px) !important;
-  border-color: #FFF3C4 !important;
-  box-shadow:
-    0 0 0 2px #E6B95C,
-    0 0 12px rgba(255, 212, 102, 0.85),
-    0 4px 8px rgba(0, 0, 0, 0.55) !important;
+  transform: translateY(-1px) !important;
+  border-color: #FFE082 !important;
+  box-shadow: 0 0 0 1.5px #FFE082 !important;
 }
 
-/* ---------- A5. KHUNG THÔNG TIN BÊN PHẢI (.hd5-panel) & THANH TAB (.hd5-tabs) ---------- */
+/* ---------- A3. BẢNG PHẢI TỐI TRONG MỜ PHẲNG & THANH TAB DỌC SÁT MÉP PHẢI ---------- */
 :root.ui2[data-theme] .screen.hd5 .hd5-panel {
-  left: 476px !important;
-  right: calc(12px + var(--sar, 0px)) !important;
-  top: 54px !important;
-  bottom: 10px !important;
+  position: absolute !important;
+  left: clamp(486px, 44.5%, 526px) !important;
+  right: calc(96px + var(--sar, 0px)) !important;
+  top: 48px !important;
+  bottom: 0 !important;
   width: auto !important;
   height: auto !important;
-  padding: 46px 13px 8px !important;
-  border-radius: 15px !important;
-  background:
-    linear-gradient(180deg, rgba(20, 30, 52, 0.96) 0%, #121A2E 100%),
-    url(../art/ui2/lacquer.webp) 0 0 / 320px !important;
-  border: 2px solid #E6B95C !important;
-  box-shadow:
-    0 0 0 3px rgba(6, 10, 22, 0.62),
-    inset 0 0 0 1.5px rgba(255, 231, 163, 0.22),
-    inset 0 8px 24px rgba(5, 8, 18, 0.62),
-    0 12px 30px rgba(0, 0, 0, 0.6) !important;
-  color: #FFF8EB !important;
-  overflow: visible !important;
-  z-index: 5 !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel:has(.hd6-up) {
-  padding-bottom: 64px !important;
+  padding: 12px 18px 12px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  border-radius: 0 !important;
+  background: linear-gradient(180deg, rgba(11, 17, 30, 0.64) 0%, rgba(9, 14, 26, 0.74) 100%) !important;
+  backdrop-filter: blur(7px) !important;
+  -webkit-backdrop-filter: blur(7px) !important;
+  border: 0 !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.09) !important;
+  box-shadow: none !important;
+  color: #F8FAFC !important;
+  overflow: hidden !important;
+  z-index: 6 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel::before,
 :root.ui2[data-theme] .screen.hd5 .hd5-panel::after {
-  width: 46px !important;
-  height: 44px !important;
-  top: -8px !important;
-  opacity: 0.92 !important;
+  display: none !important;
+  content: none !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-panel::before {
-  left: -8px !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel::after {
-  right: -8px !important;
-}
-
-/* Vùng cuộn nội dung trong khung phải */
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-body {
-  height: 100% !important;
-  padding: 2px 4px 4px 2px !important;
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 0 4px 0 0 !important;
   overflow-y: auto !important;
   overflow-x: hidden !important;
   scrollbar-width: thin !important;
-  scrollbar-color: rgba(230, 185, 92, 0.55) rgba(10, 15, 28, 0.4) !important;
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-body::-webkit-scrollbar {
-  width: 5px !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-body::-webkit-scrollbar-track {
-  background: rgba(10, 15, 28, 0.35) !important;
-  border-radius: 4px !important;
+  width: 4px !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-body::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #FFE082, #C98A1C) !important;
-  border-radius: 4px !important;
+  background: rgba(255, 255, 255, 0.22) !important;
+  border-radius: 2px !important;
 }
 
-/* Dải Tab Ngang (Thông tin · Bồi dưỡng · Trang bị · Duyên phận · Thần khí · Tăng sao) */
+/* Thanh Tab Dọc sát mép phải (.hd5-tabs) */
 :root.ui2[data-theme] .screen.hd5 .hd5-tabs {
   position: absolute !important;
-  left: 500px !important;
-  right: calc(36px + var(--sar, 0px)) !important;
-  top: 60px !important;
-  bottom: auto !important;
-  width: auto !important;
-  height: 32px !important;
+  left: auto !important;
+  right: 0 !important;
+  top: 48px !important;
+  bottom: 0 !important;
+  width: calc(96px + var(--sar, 0px)) !important;
+  height: auto !important;
+  padding: 8px var(--sar, 0px) 10px 0 !important;
   display: flex !important;
-  flex-direction: row !important;
-  align-items: center !important;
-  gap: 5px !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  gap: 0 !important;
+  background: rgba(8, 12, 22, 0.78) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
   z-index: 9 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-tabs > button {
   position: relative !important;
-  flex: 1 1 0 !important;
-  min-width: 0 !important;
-  height: 32px !important;
-  padding: 0 4px !important;
-  border-radius: 10px !important;
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  min-height: 48px !important;
+  height: 48px !important;
+  padding: 0 8px !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+  border-radius: 0 !important;
   clip-path: none !important;
-  background: linear-gradient(180deg, #24355A 0%, #1C2946 100%) !important;
-  border: 1.5px solid rgba(230, 185, 92, 0.45) !important;
-  color: #D7E3F8 !important;
-  font: 800 12.5px/1 'Baloo 2', sans-serif !important;
+  background: transparent !important;
+  color: rgba(218, 228, 244, 0.76) !important;
+  font: 700 13.5px/1.15 'Baloo 2', sans-serif !important;
   text-align: center !important;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 2px 5px rgba(0, 0, 0, 0.32) !important;
+  box-shadow: none !important;
   white-space: nowrap !important;
-  overflow: visible !important;
-  transition: transform 0.12s ease, box-shadow 0.15s ease !important;
-}
-
-/* Mở rộng vùng chạm ≥ 46px chiều cao mà giữ thanh tab thanh thoát */
-:root.ui2[data-theme] .screen.hd5 .hd5-tabs > button::before {
-  content: '' !important;
-  position: absolute !important;
-  inset: -7px 0 !important;
+  cursor: pointer !important;
+  transition: background 0.14s ease, color 0.14s ease !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-tabs > button:hover:not(.on) {
-  background: linear-gradient(180deg, #2D4270 0%, #213154 100%) !important;
-  border-color: rgba(230, 185, 92, 0.78) !important;
-  color: #FFF8EB !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: #FFFFFF !important;
 }
 
-/* Tab Đang Chọn: Vàng Kim Hoàng Tộc (#FFE082 -> #E5A93B), chữ Nâu Đậm #3A1D06 */
 :root.ui2[data-theme] .screen.hd5 .hd5-tabs > button.on {
-  background: linear-gradient(180deg, #FFE082 0%, #F3BE4C 52%, #E5A93B 100%) !important;
-  border: 1.5px solid #FFF3C4 !important;
-  color: #3A1D06 !important;
-  font-weight: 800 !important;
-  text-shadow: 0 1px 0 rgba(255, 250, 224, 0.65) !important;
-  box-shadow:
-    inset 0 2px 0 rgba(255, 255, 255, 0.68),
-    inset 0 -2px 0 rgba(166, 102, 12, 0.35),
-    0 0 12px rgba(229, 169, 59, 0.52),
-    0 3px 6px rgba(0, 0, 0, 0.42) !important;
+  margin-left: -7px !important;
+  width: calc(100% + 7px) !important;
+  border-radius: 6px 0 0 6px !important;
+  border-bottom-color: transparent !important;
+  background: linear-gradient(90deg, #E8BD64 0%, #CA9132 100%) !important;
+  color: #231204 !important;
+  font-weight: 900 !important;
+  text-shadow: 0 1px 0 rgba(255, 250, 232, 0.55) !important;
+  box-shadow: -3px 3px 10px rgba(0, 0, 0, 0.36) !important;
 }
 
-/* ---------- A6. TAB "THÔNG TIN" — CHỈ SỐ · TIỀM NĂNG (2x2) · KỸ NĂNG ---------- */
+/* ---------- A4. TAB "THÔNG TIN" — ÍT Ô, CHỮ TRẮNG TRÊN NỀN TỐI ---------- */
 
-/* Khối 1: Dải 4 ô Chỉ Số Cơ Bản (Máu · Công · Thủ · Tốc đánh) — 1 hàng ngang cô đọng dễ quét mắt */
+/* Dải cấp độ đầu bảng */
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-lvban {
+  display: flex !important;
+  align-items: baseline !important;
+  gap: 5px !important;
+  padding: 5px 12px !important;
+  margin: 0 0 8px !important;
+  border-radius: 4px !important;
+  background: linear-gradient(90deg, rgba(232, 189, 100, 0.24) 0%, rgba(232, 189, 100, 0.04) 75%, transparent 100%) !important;
+  border-left: 3px solid #E8BD64 !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-lvban span {
+  color: #FDE68A !important;
+  font: 700 13.5px/1 'Baloo 2', sans-serif !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-lvban b {
+  color: #FFFFFF !important;
+  font: 900 24px/1 'Baloo 2', sans-serif !important;
+  font-variant-numeric: tabular-nums !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-lvban small {
+  color: #CBD5E1 !important;
+  font: 700 13.5px/1 'Baloo 2', sans-serif !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-lvban em {
+  margin-left: auto !important;
+  font-style: normal !important;
+  color: #FCD34D !important;
+  font: 700 12px/1 'Baloo 2', sans-serif !important;
+}
+
+/* Thanh tiêu đề mục phẳng (Thuộc tính / Kỹ năng / Tiềm năng / Trang bị / Duyên phận) */
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-sec,
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .pot > h4 {
+  grid-column: 1 / -1 !important;
+  margin: 6px 0 5px !important;
+  padding: 3px 10px !important;
+  border: 0 !important;
+  border-left: 2.5px solid #E8BD64 !important;
+  border-radius: 2px !important;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0) 85%) !important;
+  color: #F8FAFC !important;
+  font: 800 13px/1.25 'Baloo 2', sans-serif !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65) !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .pot > h4::before {
+  content: none !important;
+}
+
+/* Lưới 2x2 chỉ số cơ bản: KHÔNG khung hộp, chữ trắng rõ nét */
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-stats {
   display: grid !important;
-  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-  gap: 7px !important;
-  margin: 0 0 5px !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 4px 28px !important;
+  padding: 0 6px 4px !important;
+  margin: 0 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-stats > div {
-  position: relative !important;
   display: flex !important;
   flex-direction: row !important;
   align-items: baseline !important;
   justify-content: space-between !important;
-  gap: 6px !important;
-  padding: 6px 10px 6px 12px !important;
-  border-radius: 10px !important;
-  background: linear-gradient(180deg, #223357 0%, #17233D 100%) !important;
-  border: 1.5px solid rgba(230, 185, 92, 0.48) !important;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 231, 163, 0.16),
-    0 3px 7px rgba(0, 0, 0, 0.35) !important;
-  overflow: hidden !important;
+  padding: 3px 0 !important;
+  background: none !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-stats > div::before {
-  content: '' !important;
-  position: absolute !important;
-  left: 0 !important;
-  top: 0 !important;
-  bottom: 0 !important;
-  width: 3.5px !important;
-  background: #FFD466 !important;
+  display: none !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-stats > div:nth-child(1)::before { background: #38C988 !important; }
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-stats > div:nth-child(2)::before { background: #F26444 !important; }
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-stats > div:nth-child(3)::before { background: #4DA6FF !important; }
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-stats > div:nth-child(4)::before { background: #FFD466 !important; }
-
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-stats > div span {
-  color: #B4C3DF !important;
-  font: 700 12px/1.1 'Baloo 2', sans-serif !important;
-  letter-spacing: 0.15px !important;
+  color: #94A3B8 !important;
+  font: 600 12.5px/1.2 'Baloo 2', sans-serif !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-stats > div b {
-  color: #FFD466 !important;
-  font: 800 17px/1.1 'Baloo 2', sans-serif !important;
+  color: #FFFFFF !important;
+  font: 800 16px/1.2 'Baloo 2', sans-serif !important;
   font-variant-numeric: tabular-nums !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.72) !important;
+  text-shadow: none !important;
 }
 
-/* Khối 2: Tiềm năng 2x2 gọn sắc nét — kéo danh sách Kỹ năng chi tiết lên ngay trong tầm mắt */
+/* Hàng 5 icon Kỹ năng tròn + 1 mô tả gọn bên dưới (không lồng nhiều hộp) */
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skwrap {
+  padding: 2px 2px 4px !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skbar {
+  display: flex !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  padding: 2px 4px 6px !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd5-ski {
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 3px !important;
+  background: none !important;
+  border: 0 !important;
+  padding: 0 !important;
+  cursor: pointer !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd5-ski span {
+  position: relative !important;
+  width: 44px !important;
+  height: 44px !important;
+  border-radius: 50% !important;
+  border: 1.5px solid rgba(255, 255, 255, 0.24) !important;
+  background: rgba(15, 23, 42, 0.78) !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4) !important;
+  overflow: hidden !important;
+  transition: transform 0.12s ease, border-color 0.14s ease, box-shadow 0.14s ease !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd5-ski.on span {
+  transform: scale(1.08) !important;
+  border: 2px solid #FFE082 !important;
+  box-shadow: 0 0 12px rgba(255, 224, 130, 0.52) !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd5-ski small {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+  border: 0 !important;
+  color: #94A3B8 !important;
+  font: 600 10.5px/1.15 'Baloo 2', sans-serif !important;
+  text-shadow: none !important;
+  white-space: nowrap !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd5-ski.on small {
+  color: #FFE082 !important;
+  font-weight: 800 !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skcur {
+  padding: 6px 10px !important;
+  border-radius: 5px !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  border-left: 2px solid rgba(232, 189, 100, 0.55) !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skhd {
+  display: flex !important;
+  align-items: baseline !important;
+  gap: 8px !important;
+  margin-bottom: 2px !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skhd b {
+  color: #FDE68A !important;
+  font: 800 13.5px/1.2 'Baloo 2', sans-serif !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skhd em {
+  font-style: normal !important;
+  color: #94A3B8 !important;
+  font: 600 11px/1.2 'Baloo 2', sans-serif !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skcur p {
+  margin: 0 !important;
+  color: #E2E8F0 !important;
+  font: 500 12px/1.35 'Baloo 2', sans-serif !important;
+}
+
+/* Tiềm năng: chữ phẳng 2 cột không đóng khung hộp */
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .pot {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: 4px 6px !important;
-  padding: 5px 9px 6px !important;
-  margin: 0 0 5px !important;
-  border-radius: 12px !important;
-  background: linear-gradient(180deg, rgba(26, 39, 70, 0.76) 0%, rgba(17, 26, 48, 0.88) 100%) !important;
-  border: 1.5px solid rgba(230, 185, 92, 0.42) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 231, 163, 0.12) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .pot > h4 {
-  grid-column: 1 / -1 !important;
-  margin: 0 0 1px !important;
-  padding: 0 0 2px !important;
-  display: flex !important;
-  align-items: center !important;
-  gap: 6px !important;
-  border-bottom: 1px solid rgba(230, 185, 92, 0.32) !important;
-  color: #FFE7A3 !important;
-  font: 800 12px/1.15 'Baloo 2', sans-serif !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .pot > h4::before {
-  content: '◆' !important;
-  color: #E6B95C !important;
-  font-size: 10px !important;
+  gap: 4px 16px !important;
+  padding: 0 !important;
+  margin: 2px 0 0 !important;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .pot .pot-r {
   margin: 0 !important;
-  padding: 4px 8px 5px !important;
+  padding: 2px 4px !important;
   display: flex !important;
   flex-direction: column !important;
   gap: 0 !important;
-  border-radius: 8px !important;
-  background: rgba(14, 21, 39, 0.82) !important;
-  border: 1px solid rgba(180, 195, 223, 0.24) !important;
-  border-left: 3px solid rgba(230, 185, 92, 0.42) !important;
+  background: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
   opacity: 1 !important;
   filter: none !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .pot .pot-r b {
-  color: #DFC07C !important;
-  font: 800 12px/1.2 'Baloo 2', sans-serif !important;
+  color: #94A3B8 !important;
+  font: 700 11.5px/1.2 'Baloo 2', sans-serif !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .pot .pot-r span {
-  color: #A4B5D4 !important;
-  font: 600 11px/1.25 'Baloo 2', sans-serif !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .pot .pot-r.on {
-  background: linear-gradient(135deg, rgba(44, 70, 118, 0.94) 0%, rgba(26, 40, 70, 0.96) 100%) !important;
-  border: 1.5px solid #E6B95C !important;
-  border-left: 3.5px solid #FFD466 !important;
-  box-shadow: inset 0 1px 0 rgba(255, 231, 163, 0.24), 0 2px 6px rgba(0, 0, 0, 0.32) !important;
+  color: rgba(203, 213, 225, 0.72) !important;
+  font: 500 11px/1.25 'Baloo 2', sans-serif !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .pot .pot-r.on b {
-  color: #FFD466 !important;
+  color: #FCD34D !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .pot .pot-r.on span {
-  color: #FFF8EB !important;
+  color: #F8FAFC !important;
 }
 
-/* Khối 3: Kỹ năng chiến đấu chi tiết — Tuyệt kỹ nổi bật toàn hàng đầu + 4 chiêu phụ xếp 2x2 vừa khít 100% khung */
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills {
-  display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  gap: 5px 6px !important;
-  padding: 5px 9px 6px !important;
-  border-radius: 12px !important;
-  background: linear-gradient(180deg, rgba(26, 39, 70, 0.72) 0%, rgba(17, 26, 48, 0.86) 100%) !important;
-  border: 1.5px solid rgba(230, 185, 92, 0.38) !important;
-}
+/* ---------- A5. CÁC TAB PHỤ (BỒI DƯỠNG · TRANG BỊ · DUYÊN · THẦN KHÍ · TĂNG SAO) ---------- */
 
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills::before {
-  content: '◆  Kỹ năng chiến đấu' !important;
-  grid-column: 1 / -1 !important;
-  order: 0 !important;
-  display: block !important;
-  margin: 0 0 1px !important;
-  padding: 0 0 2px !important;
-  border-bottom: 1px solid rgba(230, 185, 92, 0.32) !important;
-  color: #FFE7A3 !important;
-  font: 800 12px/1.15 'Baloo 2', sans-serif !important;
-  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.75) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs {
-  order: 2 !important;
-  display: grid !important;
-  grid-template-columns: 34px minmax(0, 1fr) !important;
-  align-items: center !important;
-  gap: 8px !important;
-  padding: 5px 8px !important;
-  border-radius: 9px !important;
-  background: linear-gradient(180deg, #213154 0%, #18243F 100%) !important;
-  border: 1px solid rgba(230, 185, 92, 0.36) !important;
-  border-left: 3px solid #E6B95C !important;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 2px 5px rgba(0, 0, 0, 0.3) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs.ult {
-  grid-column: 1 / -1 !important;
-  order: 1 !important;
-  grid-template-columns: 40px minmax(0, 1fr) !important;
-  gap: 10px !important;
-  padding: 5px 10px 6px !important;
-  background: linear-gradient(95deg, rgba(108, 28, 32, 0.68) 0%, #223358 48%, #18243F 100%) !important;
-  border-color: rgba(245, 200, 105, 0.78) !important;
-  border-left: 4px solid #EE4E3B !important;
-  box-shadow: inset 0 1px 0 rgba(255, 231, 163, 0.24), 0 3px 8px rgba(0, 0, 0, 0.4) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs .hs-i {
-  width: 34px !important;
-  height: 34px !important;
-  border-radius: 50% !important;
-  border: 1.8px solid #E6B95C !important;
-  background: radial-gradient(circle, #2C4170 0%, #131C33 100%) !important;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5) !important;
-  overflow: hidden !important;
-  display: grid !important;
-  place-items: center !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs.ult .hs-i {
-  width: 40px !important;
-  height: 40px !important;
-  border: 2px solid #FFE082 !important;
-  box-shadow: 0 0 10px rgba(255, 208, 90, 0.58) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs .hs-i img {
-  width: 100% !important;
-  height: 100% !important;
-  object-fit: cover !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs > div i {
-  display: inline-block !important;
-  margin-right: 6px !important;
-  padding: 1px 7px !important;
-  border-radius: 7px !important;
-  background: rgba(12, 18, 34, 0.78) !important;
-  border: 1px solid rgba(230, 185, 92, 0.45) !important;
-  color: #FFD466 !important;
-  font: 800 10.5px/1.25 'Baloo 2', sans-serif !important;
-  font-style: normal !important;
-  vertical-align: 1px !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs.ult > div i {
-  background: linear-gradient(180deg, #EE4E3B 0%, #981810 100%) !important;
-  border-color: #F5C869 !important;
-  color: #FFFDF7 !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs > div b {
-  display: inline !important;
-  color: #FFF8EB !important;
-  font: 800 13px/1.2 'Baloo 2', sans-serif !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs.ult > div b {
-  font-size: 14px !important;
-  color: #FFE7A3 !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs > div p {
-  margin: 1px 0 0 !important;
-  color: #CBD8F0 !important;
-  font: 600 11px/1.24 'Baloo 2', sans-serif !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-skills .hs.ult > div p {
-  font-size: 11.2px !important;
-  line-height: 1.25 !important;
-  color: #FFF8EB !important;
-}
-
-/* ---------- A7. CÁC TAB PHỤ (BỒI DƯỠNG · TRANG BỊ · DUYÊN · THẦN KHÍ · TĂNG SAO) ---------- */
-
-/* Tab Bồi dưỡng (.hd-up) */
+/* Tab Bồi dưỡng (.hd-up): các dòng phẳng phân cách bằng đường kẻ mảnh */
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-up {
   display: flex !important;
   flex-direction: column !important;
-  gap: 8px !important;
+  gap: 0 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hu-row {
@@ -830,11 +672,12 @@
   align-items: center !important;
   justify-content: space-between !important;
   gap: 10px !important;
-  padding: 9px 12px !important;
-  border-radius: 12px !important;
-  background: linear-gradient(180deg, #213154 0%, #17233D 100%) !important;
-  border: 1.5px solid rgba(230, 185, 92, 0.45) !important;
-  box-shadow: inset 0 1px 0 rgba(255, 231, 163, 0.14), 0 3px 7px rgba(0, 0, 0, 0.32) !important;
+  padding: 8px 4px !important;
+  border-radius: 0 !important;
+  background: none !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
+  box-shadow: none !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hu-row[hidden] {
@@ -842,236 +685,278 @@
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hu-row b {
-  color: #FFF8EB !important;
-  font: 800 14.5px/1.25 'Baloo 2', sans-serif !important;
+  color: #F8FAFC !important;
+  font: 700 13.5px/1.25 'Baloo 2', sans-serif !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hu-row small {
-  color: #B4C3DF !important;
-  font: 600 12px/1.3 'Baloo 2', sans-serif !important;
+  color: #94A3B8 !important;
+  font: 500 11.5px/1.3 'Baloo 2', sans-serif !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hu-row em.up {
-  color: #5AE89E !important;
-  font-weight: 800 !important;
+  color: #4ADE80 !important;
+  font-weight: 700 !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .xp9 {
+  padding: 6px 4px 8px !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .xp9-bar {
-  height: 20px !important;
-  border-radius: 10px !important;
-  background: rgba(9, 14, 27, 0.88) !important;
-  border: 1.5px solid rgba(230, 185, 92, 0.65) !important;
+  height: 16px !important;
+  border-radius: 8px !important;
+  background: rgba(0, 0, 0, 0.42) !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .xp9-bar span {
-  color: #FFF8EB !important;
-  font: 800 12px/18px 'Baloo 2', sans-serif !important;
+  color: #F8FAFC !important;
+  font: 700 11px/14px 'Baloo 2', sans-serif !important;
 }
 
-/* Tab Trang bị (.hd-eq: 6 ô xếp 2x3 cân xứng) */
+/* Nút phụ nhỏ gọn trong các dòng (không tranh chấp nút chính ở đáy) */
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hu-row .btn.small,
+:root.ui2[data-theme] .screen.hd5 .hd5-panel #bLv5 {
+  min-height: 28px !important;
+  height: 28px !important;
+  padding: 0 10px !important;
+  border-radius: 5px !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  color: #E2E8F0 !important;
+  font: 700 12px/26px 'Baloo 2', sans-serif !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+/* Tab Trang bị (.hd-eq): lưới 2x3 phẳng thoáng */
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-eq {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   gap: 8px !important;
-  margin-bottom: 10px !important;
+  margin-top: 6px !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .he {
   display: flex !important;
   align-items: center !important;
   gap: 10px !important;
-  min-height: 54px !important;
-  padding: 8px 12px !important;
-  border-radius: 12px !important;
-  background: linear-gradient(180deg, #213154 0%, #17233D 100%) !important;
-  border: 1.5px solid rgba(230, 185, 92, 0.45) !important;
-  color: #FFF8EB !important;
+  min-height: 52px !important;
+  padding: 7px 10px !important;
+  border-radius: 6px !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  box-shadow: none !important;
+  color: #F8FAFC !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .he-t {
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .he i {
-  color: #B4C3DF !important;
-  font: 700 12px/1.2 'Baloo 2', sans-serif !important;
+  color: #94A3B8 !important;
+  font: 600 11.5px/1.2 'Baloo 2', sans-serif !important;
   font-style: normal !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .he i em {
-  color: #FFD466 !important;
+  color: #FCD34D !important;
   font-style: normal !important;
-  font-weight: 800 !important;
+  font-weight: 700 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .he b {
-  margin-left: auto !important;
-  color: #FFF8EB !important;
-  font: 800 13px/1.2 'Baloo 2', sans-serif !important;
+  margin: 0 !important;
+  color: #F8FAFC !important;
+  font: 700 12.5px/1.25 'Baloo 2', sans-serif !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .he.emp b {
+  color: rgba(148, 163, 184, 0.65) !important;
+  font-weight: 500 !important;
 }
 
 /* Tab Duyên phận (.hb) */
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hb {
-  padding: 10px 12px !important;
-  margin-bottom: 8px !important;
-  border-radius: 12px !important;
-  background: linear-gradient(180deg, #213154 0%, #17233D 100%) !important;
-  border: 1.5px solid rgba(230, 185, 92, 0.45) !important;
-  color: #FFF8EB !important;
+  padding: 8px 4px !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: none !important;
+  color: #F8FAFC !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hb > b {
-  color: #FFE7A3 !important;
-  font: 800 15px/1.2 'Baloo 2', sans-serif !important;
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hb-top {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  margin-bottom: 4px !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hb b {
+  color: #FDE68A !important;
+  font: 800 14px/1.2 'Baloo 2', sans-serif !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hb .lvl {
-  padding: 1px 8px !important;
-  border-radius: 8px !important;
-  background: rgba(230, 185, 92, 0.2) !important;
-  border: 1px solid rgba(230, 185, 92, 0.6) !important;
-  color: #FFD466 !important;
-  font: 800 11.5px/1.2 'Baloo 2', sans-serif !important;
+  padding: 1px 7px !important;
+  border-radius: 4px !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #CBD5E1 !important;
+  font: 700 11px/1.2 'Baloo 2', sans-serif !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hb p {
-  color: #D2DEF4 !important;
-  font: 600 12px/1.35 'Baloo 2', sans-serif !important;
+  margin: 3px 0 !important;
+  color: #E2E8F0 !important;
+  font: 500 12px/1.35 'Baloo 2', sans-serif !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hb p.hint,
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-body > small,
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-body > p.hint {
-  color: #9FB0CE !important;
+  color: #94A3B8 !important;
+  font: 500 12px/1.4 'Baloo 2', sans-serif !important;
 }
 
-/* Tab Thần khí (.tk) & Tăng sao (.sao) — gỡ chữ nâu tối trên nền Lam Đêm */
+/* Tab Thần khí (.tk) & Tăng sao (.sao) */
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .tk,
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sao {
-  color: #FFF8EB !important;
+  min-height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 8px !important;
+  color: #F8FAFC !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .tk-m div {
+  background: rgba(255, 255, 255, 0.04) !important;
+  border-radius: 4px !important;
+  color: #E2E8F0 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sao p,
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sao small,
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sc-it small {
-  color: #CBD8F0 !important;
+  color: #CBD5E1 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sc-it.no small,
 :root.ui2[data-theme] .screen.hd5 .hd5-panel small.no {
-  color: #FF7A6A !important;
+  color: #F87171 !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sao b,
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sao-gain h4 {
-  color: #FFE7A3 !important;
+  color: #FDE68A !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sao-hd {
-  border-radius: 10px !important;
-  background: linear-gradient(90deg, rgba(217, 56, 41, 0.36) 0%, rgba(28, 41, 70, 0.85) 100%) !important;
-  border: 1px solid rgba(245, 200, 105, 0.5) !important;
-  border-left: 3.5px solid #EE4E3B !important;
-  padding: 6px 10px !important;
+  border-radius: 4px !important;
+  background: linear-gradient(90deg, rgba(232, 189, 100, 0.22) 0%, transparent 100%) !important;
+  border: 0 !important;
+  border-left: 3px solid #E8BD64 !important;
+  padding: 5px 10px !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .sao-hd small {
-  color: #FFD466 !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .sao-lad,
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sao-gain {
-  border-radius: 10px !important;
-  background: rgba(16, 24, 45, 0.82) !important;
-  border: 1px solid rgba(230, 185, 92, 0.35) !important;
-  padding: 7px 10px !important;
+  border-radius: 5px !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  border: 0 !important;
+  padding: 6px 10px !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sao-row i:not(.on):not(.nx),
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sao-st i:not(.on) {
-  color: rgba(180, 195, 223, 0.25) !important;
+  color: rgba(203, 213, 225, 0.25) !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .sc-it .sc-hon {
-  color: #D8A8FF !important;
+  color: #D8B4FE !important;
 }
 
-/* ---------- A8. PHÂN CẤP NÚT BẤM — DUY NHẤT 01 NÚT ĐỎ SON CHU SA MỖI TAB ---------- */
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .btn {
-  min-height: 44px !important;
-  border-radius: 12px !important;
-  font-family: 'Baloo 2', sans-serif !important;
-}
-
-/* Nút Chính Đỏ Son Chu Sa (#bLvQ ở Thông tin, #bLv ở Bồi dưỡng, #bEq ở Trang bị, #bTk ở Thần khí, #bSao ở Tăng sao) */
-:root.ui2[data-theme] .screen.hd5 .hd5-panel :is(#bLvQ, #bLv, #bEq, #bTk, #bSao):not(:disabled) {
-  background: linear-gradient(180deg, #EE4E3B 0%, #C8291D 52%, #981810 100%) !important;
-  border: 2px solid #F5C869 !important;
-  color: #FFFDF7 !important;
-  text-shadow: 0 1px 2px rgba(70, 5, 0, 0.88) !important;
-  box-shadow:
-    inset 0 2px 0 rgba(255, 230, 190, 0.52),
-    inset 0 -2px 0 rgba(70, 8, 4, 0.45),
-    0 5px 14px rgba(0, 0, 0, 0.52) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel :is(#bLvQ, #bLv, #bEq, #bTk, #bSao):not(:disabled) span,
-:root.ui2[data-theme] .screen.hd5 .hd5-panel :is(#bLvQ, #bLv, #bEq, #bTk, #bSao):not(:disabled) b {
-  color: #FFFDF7 !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel :is(#bLvQ, #bLv, #bEq, #bTk, #bSao):not(:disabled) small {
-  color: #FFE7A3 !important;
-}
-
-/* Neo chuẩn nút Nâng cấp chính (#bLvQ) dưới đáy khung phải */
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd6-up {
-  position: absolute !important;
-  left: 14px !important;
-  right: 14px !important;
-  bottom: 10px !important;
-  transform: none !important;
-  width: auto !important;
-  min-width: 0 !important;
-  height: 46px !important;
-  min-height: 46px !important;
-  padding: 0 20px !important;
+/* ---------- A6. CHÂN BẢNG: 01 NÚT CHÍNH GỌN Ở ĐÁY BẢNG ---------- */
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-foot {
+  flex: none !important;
+  margin-top: 6px !important;
+  padding-top: 8px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
   display: flex !important;
-  flex-direction: row !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 5px !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-fcost {
+  display: flex !important;
   align-items: center !important;
   justify-content: center !important;
   gap: 14px !important;
-  border-radius: 12px !important;
-  z-index: 8 !important;
+  color: #CBD5E1 !important;
+  font: 600 11.5px/1.2 'Baloo 2', sans-serif !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd-fcost .ic {
+  width: 15px !important;
+  height: 15px !important;
+  vertical-align: -3px !important;
+  margin-right: 3px !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel :is(.hd6-up, #bTk, #bSao) {
+  position: static !important;
+  transform: none !important;
+  width: 210px !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  margin: 0 auto !important;
+  padding: 0 20px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 6px !important;
+  background: linear-gradient(180deg, #F0C466 0%, #CE9230 100%) !important;
+  border: 1px solid #FFE8A3 !important;
+  color: #241204 !important;
+  font: 800 15.5px/1 'Baloo 2', sans-serif !important;
+  text-shadow: 0 1px 0 rgba(255, 250, 232, 0.55) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35) !important;
+}
+
+:root.ui2[data-theme] .screen.hd5 .hd5-panel #bTk {
+  margin-top: auto !important;
+  width: auto !important;
+  min-width: 210px !important;
 }
 
 :root.ui2[data-theme] .screen.hd5 .hd5-panel .hd6-up > span {
-  font: 800 18px/1 'Baloo 2', sans-serif !important;
-  letter-spacing: 0.3px !important;
+  color: #241204 !important;
+  font: 800 15.5px/1 'Baloo 2', sans-serif !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd6-up > small {
-  display: inline-flex !important;
-  align-items: center !important;
-  gap: 5px !important;
-  padding-left: 14px !important;
-  border-left: 1.5px solid rgba(255, 231, 163, 0.45) !important;
-  font: 700 13.5px/1 'Baloo 2', sans-serif !important;
-  font-variant-numeric: tabular-nums !important;
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .sao-btns {
+  margin-top: auto !important;
+  padding-top: 6px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
 }
 
-:root.ui2[data-theme] .screen.hd5 .hd5-panel .hd6-up .ic {
-  width: 20px !important;
-  height: 20px !important;
-}
-
-/* Nút Phụ Thanh Ngọc (#bLv5, #bSaoQ) — không tranh chấp với nút Đỏ Son */
-:root.ui2[data-theme] .screen.hd5 .hd5-panel :is(#bLv5, #bSaoQ):not(:disabled) {
-  background: linear-gradient(180deg, #259282 0%, #186B5F 55%, #114D45 100%) !important;
-  border: 1.5px solid #E6B95C !important;
-  color: #FFF8EB !important;
-  text-shadow: 0 1px 2px rgba(0, 30, 24, 0.75) !important;
-  box-shadow: inset 0 1px 0 rgba(160, 245, 228, 0.32), 0 3px 8px rgba(0, 0, 0, 0.4) !important;
-}
-
-:root.ui2[data-theme] .screen.hd5 .hd5-panel :is(#bLv5, #bSaoQ):not(:disabled) small {
-  color: #D2F5EE !important;
+:root.ui2[data-theme] .screen.hd5 .hd5-panel .sao-btns .btn:not(#bSao) {
+  min-height: 38px !important;
+  height: 38px !important;
+  border-radius: 6px !important;
+  background: rgba(255, 255, 255, 0.09) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  color: #F1F5F9 !important;
+  box-shadow: none !important;
 }
 
 
