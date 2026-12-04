@@ -1,0 +1,121 @@
+/* 4/12 — HỆ THỐNG THIẾT KẾ "THIÊN CUNG KIM NGỌC" (agy Carbon High, _codex_work/ui_review/UI_REVIEW_CARBON.md)
+   Lớp cuối cùng: thống nhất khung, nút, tab, chữ, chấm đỏ, lề an toàn. Chỉ đổi phần vỏ, không đổi bố cục. */
+:root {
+  --tc-navy: #121a2e; --tc-navy-card: #1c2946; --tc-navy-up: #26375d;
+  --tc-parch: #f7efe0; --tc-parch2: #ede0c6; --tc-parch-sub: #e5d4b3;
+  --tc-gold: #e6b95c; --tc-gold-hi: #ffe7a3;
+  --tc-red1: #d93829; --tc-red2: #a61b12; --tc-jade1: #1e8e7e; --tc-jade2: #146358; --tc-sap1: #2764a8; --tc-sap2: #1a4578;
+  --tc-t-dark: #fff8eb; --tc-t-dark2: #b4c3df; --tc-t-light: #2c1e14; --tc-t-light2: #63482b; --tc-goldtxt: #ffd466;
+}
+
+/* ---------- LỀ AN TOÀN (tai thỏ / màn cong) ---------- */
+:root.ui2 .screen { padding-left: max(env(safe-area-inset-left), 0px); padding-right: max(env(safe-area-inset-right), 0px); }
+
+/* ---------- NÚT: 1 hệ thống 3 cấp ---------- */
+/* Chính (đỏ son, viền vàng): gold / red / big */
+:root.ui2[data-theme] :is(.btn.red, .btn.big):not(:disabled) {
+  background: linear-gradient(180deg, #ee5640 0%, var(--tc-red1) 45%, var(--tc-red2) 100%) !important;
+  border: 2px solid #f5c869 !important; color: #fffdf7 !important;
+  text-shadow: 0 1px 0 rgba(90,10,0,.6) !important;
+  box-shadow: inset 0 2px 0 rgba(255,220,180,.45), 0 3px 8px rgba(60,10,0,.35) !important;
+}
+/* Nhấn vàng kim (gold): nổi nhưng không tranh với nút đỏ duy nhất */
+:root.ui2[data-theme] .btn.gold:not(.big):not(:disabled) {
+  background: linear-gradient(180deg, #ffe58f 0%, #f2b93f 55%, #c98a1c 100%) !important;
+  border: 2px solid #fff0b8 !important; color: #3a1d06 !important; text-shadow: 0 1px 0 rgba(255,245,200,.6) !important;
+  box-shadow: inset 0 2px 0 rgba(255,255,255,.5), 0 3px 8px rgba(90,50,0,.3) !important;
+}
+:root.ui2[data-theme] .btn.gold:not(.big) :is(small, b, span) { color: #4a2508 !important; }
+/* Phụ (xanh ngọc) */
+:root.ui2[data-theme] .btn:not(.gold):not(.red):not(.big):not(.small):not(:disabled) {
+  background: linear-gradient(180deg, #27a693 0%, var(--tc-jade1) 50%, var(--tc-jade2) 100%) !important;
+  border: 2px solid #7ce0ce !important; color: #f2fffc !important; text-shadow: 0 1px 0 rgba(0,40,30,.6) !important;
+}
+/* Tiện ích (nhỏ, xanh đêm) */
+:root.ui2[data-theme] .btn.small:not(.gold):not(.red):not(:disabled) {
+  background: linear-gradient(180deg, #2a3c62, var(--tc-navy-card)) !important;
+  border: 1.5px solid #6b82ac !important; color: #d9e4f8 !important; text-shadow: none !important;
+}
+:root.ui2[data-theme] .btn { min-height: 36px; }
+/* Tắt: xám lam nhưng vẫn đọc được */
+:root.ui2[data-theme] .btn:disabled { background: linear-gradient(180deg, #46506a, #3a4358) !important; border-color: #59657f !important; color: #c3ccdc !important; filter: none !important; opacity: 1 !important; }
+
+/* ---------- TAB: 1 màu chọn duy nhất (vàng kim) ---------- */
+:root.ui2[data-theme] :is(.ck-tabs, .pf-tabs, .bag-tabs, .ew-tabs, .hd5-tabs, .kt9-tabs, .lu6-tabs, .nt-tabs, .rk8-tabs, .sh6-tabs, .sv-tabs, .td9-tabs, .tg-tabs, .gc2-tabs) > button {
+  background: linear-gradient(180deg, #24355a, var(--tc-navy-card)) !important; border: 1px solid #384d7a !important;
+  color: var(--tc-t-dark2) !important; text-shadow: none !important; box-shadow: none !important;
+}
+:root.ui2[data-theme] :is(.ck-tabs, .pf-tabs, .bag-tabs, .ew-tabs, .hd5-tabs, .kt9-tabs, .lu6-tabs, .nt-tabs, .rk8-tabs, .sh6-tabs, .sv-tabs, .td9-tabs, .tg-tabs, .gc2-tabs) > button:is(.on, .act, .active) {
+  background: linear-gradient(180deg, #ffe082, #e5a93b) !important; border: 1px solid #fff3c4 !important;
+  color: #3a1d06 !important; font-weight: 800 !important; box-shadow: 0 0 0 1px rgba(230,185,92,.5), 0 2px 8px rgba(229,169,59,.45) !important;
+}
+:root.ui2[data-theme] :is(.ck-tabs, .pf-tabs, .bag-tabs, .ew-tabs, .hd5-tabs, .kt9-tabs, .lu6-tabs, .nt-tabs, .rk8-tabs, .sh6-tabs, .sv-tabs, .td9-tabs, .tg-tabs, .gc2-tabs) > button:is(.on, .act, .active) :is(span, b, small) { color: #3a1d06 !important; }
+
+/* ---------- CỬA SỔ (modal) : khung xanh đêm viền vàng, chữ sáng ---------- */
+:root.ui2[data-theme] .modal .buff-box,
+:root.ui2[data-theme="troi"] .set-modal .buff-box {
+  background: linear-gradient(180deg, rgba(28,41,70,.97), rgba(18,26,46,.97)) !important;
+  border: 2px solid var(--tc-gold) !important; border-radius: 16px !important;
+  box-shadow: inset 0 0 0 1px rgba(255,231,163,.22), 0 12px 36px rgba(0,0,0,.55) !important; color: var(--tc-t-dark) !important;
+}
+:root.ui2[data-theme] .modal .buff-box :is(h3, h4, b, p, small, span, label):not(.btn *):not([class*="r-"]) { color: inherit; }
+:root.ui2[data-theme] .modal .buff-box h4 { color: var(--tc-goldtxt) !important; }
+:root.ui2[data-theme] .set-modal .buff-box :is(p, small, span, label, .bf, .hint) { color: var(--tc-t-dark2) !important; }
+:root.ui2[data-theme] .modal { background: rgba(8,12,24,.78) !important; }
+
+/* ---------- CHẤM ĐỎ: nhỏ, viền vàng mảnh ---------- */
+:root.ui2[data-theme] :is(.dot, i.dot, .ck-dot) { width: 10px !important; height: 10px !important; background: #f03e3e !important; border: 1.5px solid #f5c869 !important; box-shadow: 0 0 4px rgba(240,62,62,.7) !important; }
+
+/* ================= SẢNH (theo mock_home) ================= */
+/* cột tính năng trái: gom vào 1 khung xanh đêm viền vàng, mỗi mục 1 hàng icon + chữ */
+:root.ui2[data-theme] .h4-side { padding: 8px 6px; gap: 6px !important; border-radius: 14px; background: linear-gradient(180deg, rgba(28,41,70,.9), rgba(18,26,46,.9)); border: 1.5px solid var(--tc-gold); box-shadow: inset 0 0 0 1px rgba(255,231,163,.18), 0 6px 16px rgba(0,0,0,.35); }
+:root.ui2[data-theme] .h4-side .h4-ic { flex-direction: row !important; align-items: center; gap: 6px; width: auto !important; min-height: 44px; padding: 2px 10px 2px 2px; border-radius: 22px; background: rgba(10,16,32,.55); border: 1px solid rgba(230,185,92,.45); }
+:root.ui2[data-theme] .h4-side .h4-ic img { width: 38px !important; height: 38px !important; }
+:root.ui2[data-theme] .h4-side .h4-ic span { background: none !important; font-size: 13px !important; color: var(--tc-t-dark) !important; padding: 0 !important; white-space: nowrap; }
+/* thẻ Thử Luyện / Chiêu Mộ: viền vàng kép + dải nhãn giấy tuyên chỉ chữ nâu */
+:root.ui2[data-theme] .h4-c { border: 2px solid var(--tc-gold) !important; box-shadow: inset 0 0 0 1px rgba(255,231,163,.35), 0 4px 12px rgba(0,0,0,.35) !important; border-radius: 14px !important; overflow: hidden; }
+:root.ui2[data-theme] .h4-c b { position: absolute; left: 0; right: 0; bottom: 0; padding: 4px 0 5px !important; background: linear-gradient(180deg, rgba(247,239,224,.95), rgba(229,212,179,.97)) !important; color: var(--tc-t-light) !important; text-shadow: none !important; font-size: 17px !important; border-top: 1.5px solid var(--tc-gold); }
+/* thanh tài nguyên: viên thuốc viền vàng mảnh */
+:root.ui2[data-theme] .resbar span { border: 1px solid rgba(230,185,92,.7) !important; background: rgba(16,24,43,.88) !important; }
+/* --- Sảnh: sửa theo agy chấm lại (7,4 → mục tiêu ≥9) --- */
+/* 1. cụm tính năng trên-phải: nền đặc, viền vàng, vạch chia ô */
+:root.ui2[data-theme] .home4 .h4-acts { background: linear-gradient(180deg, rgba(22,32,58,.95), rgba(14,22,42,.95)) !important; border: 1.5px solid var(--tc-gold) !important; box-shadow: inset 0 0 0 1px rgba(255,231,163,.2), 0 6px 14px rgba(0,0,0,.4) !important; }
+:root.ui2[data-theme] .home4 .h4-acts > .h4-ic + .h4-ic, :root.ui2[data-theme] .h4-nav > .h4-ic + .h4-ic { border-left: 1px solid rgba(230,185,92,.35); }
+:root.ui2[data-theme] .home4 .h4-acts .h4-ic span, :root.ui2[data-theme] .h4-nav .h4-ic span { color: var(--tc-t-dark) !important; text-shadow: 0 1px 2px rgba(0,0,0,.8) !important; }
+/* 2. thẻ phụ: chân thẻ chuyển sắc kem hoà vào tranh, chữ to nâu đồng */
+:root.ui2[data-theme] .h4-c b { background: linear-gradient(180deg, rgba(247,239,224,0), rgba(247,239,224,.92) 38%, rgba(232,214,178,.98)) !important; border-top: 0 !important; padding: 14px 0 6px !important; font-size: 19px !important; color: #3b2614 !important; font-weight: 800 !important; }
+:root.ui2[data-theme] .h4-c .dot { top: 6px !important; right: 6px !important; left: auto !important; }
+/* 3. khoảng thở giữa các khối phải + căn giữa tiêu đề ải */
+:root.ui2[data-theme] .h4-cards { gap: 10px !important; }
+:root.ui2[data-theme] .h4-main { margin-bottom: 4px; }
+:root.ui2[data-theme] .h4-main > b, :root.ui2[data-theme] .h4-main > small { text-align: center !important; left: 0 !important; right: 0 !important; text-shadow: 0 2px 6px rgba(0,0,0,.85) !important; }
+/* 4. thanh người chơi: viền vàng, avatar vàng */
+:root.ui2[data-theme] .h4-prof .h4-who { border: 1.5px solid var(--tc-gold) !important; background: linear-gradient(180deg, rgba(22,32,58,.95), rgba(14,22,42,.95)) !important; border-radius: 14px !important; }
+:root.ui2[data-theme] .h4-gear { border: 1.5px solid var(--tc-gold) !important; background: radial-gradient(circle, #26375d, #121a2e) !important; }
+/* 5. thanh nhiệm vụ: cao hơn, nhãn Chính màu hổ phách */
+:root.ui2[data-theme] .h4-track { min-height: 46px; border: 1.5px solid var(--tc-gold) !important; background: linear-gradient(180deg, rgba(22,32,58,.95), rgba(14,22,42,.95)) !important; }
+:root.ui2[data-theme] .h4-track .mq-tag { background: linear-gradient(180deg, #ffd977, #e09a2a) !important; color: #3a1d06 !important; border: 0 !important; }
+/* 6. bóng tiếp đất dưới đội hình (vẽ bằng CSS trên lớp sảnh) */
+:root.ui2[data-theme] .home4::before { content: ''; position: absolute; left: 6%; bottom: 9%; width: 52%; height: 15%; pointer-events: none; z-index: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(255,214,120,.28) 0%, rgba(255,190,80,.12) 38%, rgba(20,30,60,.18) 62%, transparent 72%); }
+:root.ui2[data-theme] .h4-prof .h4-who { clip-path: none !important; border-radius: 14px !important; padding-right: 14px !important; }
+:root.ui2[data-theme] .h4-main { align-items: center !important; text-align: center !important; }
+:root.ui2[data-theme] .h4-main small { margin-left: auto; margin-right: auto; }
+:root.ui2[data-theme] .h4-av { box-shadow: 0 0 0 2px var(--tc-gold), 0 2px 8px rgba(0,0,0,.5) !important; border-radius: 50%; }
+/* --- Sảnh lần 3 (agy 8,2 → 4 việc) --- */
+:root.ui2[data-theme] :is(.h4-main, .h4-c, .h4-nav, .home4 .h4-acts, .h4-side, .h4-track, .h4-prof .h4-who) { box-shadow: inset 0 0 0 1px rgba(255,231,163,.22), 0 6px 18px rgba(6,8,20,.55), 0 2px 4px rgba(0,0,0,.4) !important; }
+:root.ui2[data-theme] .h4-c b { border-top: 1.5px solid rgba(230,185,92,.85) !important; }
+:root.ui2[data-theme] .h4-gacha { border-color: #ffd257 !important; box-shadow: 0 0 0 1px rgba(255,210,87,.6), 0 0 14px rgba(255,190,80,.55), 0 6px 18px rgba(6,8,20,.55) !important; }
+:root.ui2[data-theme] .h4-side .h4-ic { border: 0 !important; background: none !important; border-radius: 0 !important; }
+:root.ui2[data-theme] .h4-side .h4-ic + .h4-ic { border-top: 1px solid rgba(230,185,92,.3) !important; padding-top: 6px; }
+:root.ui2[data-theme] .h4-side .h4-ic img { border-radius: 50%; box-shadow: 0 0 0 1.5px var(--tc-gold); }
+:root.ui2[data-theme] .dot { border-color: #f5c869 !important; }
+:root.ui2[data-theme] .resbar span { min-height: 34px; font-size: 15px !important; padding-top: 2px; padding-bottom: 2px; }
+:root.ui2[data-theme] .resbar span :is(button, .plus, i:last-child) { min-width: 28px; min-height: 28px; }
+:root.ui2[data-theme] .h4-main small { background: rgba(8,12,28,.72) !important; }
+:root.ui2[data-theme] .home4::before { left: 4%; bottom: 7%; width: 50%; height: 17%;
+  background: radial-gradient(ellipse at 50% 50%, rgba(20,24,50,.38) 0%, rgba(20,24,50,.18) 45%, transparent 66%), radial-gradient(ellipse at 50% 50%, transparent 54%, rgba(255,214,120,.55) 57%, rgba(255,214,120,.1) 62%, transparent 66%) !important; }
+:root.ui2[data-theme] .home4 .h4-side .h4-ic span { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; font-size: 13.5px !important; }
+:root.ui2[data-theme] .home4 .h4-side .h4-ic span::before, :root.ui2[data-theme] .home4 .h4-side .h4-ic span::after { display: none !important; }
+:root.ui2[data-theme] .home4 .dot { border: 1.5px solid #f5c869 !important; background: radial-gradient(circle at 40% 35%, #ff6a50, #e0241a) !important; width: 10px !important; height: 10px !important; }
+:root.ui2[data-theme] .home4::before { display: none !important; }   /* vòng neo chân: vị trí lệch → tắt, làm lại bằng canvas sau */
