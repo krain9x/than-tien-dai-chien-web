@@ -3862,3 +3862,9 @@ img.ri { width: 18px; height: 18px; vertical-align: middle; object-fit: contain;
 .tm .tc-rev { display: block; margin-top: 2px; padding: 1px 4px; border-radius: 6px; background: linear-gradient(180deg, #ffe07a, #e09a10); color: #4a2000; font: 800 9.5px 'Baloo 2', sans-serif; font-style: normal; animation: tcRev 1s ease-in-out infinite alternate; }
 @keyframes tcRev { to { transform: scale(1.08); box-shadow: 0 0 8px #ffd34d; } }
 .res-rew span.dbl { color: #ffe066; text-shadow: 0 0 8px #ffb020; }
+/* 4/12: chọn nền sảnh */
+.lb-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 8px; }
+.lb-opt { display: flex; flex-direction: column; gap: 4px; padding: 4px; border-radius: 10px; border: 2px solid rgba(232,192,96,.35); background: rgba(0,0,0,.18); color: inherit; cursor: pointer; }
+.lb-opt img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 7px; }
+.lb-opt b { font-size: 12px; line-height: 1.2; }
+.lb-opt.on { border-color: #ffd257; box-shadow: 0 0 0 2px rgba(255,210,87,.35), 0 0 12px rgba(255,210,87,.45); }

@@ -1044,6 +1044,8 @@
 :root[data-night] .hb-c.st { background: linear-gradient(180deg, #5f608a, #5a5a87) }
 :root[data-night] .hb-sth { color: #c8d0f0 }
 :root[data-night] .tm .tc-rev { color: #f2eeff }
+:root[data-night] .lb-opt { border: 2px solid rgba(232,192,96,0.35);background-color:rgba(0,0,0,0.18) }
+:root[data-night] .lb-opt.on { box-shadow: 0 0 0 2px rgba(255,210,87,0.35), 0 0 12px rgba(255,210,87,0.45) }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }
