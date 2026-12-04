@@ -3937,3 +3937,6 @@ img.ri { width: 18px; height: 18px; vertical-align: middle; object-fit: contain;
 .pf-modal .pf-grid { flex: 1 1 0; min-height: 110px; }
 .pf-modal .pf-top { margin: 0 0 4px; } .pf-modal .pf-prev { width: 84px !important; height: 84px !important; }
 .ent-vid.dim.on { opacity: .55; filter: blur(2px) saturate(.9); }
+
+.ew-boss .ew-bvid { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 12px; display: block; }
+.tk-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: screen; pointer-events: none; }
