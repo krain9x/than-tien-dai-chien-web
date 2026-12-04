@@ -1046,6 +1046,15 @@
 :root[data-night] .tm .tc-rev { color: #f2eeff }
 :root[data-night] .lb-opt { border: 2px solid rgba(232,192,96,0.35);background-color:rgba(0,0,0,0.18) }
 :root[data-night] .lb-opt.on { box-shadow: 0 0 0 2px rgba(255,210,87,0.35), 0 0 12px rgba(255,210,87,0.45) }
+:root[data-night] .tk-box { background-color:rgba(20,14,40,0.55);border: 1.5px solid rgba(232,192,96,0.45) }
+:root[data-night] .tk-bar { background-color:rgba(75,78,121,0.15) }
+:root[data-night] .tk-bar s { background-color:rgba(75,78,121,0.50) }
+:root[data-night] .tk-si { background-color:rgba(0,0,0,0.25);border: 1px solid rgba(232,192,96,0.35) }
+:root[data-night] .tk-scroll { background: linear-gradient(90deg, #8a5a2a, #5d5b72 12%, #62617e 50%, #5d5b72 88%, #8a5a2a) }
+:root[data-night] .tk-r.rr-cuc .ck-card { box-shadow: 0 0 0 2px #ffd257, 0 0 18px rgba(255,207,58,0.85) }
+:root[data-night] .tk-r.rr-thuong .ck-card { box-shadow: 0 0 0 2px #c08aff, 0 0 12px rgba(192,138,255,0.70) }
+:root[data-night] .tk2 .tk-txt { background: linear-gradient(180deg, rgba(28,16,48,0.86), rgba(40,20,60,0.78));border: 1.5px solid rgba(232,192,96,0.60);text-shadow: 0 1px 2px rgba(0,0,0,0.60) }
+:root[data-night] .tk-scroll::before { color: #f2eeff }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }

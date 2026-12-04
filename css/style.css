@@ -3868,3 +3868,43 @@ img.ri { width: 18px; height: 18px; vertical-align: middle; object-fit: contain;
 .lb-opt img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 7px; }
 .lb-opt b { font-size: 12px; line-height: 1.2; }
 .lb-opt.on { border-color: #ffd257; box-shadow: 0 0 0 2px rgba(255,210,87,.35), 0 0 12px rgba(255,210,87,.45); }
+
+/* 4/12: Thỉnh Kinh gacha (đợt 1) */
+.tk2 .tk-pity { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; margin: 6px 0; }
+.tk2 .tk-pity b { color: #ffd257; } .tk2 .tk-pity em { color: #ff9a4a; font-style: normal; }
+.tk2 .c-cuc { color: #ffcf3a; } .tk2 .c-thuong { color: #c08aff; }
+.tk-row3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 760px) { .tk-row3 { grid-template-columns: 1fr; } }
+.tk-box { background: rgba(20,14,40,.55); border: 1.5px solid rgba(232,192,96,.45); border-radius: 12px; padding: 8px 10px; color: #f4ead2; }
+.tk-box h4 { margin: 0 0 4px; color: #ffd257; font-size: 14px; } .tk-box p { margin: 0 0 6px; font-size: 12px; line-height: 1.35; }
+.tk-wish { display: flex; gap: 6px; flex-wrap: wrap; }
+.tk-bar { position: relative; height: 8px; border-radius: 6px; background: rgba(255,255,255,.15); margin-top: 6px; }
+.tk-bar i { position: absolute; inset: 0 auto 0 0; border-radius: 6px; background: linear-gradient(90deg, #ffb53a, #ffe27a); }
+.tk-bar s { position: absolute; top: -3px; width: 4px; height: 14px; margin-left: -2px; border-radius: 2px; background: rgba(255,255,255,.5); }
+.tk-bar s.on { background: #ffd257; box-shadow: 0 0 6px #ffd257; }
+.tk-shop-l { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; margin: 10px 0; }
+.tk-si { display: flex; flex-direction: column; gap: 4px; padding: 8px; border-radius: 10px; background: rgba(0,0,0,.25); border: 1px solid rgba(232,192,96,.35); }
+.tk-si small { opacity: .75; } .tk-res .tk-r.pickc { cursor: pointer; background: none; border: 0; color: inherit; }
+.tk-mile { color: #ffd257; font-weight: 700; text-align: center; }
+/* lộ diện: điềm màu + cuộn kinh mở rồi lật từng quyển */
+.tk-show { --tc: 120,200,255; }
+.tk-show.b-thuong { --tc: 192,138,255; } .tk-show.b-cuc { --tc: 255,207,58; }
+.tk-omen { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; transition: opacity .5s; }
+.tk-rays { position: absolute; width: 140vmax; height: 140vmax; background: repeating-conic-gradient(rgba(var(--tc),.28) 0 6deg, transparent 6deg 18deg); animation: tkSpin 9s linear infinite; mask: radial-gradient(circle, #000 0 18%, transparent 55%); -webkit-mask: radial-gradient(circle, #000 0 18%, transparent 55%); transition: background .4s; }
+.tk-scroll { width: min(46vw, 420px); height: 18vh; border-radius: 14px; background: linear-gradient(90deg, #8a5a2a, #f1dfb0 12%, #fff5d8 50%, #f1dfb0 88%, #8a5a2a); box-shadow: 0 0 40px rgba(var(--tc),.9), 0 0 120px rgba(var(--tc),.6); transform: scaleX(.08); animation: tkUnroll .9s cubic-bezier(.2,.9,.2,1) .15s forwards; transition: box-shadow .4s; }
+.tk-show.crack .tk-scroll { animation: tkUnroll .9s cubic-bezier(.2,.9,.2,1) .15s forwards, tkShake .35s; }
+.tk-show .tk-res-box { opacity: 0; transform: scale(.92); transition: opacity .4s, transform .4s; pointer-events: none; }
+.tk-show.open .tk-omen { opacity: 0; } .tk-show.open .tk-res-box { opacity: 1; transform: none; pointer-events: auto; }
+.tk-show.open .tk-r { animation: tkFlip .45s ease-out both; animation-delay: var(--d); }
+.tk-r.rr-cuc .ck-card { box-shadow: 0 0 0 2px #ffd257, 0 0 18px rgba(255,207,58,.85); }
+.tk-r.rr-thuong .ck-card { box-shadow: 0 0 0 2px #c08aff, 0 0 12px rgba(192,138,255,.7); }
+@keyframes tkSpin { to { transform: rotate(360deg); } }
+@keyframes tkUnroll { to { transform: scaleX(1); } }
+@keyframes tkShake { 0%,100% { translate: 0; } 25% { translate: -8px 2px; } 50% { translate: 7px -3px; } 75% { translate: -4px 1px; } }
+@keyframes tkFlip { from { opacity: 0; transform: rotateY(90deg) scale(.8); } to { opacity: 1; transform: none; } }
+.tk2 .tk-txt { background: linear-gradient(180deg, rgba(28,16,48,.86), rgba(40,20,60,.78)); border: 1.5px solid rgba(232,192,96,.6); border-radius: 14px; padding: 10px 14px; color: #f6ecd2; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
+.tk2 .tk-txt h3 { color: #ffd257; } .tk2 .tk-txt p { color: #f1e6cc; }
+.tk-scroll { position: relative; border: 3px solid #c9952f; display: grid; place-items: center; }
+.tk-scroll::before { content: 'THỈNH KINH'; font: 900 clamp(18px, 3.2vw, 34px)/1 serif; letter-spacing: .3em; color: #7a3d12; opacity: 0; animation: tkTxt .5s .9s forwards; text-shadow: 0 0 12px rgba(var(--tc),.9); }
+.tk-scroll::after { content: ''; position: absolute; inset: -3px -18px; border-left: 16px solid #6b3f14; border-right: 16px solid #6b3f14; border-radius: 10px; }
+@keyframes tkTxt { to { opacity: 1; } }
