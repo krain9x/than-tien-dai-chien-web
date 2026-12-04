@@ -1055,6 +1055,11 @@
 :root[data-night] .tk-r.rr-thuong .ck-card { box-shadow: 0 0 0 2px #c08aff, 0 0 12px rgba(192,138,255,0.70) }
 :root[data-night] .tk2 .tk-txt { background: linear-gradient(180deg, rgba(28,16,48,0.86), rgba(40,20,60,0.78));border: 1.5px solid rgba(232,192,96,0.60);text-shadow: 0 1px 2px rgba(0,0,0,0.60) }
 :root[data-night] .tk-scroll::before { color: #f2eeff }
+:root[data-night] .pf-tabs button { border: 1.5px solid rgba(232,192,96,0.50);background-color:rgba(0,0,0,0.20) }
+:root[data-night] .pf-tabs button.on { color: #f2eeff }
+:root[data-night] .pf-it { border: 1.5px solid rgba(232,192,96,0.30);background-color:rgba(0,0,0,0.18) }
+:root[data-night] .pf-it.on { box-shadow: 0 0 0 2px rgba(255,210,87,0.40), 0 0 12px rgba(255,210,87,0.50) }
+:root[data-night] .pf-it.anim .pf-ic { box-shadow: 0 0 0 2px #ff7ad9, 0 0 10px rgba(255,122,217,0.70) }
 
 :root[data-night] .topbar-menu.tb4 { background: linear-gradient(180deg, rgba(30,30,90,.7), rgba(30,30,90,0)) !important; }
 :root[data-night] .topbar-menu.tb4 h2 { color: #f2eeff !important; }

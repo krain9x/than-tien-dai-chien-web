@@ -3909,3 +3909,30 @@ img.ri { width: 18px; height: 18px; vertical-align: middle; object-fit: contain;
 .tk-scroll::after { content: ''; position: absolute; inset: -3px -18px; border-left: 16px solid #6b3f14; border-right: 16px solid #6b3f14; border-radius: 10px; }
 @keyframes tkTxt { to { opacity: 1; } }
 .h4-av video { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+
+/* 4/12: Hồ sơ — avatar & khung sưu tầm */
+.h4-av .pf-fr, .pf-prev .pf-fr { position: absolute; left: 50%; top: 50%; width: 136%; height: 136%; transform: translate(-50%, -50%); pointer-events: none; z-index: 2; }
+:root[data-theme="troi"] .h4-av::after { display: none; }
+.h4-av .pf-fr.anim, .pf-prev .pf-fr.anim { animation: pfGlow 2.4s ease-in-out infinite; }
+.h4-av .pf-fr.fr_wind_fire_wheel { animation: pfGlow 2.4s ease-in-out infinite, pfSpin 14s linear infinite; }
+@keyframes pfGlow { 50% { filter: drop-shadow(0 0 6px rgba(255,200,80,.95)) brightness(1.18); } }
+@keyframes pfSpin { to { transform: translate(-50%, -50%) rotate(360deg); } }
+.pf-box { width: min(760px, 94vw); }
+.pf-top { display: flex; gap: 18px; align-items: center; margin: 6px 0 10px; }
+.pf-prev { width: 96px !important; height: 96px !important; }
+.pf-who b { display: block; font-size: 18px; color: #ffd257; } .pf-who small { opacity: .8; } .pf-rule { margin: 6px 0 0; font-size: 12px; color: #ffcf8a; }
+.pf-tabs { display: flex; gap: 6px; margin-bottom: 8px; } .pf-tabs button { padding: 6px 14px; border-radius: 10px; border: 1.5px solid rgba(232,192,96,.5); background: rgba(0,0,0,.2); color: inherit; cursor: pointer; } .pf-tabs button.on { background: linear-gradient(#ffd96a, #e9a91c); color: #4a2a08; font-weight: 700; } .pf-tabs [data-set] { margin-left: auto; }
+.pf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; max-height: 46vh; overflow: auto; padding: 2px; }
+.pf-it { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 4px; border-radius: 12px; border: 1.5px solid rgba(232,192,96,.3); background: rgba(0,0,0,.18); color: inherit; cursor: pointer; text-align: center; }
+.pf-it .pf-ic { width: 62px; height: 62px; border-radius: 50%; overflow: hidden; display: block; } .pf-it.fr .pf-ic { border-radius: 0; overflow: visible; }
+.pf-it .pf-ic img { width: 100%; height: 100%; object-fit: cover; }
+.pf-it b { font-size: 11.5px; line-height: 1.2; } .pf-it small { font-size: 10px; opacity: .8; line-height: 1.2; }
+.pf-it.on { border-color: #ffd257; box-shadow: 0 0 0 2px rgba(255,210,87,.4), 0 0 12px rgba(255,210,87,.5); }
+.pf-it.lock .pf-ic { filter: grayscale(.85) brightness(.55); } .pf-it.lock small { color: #ffb08a; opacity: 1; }
+.pf-it.anim .pf-ic { box-shadow: 0 0 0 2px #ff7ad9, 0 0 10px rgba(255,122,217,.7); } .pf-it.fr.anim .pf-ic { box-shadow: none; }
+.pf-modal .pf-box { display: flex; flex-direction: column; height: auto !important; max-height: 94vh !important; overflow: hidden; }
+.pf-modal .pf-grid { flex: 1 1 auto; min-height: 180px; max-height: none; overflow-y: auto; }
+.pf-modal .pf-x { align-self: center; margin-top: 8px; width: auto !important; min-width: 120px; }
+.pf-it.fr .pf-ic { width: 70px; height: 70px; }
+.pf-modal .pf-grid { flex: 1 1 0; min-height: 110px; }
+.pf-modal .pf-top { margin: 0 0 4px; } .pf-modal .pf-prev { width: 84px !important; height: 84px !important; }
