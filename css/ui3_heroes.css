@@ -816,3 +816,30 @@
 :root.ui2[data-theme] .screen.hr6 .hr6-rb.hr6-rl:not(.on) .sys-ico { opacity: .9; }
 :root.ui2[data-theme] .screen.hr6 .hr6-card .hr6-el { width: 26px !important; height: 26px !important; }
 :root.ui2[data-theme] .screen.hr6 .hr6-rb.hr6-rl span { font-size: 10.5px; letter-spacing: -.2px; }
+:root.ui2[data-theme] .screen.hr6 .hr6-rhelp {
+  margin: auto auto 4px !important; flex: none; width: 34px; height: 34px; border-radius: 50%; cursor: pointer;
+  background: radial-gradient(circle at 50% 32%, #314d7c, #142046 80%); border: 2px solid #f0c45e; color: #ffe9a8;
+  font: 900 18px/1 'Baloo 2', sans-serif; box-shadow: 0 0 8px rgba(255, 200, 90, .35), 0 3px 8px rgba(0, 0, 0, .5);
+}
+:root.ui2[data-theme] .screen.hr6 .hr6-rhelp:active { transform: scale(.9); }
+:root.ui2[data-theme] .screen.hr6 .hr6-det i.hr6-ex {
+  display: inline-grid; place-items: center; width: 22px; height: 22px; margin-right: -8px; border-radius: 50%;
+  background: linear-gradient(180deg, #ffe28a, #dfa02c); color: #3a1d06 !important; font: 900 17px/1 'Baloo 2', sans-serif !important;
+  box-shadow: 0 0 6px rgba(255, 210, 110, .6);
+}
+.modal .rh-box { width: min(620px, 94vw); max-height: 92vh; overflow-y: auto; text-align: left; }
+.modal .rh-box h3 { text-align: center; }
+.rh-row { display: flex; gap: 10px; align-items: flex-start; padding: 7px 8px; margin: 5px 0; border-radius: 12px;
+  background: rgba(10, 16, 36, .55); border: 1px solid color-mix(in srgb, var(--c) 55%, transparent); }
+.rh-row .rh-ico { width: 46px; height: 46px; flex: none; }
+.rh-t b { display: block; font: 800 15px/1.2 'Baloo 2', sans-serif; color: var(--c); filter: brightness(1.25); }
+.rh-t b small { margin-left: 8px; font: 700 11.5px 'Baloo 2', sans-serif; color: #e9e2c8; }
+.rh-t p { margin: 2px 0 1px; font: 600 12.5px/1.35 'Baloo 2', sans-serif; color: #f3f0e6; }
+.rh-t em { font: italic 600 11.5px/1.3 'Baloo 2', sans-serif; color: #ffd987; }
+.rh-foot { margin: 8px 2px 4px; font: 600 12px/1.35 'Baloo 2', sans-serif; color: #cfd9f2; }
+.modal .rh-box { width: min(900px, 96vw) !important; max-height: none !important; overflow: visible !important; }
+.rh-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 8px; }
+.rh-grid .rh-row { margin: 0; padding: 6px 8px; }
+.rh-grid .rh-row:last-child { grid-column: 1 / -1; }
+.rh-row .rh-ico { width: 40px; height: 40px; }
+.rh-t p { font-size: 12px; line-height: 1.3; }
