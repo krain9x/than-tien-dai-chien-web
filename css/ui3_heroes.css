@@ -1057,3 +1057,6 @@
 :root.ui2[data-theme] .screen.hr6.hr7 .hr6-card img.hr6-el,
 :root.ui2[data-theme] .screen.hr6.hr7 .hr6-card:has(img.avc) .hr6-el { width: 22px !important; height: 22px !important; }
 :root.ui2[data-theme] .screen.hr6.hr7 .hr6-card:has(img.avc) em.avc-t { display: none !important; }
+/* 6/12 L: sao không khung */
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card .hr6-st, :root.ui2[data-theme] .screen.hr6.hr7 .hr6-card .hr6-st .sao5 { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; outline: 0 !important; }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card .hr6-st .sao5 i { background-color: transparent !important; border: 0 !important; box-shadow: none !important; outline: 0 !important; border-radius: 0 !important; }
