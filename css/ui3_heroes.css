@@ -1010,3 +1010,16 @@
 .screen.hr6.hr7 .hr7-team::before { width: 30px; height: 30px; }
 :root.ui2[data-theme] .screen.hr6.hr7 .hr6-pstage { left: 33% !important; bottom: 100px !important; transform: translateX(-50%) scale(.92) !important; }
 .screen.hr6.hr7 .hr7-info .hr7-tier { font-size: 42px !important; line-height: 1 !important; padding-bottom: 6px; }
+/* 6/12 D: chừa vùng an toàn tai thỏ iPhone bên phải, bảng/nút nhỏ lại; đài tướng lùi sau + sang trái */
+.screen.hr6.hr7 .hr7-info { right: calc(16px + var(--sar, 0px)); width: 212px; padding: 24px 8px 7px; }
+.screen.hr6.hr7 .hr7-tier { width: 134px; height: 40px; }
+.screen.hr6.hr7 .hr7-info .hr7-tier { font-size: 36px !important; }
+.screen.hr6.hr7 .hr7-name { font-size: 19px; }
+.screen.hr6.hr7 .hr7-pw b { font-size: 22px; }
+.screen.hr6.hr7 .hr7-btn { right: calc(16px + var(--sar, 0px)); width: 212px; height: 42px; font-size: 18px; }
+.screen.hr6.hr7 .hr7-det { top: 272px; }
+.screen.hr6.hr7 .hr7-go { top: 322px; }
+.screen.hr6.hr7 .hr7-lu { right: calc(16px + var(--sar, 0px)); }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-pstage { left: 29% !important; bottom: 118px !important; transform: translateX(-50%) scale(.84) !important; }
+.screen.hr6.hr7 .hr7-lu { bottom: 6px; right: calc(22px + var(--sar, 0px)); }
+.screen.hr6.hr7 :is(.hr7-info, .hr7-btn) { right: calc(22px + var(--sar, 0px)); }
