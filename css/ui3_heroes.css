@@ -1023,3 +1023,7 @@
 :root.ui2[data-theme] .screen.hr6.hr7 .hr6-pstage { left: 29% !important; bottom: 118px !important; transform: translateX(-50%) scale(.84) !important; }
 .screen.hr6.hr7 .hr7-lu { bottom: 6px; right: calc(22px + var(--sar, 0px)); }
 .screen.hr6.hr7 :is(.hr7-info, .hr7-btn) { right: calc(22px + var(--sar, 0px)); }
+/* 6/12 E: bảng trái nhỏ 5% để đài tướng rộng hơn */
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-left { width: 44% !important; }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-prev { left: calc(44% + 18px + var(--sal, 0px)) !important; }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-pstage { left: 30% !important; }
