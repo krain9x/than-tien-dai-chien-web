@@ -843,3 +843,4 @@
 .rh-grid .rh-row:last-child { grid-column: 1 / -1; }
 .rh-row .rh-ico { width: 40px; height: 40px; }
 .rh-t p { font-size: 12px; line-height: 1.3; }
+:root.ui2[data-theme] .screen.hr6 .hr6-phero { left: calc(50% - 20px) !important; }   /* 5/12: tướng lệch phải đài -> dời trái */
