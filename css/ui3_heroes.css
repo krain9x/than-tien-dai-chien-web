@@ -1042,3 +1042,18 @@
 :root.ui2[data-theme] .screen.hr6.hr7 .hr6-phero { left: calc(50% - 30px) !important; }
 /* 6/12 J: 3 khung trên cách mép 65px */
 .screen.hr6.hr7 :is(.hr7-info, .hr7-btn) { right: 65px; }
+/* 6/12 K: thẻ lưới giống bảng thẻ cũ — nhãn phẩm thư pháp (vẽ sẵn trong ảnh thẻ), sao riêng to ở đáy, Lv dạng viên góc phải */
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card em.avc-t { display: none !important; }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card .hr6-st,
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card:has(img.avc) .hr6-st { left: 0 !important; right: 0 !important; bottom: 4px !important; display: flex !important; justify-content: center !important; }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card .hr6-st .sao5 i { width: 17px !important; height: 17px !important; }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card > b,
+:root.ui2[data-theme] .screen.hr6.hr7 .lu6-card.hr6-card:has(img.avc) > b { bottom: 23px !important; font-size: 12.5px !important; }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card .hr6-lv,
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card:has(img.avc) .hr6-lv {
+  top: 26px !important; bottom: auto !important; right: 4px !important; padding: 1px 6px !important; border-radius: 8px !important;
+  background: rgba(10, 14, 30, .78) !important; color: #fff !important; font: 800 10.5px/1.15 'Baloo 2', sans-serif !important;
+}
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card img.hr6-el,
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card:has(img.avc) .hr6-el { width: 22px !important; height: 22px !important; }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-card:has(img.avc) em.avc-t { display: none !important; }
