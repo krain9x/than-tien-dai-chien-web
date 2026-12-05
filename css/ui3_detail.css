@@ -2017,3 +2017,6 @@
 :root[data-theme] .screen.hd5.hd7 .hd5-stage { left: calc(22% - 190px) !important; }
 :root.ui2[data-theme] .screen.hd5.hd7 .hd5-fpw { bottom: 86px !important; }
 :root.ui2[data-theme] .screen.hd5.hd7 .hd5-arr { top: 270px !important; }
+/* hd7 D: mũi tên đổi tướng: trái -20px, phải -100px */
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-arr.prev { left: calc(4% - 20px + var(--sal, 0px)) !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-arr.next { left: calc(36% - 100px + var(--sal, 0px)) !important; }
