@@ -804,3 +804,15 @@
 :root.ui2[data-theme] .screen.hr6 .hr6-grid { display: flex !important; flex-wrap: wrap !important; align-content: flex-start !important; }
 :root.ui2[data-theme] .screen.hr6 .hr6-grid > .hr6-card { flex: 0 0 calc((100% - 16px) / 3) !important; width: calc((100% - 16px) / 3) !important; }
 :root.ui2[data-theme] .screen.hr6 .hr6-grid > .hr6-empty { flex: 1 1 100% !important; }
+
+/* 5/12: cột trái = lọc VAI TRÒ (icon mẫu 4 + tên) thay phẩm chất; bỏ hàng ngũ hành/phe */
+:root.ui2[data-theme] .screen.hr6 .hr6-side.hr6-roles { gap: 3px !important; padding-top: 8px !important; }
+:root.ui2[data-theme] .screen.hr6 .hr6-rb.hr6-rl {
+  height: auto !important; min-height: 60px !important; padding: 4px 2px 5px !important;
+  display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: center !important; gap: 2px !important;
+  font-size: 11.5px !important; line-height: 1.05 !important; white-space: nowrap;
+}
+:root.ui2[data-theme] .screen.hr6 .hr6-rb.hr6-rl .sys-ico { width: 38px !important; height: 38px !important; margin: 0 !important; filter: drop-shadow(0 2px 3px rgba(0,0,0,.6)); }
+:root.ui2[data-theme] .screen.hr6 .hr6-rb.hr6-rl:not(.on) .sys-ico { opacity: .9; }
+:root.ui2[data-theme] .screen.hr6 .hr6-card .hr6-el { width: 26px !important; height: 26px !important; }
+:root.ui2[data-theme] .screen.hr6 .hr6-rb.hr6-rl span { font-size: 10.5px; letter-spacing: -.2px; }
