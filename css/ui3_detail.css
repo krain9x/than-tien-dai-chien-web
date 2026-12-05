@@ -2029,3 +2029,5 @@
 :root[data-theme] .screen.hd5.hd7 .hd6-ped { z-index: 0 !important; }
 :root[data-theme] .screen.hd5.hd7 .hd5-stage { z-index: 2 !important; }   /* hd7 F: tướng luôn nằm TRÊN đài (đài vẽ sau trong DOM nên từng đè chân tướng) */
 :root.ui2[data-theme] .screen.hd5.hd7 .hd5-fpw { bottom: 74px !important; }
+/* hd7 G: ảnh tướng nhỏ ở dải đổi tướng dùng nguyên thẻ đã căn giữa (như trang Thần Tướng), không phóng cắt lệch */
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-roster button img.avc { left: 0 !important; top: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: 50% 18% !important; }
