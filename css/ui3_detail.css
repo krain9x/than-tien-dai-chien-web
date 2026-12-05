@@ -1910,3 +1910,110 @@
     font-size: 11.5px !important;
   }
 }
+
+/* ==================== 6/12: MÀN CHI TIẾT THẦN TƯỚNG MẪU CODEX 1 (người dùng chốt) — .hd7 ==================== */
+:root[data-theme] .screen.hd5.hd7 > .hd5-bg { content: url(../art/screens/hr_bg.webp) !important; object-fit: cover !important; object-position: 30% 60% !important; filter: none !important; }
+:root[data-theme] .screen.hd5.hd7 > .hd5-shade { background: linear-gradient(90deg, rgba(6, 10, 30, .15), rgba(6, 10, 30, .35)) !important; }
+/* tiêu đề + nút tranh động */
+:root.ui2[data-theme] .screen.hd5.hd7 > .hd5-vid { left: calc(270px + var(--sal, 0px)) !important; top: 12px !important; height: 34px !important; padding: 0 14px !important;
+  background: linear-gradient(180deg, #1d2a5c, #0e1638) !important; border: 1.5px solid #e9bd5c !important; border-radius: 17px !important; color: #fff3c4 !important; font: 800 15px 'Baloo 2', sans-serif !important; }
+/* định danh: bảng tên vàng giữa cột tướng */
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-id {
+  left: calc(22% + var(--sal, 0px)) !important; top: 50px !important; transform: translateX(-50%) !important; max-width: none !important; width: 380px !important;
+  display: flex !important; flex-direction: column !important; align-items: center !important; text-align: center !important; gap: 2px !important;
+}
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tier {
+  width: 150px; height: 44px; display: grid !important; place-items: center !important; margin-bottom: -6px !important; position: relative; z-index: 2;
+  background: url(../art/uikit/icn/wings.webp) center 62% / 100% auto no-repeat !important;
+  font: 900 34px/1 'Baloo 2', sans-serif !important; font-style: normal !important; color: #ff5a4a !important;
+  -webkit-text-stroke: 1.5px #ffe9a8; text-shadow: 0 3px 0 #5a0a0a, 0 0 12px rgba(255, 90, 60, .55) !important; filter: none !important;
+}
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-nm { display: flex !important; flex-direction: column !important; align-items: center !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-nm h2 {
+  padding: 4px 30px 5px !important; border-radius: 12px !important; font-size: 25px !important; color: #ffe9a8 !important;
+  background: linear-gradient(180deg, #1d2a5c, #0e1638) !important; border: 2px solid #e9bd5c !important;
+  box-shadow: 0 0 0 1px rgba(60, 36, 4, .6), 0 0 12px rgba(255, 200, 90, .3), 0 4px 10px rgba(0, 0, 0, .5) !important;
+}
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-nm small { margin: 5px 0 3px !important; color: #e8eefc !important; font-size: 12.5px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-nm .sao5 i { width: 22px !important; height: 22px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tags { justify-content: center !important; margin-top: 4px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tags .tag { height: 26px !important; padding: 0 10px 0 6px !important; border-radius: 13px !important; background: rgba(12, 18, 44, .85) !important;
+  border: 1.5px solid rgba(233, 189, 92, .75) !important; font-size: 12.5px !important; color: #fff !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tags .tag .sys-ico { width: 18px !important; height: 18px !important; }
+/* tướng + đài + mũi tên */
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-arr { top: 300px !important; width: 40px !important; height: 44px !important; border-radius: 10px !important;
+  background: linear-gradient(180deg, #24346e, #121c44) !important; border: 2px solid #e9bd5c !important; color: #ffe08a !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-arr.prev { left: calc(4% + var(--sal, 0px)) !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-arr.next { left: calc(36% + var(--sal, 0px)) !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-fpw { left: calc(22% + var(--sal, 0px)) !important; top: auto !important; bottom: 86px !important; padding: 4px 18px !important; border-radius: 16px !important;
+  background: linear-gradient(180deg, #1d2a5c, #0e1638) !important; border: 2px solid #e9bd5c !important; box-shadow: 0 4px 10px rgba(0, 0, 0, .5) !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-fpw span { font-size: 14px !important; color: #e8eefc !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-fpw b { font-size: 24px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-fpw em { font-size: 14px !important; color: #fff !important; padding-left: 10px; border-left: 1px solid rgba(233, 189, 92, .6); }
+/* dải đổi tướng */
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-roster { left: calc(10px + var(--sal, 0px)) !important; bottom: 8px !important; height: 66px !important; max-width: 41% !important; padding: 5px 8px !important; gap: 6px !important;
+  background: linear-gradient(180deg, rgba(22, 30, 70, .92), rgba(10, 14, 36, .95)) !important; border: 2px solid #e9bd5c !important; border-radius: 12px !important; overflow-x: auto !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-roster button { flex: 0 0 52px !important; width: 52px !important; height: 52px !important; border-radius: 8px !important; border: 1.5px solid rgba(233, 189, 92, .6) !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-roster button.on { border-color: #fff1a8 !important; box-shadow: 0 0 10px rgba(255, 220, 120, .8) !important; }
+/* bảng phải viền vàng + thanh tab ngang có icon */
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-panel {
+  left: 43.5% !important; right: 16px !important; top: 56px !important; bottom: 8px !important; padding: 80px 16px 10px !important;
+  background: linear-gradient(180deg, rgba(20, 28, 64, .93), rgba(10, 14, 36, .96)) !important; border: 2px solid #e9bd5c !important; border-radius: 16px !important;
+  box-shadow: 0 0 0 1px rgba(70, 40, 4, .6), 0 0 14px rgba(255, 200, 90, .25), 0 8px 20px rgba(0, 0, 0, .5) !important; backdrop-filter: none !important;
+}
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs {
+  position: absolute !important; left: calc(43.5% + 12px) !important; right: 28px !important; top: 66px !important; bottom: auto !important; width: auto !important; height: 62px !important;
+  display: flex !important; flex-direction: row !important; gap: 5px !important; padding: 0 !important; background: none !important; border: 0 !important; box-shadow: none !important; z-index: 8 !important;
+}
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs button {
+  flex: 1 1 0 !important; width: auto !important; min-width: 0 !important; height: 62px !important; margin: 0 !important; padding: 4px 2px !important; border-radius: 10px !important;
+  display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: center !important; gap: 2px !important;
+  background: linear-gradient(180deg, #1b2756, #0f1738) !important; border: 1.5px solid rgba(233, 189, 92, .55) !important; color: #f3ecd8 !important;
+  font: 800 12.5px/1.05 'Baloo 2', sans-serif !important; white-space: nowrap !important; box-shadow: none !important; text-shadow: 0 1px 2px #000 !important;
+}
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs button::before { content: ''; width: 28px; height: 28px; background: var(--ti) center / contain no-repeat; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs button.on { background: linear-gradient(180deg, #f6d27a, #c98d2c) !important; color: #2a1404 !important; border-color: #fff1c2 !important; text-shadow: none !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs button[data-tab=info] { --ti: url(../art/uikit/icn/tab_info.webp); }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs button[data-tab=up] { --ti: url(../art/uikit/icn/tab_up.webp); }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs button[data-tab=eq] { --ti: url(../art/uikit/icn/tab_eq.webp); }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs button[data-tab=bond] { --ti: url(../art/uikit/icn/tab_bond.webp); }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs button[data-tab=tk] { --ti: url(../art/uikit/icn/tab_tk.webp); }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs button[data-tab=ht] { --ti: url(../art/uikit/icn/tab_ht.webp); }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-tabs button[data-tab=sao] { --ti: url(../art/uikit/icn/tab_sao.webp); }
+/* nội dung */
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-lvban { border: 1.5px solid rgba(233, 189, 92, .7) !important; border-radius: 10px !important; background: linear-gradient(90deg, rgba(233,189,92,.22), rgba(20,28,64,.4)) !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-sec { color: #ffe9a8 !important; font-size: 16px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-sec::before { content: '\25C8'; color: #e9bd5c; margin-right: 8px; font-size: 13px; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-stats { border: 1px solid rgba(233, 189, 92, .35) !important; border-radius: 8px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-skcur { border: 1.5px solid rgba(233, 189, 92, .65) !important; border-radius: 10px !important; background: rgba(12, 18, 44, .7) !important; }
+/* chân bảng: chi phí + EXP + nút Tăng cấp trong khung vàng */
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-foot { margin-top: 6px !important; padding: 8px 12px !important; border: 2px solid #e9bd5c !important; border-radius: 12px !important;
+  background: linear-gradient(180deg, rgba(22, 30, 70, .9), rgba(10, 14, 36, .95)) !important; display: flex !important; align-items: center !important; gap: 12px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-foot .hd6-up { flex: 0 0 auto !important; min-width: 190px !important; height: 48px !important; border-radius: 12px !important; font-size: 22px !important; }
+/* 6/12 hd7 B: hạ tướng xuống dưới bảng tên, nội dung gọn, chân bảng 1 hàng */
+:root[data-theme] .screen.hd5.hd7 .hd5-stage { top: 150px !important; transform: scale(.84); transform-origin: 50% 100%; }
+:root[data-theme] .screen.hd5.hd7 .hd6-ped { top: 482px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-panel { justify-content: flex-start !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-panel .hd-body { flex: 1 1 auto !important; min-height: 0 !important; overflow-y: auto !important; display: flex !important; flex-direction: column !important; gap: 6px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-stats { margin: 0 !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-stats span { font-size: 15px !important; color: #e8eefc !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-stats b { font-size: 18px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-ski small { font-size: 13px !important; color: #fff !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-foot { flex: none !important; flex-direction: row !important; justify-content: space-between !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-fcost { flex: 1 1 auto !important; display: flex !important; flex-direction: row !important; align-items: center !important; gap: 14px !important; font-size: 16px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-fcost span:first-child { padding-right: 14px; border-right: 1px solid rgba(233, 189, 92, .6); font-size: 18px; font-weight: 800; color: #fff; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-fcost span:last-child { flex: 1; text-align: center; color: #e8eefc; font-weight: 700; }
+:root[data-theme] .screen.hd5.hd7 .hd5-stage { top: 125px !important; transform: scale(.72) !important; }
+:root[data-theme] .screen.hd5.hd7 .hd6-ped { top: 468px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-fpw { bottom: 84px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-sec { margin: 2px 0 0 !important; padding: 2px 0 !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-lvban { margin: 0 !important; padding: 3px 12px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-stats > div { padding: 4px 10px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-skbar { margin: 0 !important; padding: 2px 0 !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd-skwrap { gap: 4px !important; }
+/* hd7 C: khung UI cao ~540 đơn vị — đặt tướng/đài/lực chiến khớp mẫu */
+:root[data-theme] .screen.hd5.hd7 .hd5-stage { top: 44px !important; transform: scale(.6) !important; }
+:root[data-theme] .screen.hd5.hd7 .hd6-ped { top: 392px !important; width: 300px !important; left: calc(22% - 150px) !important; }
+:root[data-theme] .screen.hd5.hd7 .hd5-stage { left: calc(22% - 190px) !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-fpw { bottom: 86px !important; }
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-arr { top: 270px !important; }
