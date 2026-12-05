@@ -2026,3 +2026,6 @@
 :root[data-theme] .screen.hd5.hd7 .hd6-ped { left: calc(22% - 150px + var(--sal, 0px)) !important; }
 :root.ui2[data-theme] .screen.hd5.hd7 .hd5-arr.prev { left: calc(22% - 165px + var(--sal, 0px)) !important; }
 :root.ui2[data-theme] .screen.hd5.hd7 .hd5-arr.next { left: calc(22% + 125px + var(--sal, 0px)) !important; }
+:root[data-theme] .screen.hd5.hd7 .hd6-ped { z-index: 0 !important; }
+:root[data-theme] .screen.hd5.hd7 .hd5-stage { z-index: 2 !important; }   /* hd7 F: tướng luôn nằm TRÊN đài (đài vẽ sau trong DOM nên từng đè chân tướng) */
+:root.ui2[data-theme] .screen.hd5.hd7 .hd5-fpw { bottom: 74px !important; }
