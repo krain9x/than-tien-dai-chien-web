@@ -46,7 +46,7 @@ textarea{width:min(560px,92vw);height:90px;background:#0b1024;color:#cfe;border:
   const load = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = s; });
   const frame = await load(B + 'frame.webp'), BD = {}, IM = {};
   const adj = id => A[id] || D.heroes[id].a || [0, 0, 1];
-  const img = async id => IM[id] || (IM[id] = await load('art/poses/' + id + '/idle1.webp'));
+  const img = async id => IM[id] || (IM[id] = await load(B + 'src/' + id + '.webp?v=' + (D.v || 1)));
   const badge = async t => BD[t] || (BD[t] = await load(B + 'b_' + t.replace('+', 'P') + '.webp'));
   async function draw(cv, id, guide) {
     const g = cv.getContext('2d'), h = D.heroes[id], im = await img(id), [dx, dy, z] = adj(id), [cx, cy, s] = h.f, bb = h.bb;
