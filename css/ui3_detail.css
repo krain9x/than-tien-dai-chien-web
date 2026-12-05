@@ -2074,3 +2074,37 @@
 .screen.hd5.hd7 .bd-cgi { width: 58px; height: 58px; }
 .screen.hd5.hd7 .bd-cg { padding: 8px 10px; }
 :root.ui2[data-theme] .screen.hd5.hd7 .hd-fcost span { white-space: nowrap; font-size: 15px !important; }
+
+/* ==================== 6/12: TAB TRANG BỊ MẪU CODEX 5 (vòng bát quái) ==================== */
+.screen.hd5.hd7 .eq5 { display: grid; grid-template-columns: 1fr 160px; grid-template-rows: 1fr auto; gap: 6px 10px; align-items: center; }
+.screen.hd5.hd7 .eq5-ring { position: relative; width: 100%; max-width: 340px; aspect-ratio: 1; margin: 0 auto; }
+.screen.hd5.hd7 .eq5-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; pointer-events: none; filter: drop-shadow(0 0 10px rgba(255, 200, 90, .35)); }
+.screen.hd5.hd7 .eq5-core { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 34%; aspect-ratio: 1; border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; text-align: center;
+  background: radial-gradient(circle, #2a1a08 0%, #120c22 70%); border: 2px solid #f2c867; box-shadow: 0 0 16px rgba(255, 200, 90, .55), inset 0 0 12px rgba(255, 200, 90, .35); }
+.screen.hd5.hd7 .eq5-core small { font: 800 12px 'Baloo 2', sans-serif; color: #ffe9a8; }
+.screen.hd5.hd7 .eq5-core b { font: 900 22px/1 'Baloo 2', sans-serif; color: #ffd66b; text-shadow: 0 2px 2px #000; }
+.screen.hd5.hd7 .eq5-s { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 0; border: 0; background: none; cursor: pointer; z-index: 2; }
+.screen.hd5.hd7 .eq5-s .eq-ic { width: 46px !important; height: 46px !important; border-radius: 50% !important; border: 2px solid #f2c867 !important;
+  background: radial-gradient(circle at 50% 35%, #2c3f78, #0d1430 80%) !important; box-shadow: 0 0 8px rgba(255, 200, 90, .45) !important; display: grid !important; place-items: center !important; overflow: hidden; }
+.screen.hd5.hd7 .eq5-s .eq-ic img { width: 82% !important; height: 82% !important; object-fit: contain; }
+.screen.hd5.hd7 .eq5-s:not(.on) .eq-ic img { filter: grayscale(.4) brightness(.8); }
+.screen.hd5.hd7 .eq5-s span { display: flex; flex-direction: column; align-items: center; padding: 1px 8px 2px; border-radius: 8px; background: rgba(12, 18, 44, .92); border: 1px solid rgba(233, 189, 92, .7); white-space: nowrap; }
+.screen.hd5.hd7 .eq5-s span b { font: 800 11.5px/1.1 'Baloo 2', sans-serif; color: #ffe9a8; }
+.screen.hd5.hd7 .eq5-s span small { font: 600 9.5px/1.1 'Baloo 2', sans-serif; color: #c9d4ee; max-width: 88px; overflow: hidden; text-overflow: ellipsis; }
+.screen.hd5.hd7 .eq5-side { display: flex; flex-direction: column; gap: 6px; padding: 8px; border: 2px solid #e9bd5c; border-radius: 12px; background: linear-gradient(180deg, rgba(24, 34, 76, .92), rgba(12, 18, 44, .95)); }
+.screen.hd5.hd7 .eq5-st { display: flex; align-items: center; gap: 6px; padding: 5px 8px; border-radius: 8px; background: rgba(8, 12, 30, .6); border: 1px solid rgba(233, 189, 92, .3); font: 700 13.5px 'Baloo 2', sans-serif; color: #e8eefc; }
+.screen.hd5.hd7 .eq5-st i { font-style: normal; color: #ffcf4a; width: 18px; text-align: center; }
+.screen.hd5.hd7 .eq5-st b { margin-left: auto; color: #ffd66b; }
+.screen.hd5.hd7 .eq5-set { margin-top: 4px; padding: 8px 6px; text-align: center; border-radius: 10px; border: 1.5px solid #f2c867; background: radial-gradient(circle at 50% 30%, rgba(255, 200, 90, .18), transparent 70%); }
+.screen.hd5.hd7 .eq5-set small { display: block; font: 800 13px 'Baloo 2', sans-serif; color: #ffe9a8; }
+.screen.hd5.hd7 .eq5-set b { font: 900 26px/1.1 'Baloo 2', sans-serif; color: #ffd66b; }
+.screen.hd5.hd7 .eq5-auto { grid-column: 1; justify-self: center; min-width: 170px; height: 38px !important; border-radius: 19px !important; font: 800 16px 'Baloo 2', sans-serif !important;
+  background: linear-gradient(180deg, #ffe28a, #e0a43a) !important; color: #3a1d06 !important; border: 2px solid #fff1c2 !important; box-shadow: 0 0 10px rgba(255, 210, 110, .45) !important; }
+.screen.hd5.hd7 .eq5-ring { max-width: 252px; }
+.screen.hd5.hd7 .eq5 { grid-template-columns: 1fr 170px; }
+.screen.hd5.hd7 .eq5-s .eq-ic { width: 40px !important; height: 40px !important; }
+.screen.hd5.hd7 .eq5-core b { font-size: 19px; }
+:root.ui2[data-theme] .screen.hd5.hd7 .eq5-auto { grid-column: auto; width: 100%; min-width: 0; margin-top: 4px; background: linear-gradient(180deg, #ffe28a, #e0a43a) !important; color: #3a1d06 !important; border: 2px solid #fff1c2 !important; }
+.screen.hd5.hd7 .eq5 { grid-template-rows: auto; }
+:root.ui2[data-theme] .screen.hd5.hd7 #eqQuick.btn { background: linear-gradient(180deg, #ffe28a, #e0a43a) !important; background-image: linear-gradient(180deg, #ffe28a, #e0a43a) !important; color: #3a1d06 !important; border: 2px solid #fff1c2 !important; text-shadow: none !important; }
