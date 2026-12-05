@@ -1035,3 +1035,8 @@
 .screen.hr6.hr7 :is(.hr7-info, .hr7-btn, .hr7-lu) { right: 24px; }
 /* 6/12 H: mép phải 45px */
 .screen.hr6.hr7 :is(.hr7-info, .hr7-btn, .hr7-lu) { right: 45px; }
+/* 6/12 I: 3 khung trên cách mép 55px, dải đội hình 16px; đài trái 10px, tướng trái 30px */
+.screen.hr6.hr7 :is(.hr7-info, .hr7-btn) { right: 55px; }
+.screen.hr6.hr7 .hr7-lu { right: 16px; }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-ped { left: calc(50% - 10px) !important; }
+:root.ui2[data-theme] .screen.hr6.hr7 .hr6-phero { left: calc(50% - 30px) !important; }
