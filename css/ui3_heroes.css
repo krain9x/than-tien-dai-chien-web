@@ -1033,3 +1033,5 @@
 :root.ui2[data-theme] .screen.hr6.hr7 .hr6-pstage { left: 27% !important; }
 /* 6/12 G: mép phải 24px */
 .screen.hr6.hr7 :is(.hr7-info, .hr7-btn, .hr7-lu) { right: 24px; }
+/* 6/12 H: mép phải 45px */
+.screen.hr6.hr7 :is(.hr7-info, .hr7-btn, .hr7-lu) { right: 45px; }
