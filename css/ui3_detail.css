@@ -2738,3 +2738,4 @@
 .modal.ap-m .ap-p { margin: 0; font: 600 12.5px/1.4 'Baloo 2', sans-serif; color: #dfe6f8; }
 .modal.ap-m .ap-p b { color: #ffe08a; }
 .modal.ap-m .res-btns { display: flex; justify-content: center; margin-top: 10px; } .modal.ap-m .res-btns .btn { min-width: 140px; }
+.modal.ap-m .ap-r { padding: 1px 4px !important; line-height: 1.3 !important; } .modal.ap-m h4 { margin: 4px 0 2px !important; } .modal.ap-m .ap-box { padding-top: 36px !important; padding-bottom: 10px !important; } .modal.ap-m .res-btns { margin-top: 6px !important; } .modal.ap-m .ap-r small { font-size: 10px; color: #9fb0d6; }
