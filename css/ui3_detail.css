@@ -2670,3 +2670,50 @@
 .screen.hd5.hd7 .eq6-side { flex-basis: 146px !important; }
 .screen.hd5.hd7 .eq6-ring { width: 88% !important; }
 .screen.hd5.hd7 .eq6-ring { width: 83% !important; margin-top: 14px !important; } .screen.hd5.hd7 .eq6-auto { margin-top: 12px !important; }
+
+/* ==================== 6/12 (c): TAB TRANG BỊ Y MẪU — nền tranh + video (.eq7) ==================== */
+.screen.hd5.hd7 .eq7 { position: relative; width: 100%; aspect-ratio: 1100 / 619; border-radius: 12px; overflow: hidden; margin-top: 4px; }
+.screen.hd5.hd7 .eq7-bg, .screen.hd5.hd7 .eq7-vid { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.screen.hd5.hd7 .eq7-core { position: absolute; left: 35.9%; top: 43.5%; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; pointer-events: none; z-index: 2; }
+.screen.hd5.hd7 .eq7-core small { font: 800 15px/1 'Baloo 2', sans-serif; color: #fff8e0; text-shadow: 0 1px 3px #3a1a00, 0 0 6px rgba(80, 40, 0, .9); }
+.screen.hd5.hd7 .eq7-core b { font: 900 26px/1.1 'Baloo 2', sans-serif; color: #fff; text-shadow: 0 2px 3px #3a1a00, 0 0 8px rgba(80, 40, 0, .9); }
+.screen.hd5.hd7 .eq7-s { position: absolute; width: 8.2%; aspect-ratio: 1; transform: translate(-50%, -50%); padding: 0; border: 0; background: none; cursor: pointer; z-index: 3; }
+.screen.hd5.hd7 .eq7-tile { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(0 0 5px rgba(255, 210, 110, .7)) brightness(1.1); }
+.screen.hd5.hd7 .eq7-s .eq-ic { position: absolute !important; inset: 13% !important; width: auto !important; height: auto !important; border: 0 !important; border-radius: 5px !important; box-shadow: none !important;
+  background: radial-gradient(circle at 50% 40%, #2a5cb8, #12286a 75%) !important; display: grid !important; place-items: center !important; }
+.screen.hd5.hd7 .eq7-s .eq-ic img { width: 100% !important; height: 100% !important; object-fit: contain; opacity: 1 !important; filter: none !important; }
+.screen.hd5.hd7 .eq7-s .eq-ic .eq-set { position: absolute; right: -6%; bottom: -6%; width: 40% !important; height: 40% !important; }
+.screen.hd5.hd7 .eq7-lb { position: absolute; z-index: 3; display: flex; flex-direction: column; align-items: center; padding: 1px 10px 2px; border-radius: 12px; pointer-events: none;
+  background: linear-gradient(180deg, #1a2456, #0c1230); border: 1.5px solid rgba(233, 189, 92, .85); white-space: nowrap; }
+.screen.hd5.hd7 .eq7-lb b { font: 800 12px/1.15 'Baloo 2', sans-serif; color: #fff3d1; }
+.screen.hd5.hd7 .eq7-lb small { font: 600 9.5px/1.15 'Baloo 2', sans-serif; color: #c9d4ee; max-width: 100px; overflow: hidden; text-overflow: ellipsis; }
+.screen.hd5.hd7 .eq7-lb.t { transform: translate(-50%, -100%); }
+.screen.hd5.hd7 .eq7-lb.b { transform: translate(-50%, 0); }
+.screen.hd5.hd7 .eq7-lb.l { transform: translate(-100%, -50%); }
+.screen.hd5.hd7 .eq7-lb.r { transform: translate(0, -50%); }
+.screen.hd5.hd7 .eq7-auto { position: absolute; left: 35.9%; top: 88%; transform: translate(-50%, -50%); z-index: 3; display: flex; align-items: center; justify-content: center; height: 30px; min-width: 160px; padding: 0 22px; cursor: pointer;
+  border: 2px solid #fff1c2; border-radius: 15px; background: linear-gradient(180deg, #ffe28a, #e0a43a); box-shadow: 0 0 12px rgba(255, 210, 110, .5); font: 800 16px 'Baloo 2', sans-serif; color: #3a1d06; }
+.screen.hd5.hd7 .eq7-auto img { position: absolute; left: 50%; top: 56%; width: 220px; max-width: none; transform: translate(-50%, -50%); pointer-events: none; z-index: -1; }
+.screen.hd5.hd7 .eq7-side { position: absolute; right: 3%; top: 7%; width: 26%; z-index: 3; display: flex; flex-direction: column; gap: 5px; padding: 8px 7px; border-radius: 12px; border: 2px solid #e9bd5c;
+  background: linear-gradient(180deg, rgba(24, 34, 76, .92), rgba(12, 18, 44, .95)); }
+.screen.hd5.hd7 .eq7-st { display: flex; align-items: center; gap: 7px; height: 30px; padding: 0 9px; border-radius: 8px; background: rgba(8, 12, 30, .7); border: 1px solid rgba(233, 189, 92, .35); font: 800 14px 'Baloo 2', sans-serif; color: #fff; }
+.screen.hd5.hd7 .eq7-st img { width: 20px; height: 20px; object-fit: contain; }
+.screen.hd5.hd7 .eq7-st b { color: #ffd66b; }
+.screen.hd5.hd7 .eq7-side .eq6-set b { font-size: 24px; }
+.screen.hd5.hd7 .eq7-side .eq6-set img { width: 104px; }
+.screen.hd5.hd7 .eq7 { overflow: visible !important; }
+.screen.hd5.hd7 .eq7-bg, .screen.hd5.hd7 .eq7-vid { border-radius: 12px; }
+.screen.hd5.hd7 .eq7-auto { top: 91% !important; }
+.screen.hd5.hd7 .eq7-lb { padding: 0 9px 1px !important; }
+.screen.hd5.hd7 .eq7 { width: 90% !important; margin: 2px auto 0 !important; } .screen.hd5.hd7 .eq7-auto { top: 91.5% !important; }
+/* ô trang bị y mẫu: viền vàng dày, nền xanh kín, món đồ vừa khít */
+.screen.hd5.hd7 .eq7-tile { display: none !important; }
+.screen.hd5.hd7 .eq7-s { width: 8.6% !important; border-radius: 9px !important; padding: 3px !important;
+  background: linear-gradient(145deg, #fff3b0 0%, #f2c14a 30%, #b8761c 62%, #ffe08a 100%) !important;
+  box-shadow: 0 0 10px rgba(255, 200, 80, .75), 0 0 2px #5a3a08, inset 0 0 0 1px rgba(90, 50, 0, .6) !important; }
+.screen.hd5.hd7 .eq7-s .eq-ic { inset: 3px !important; border-radius: 6px !important;
+  background: radial-gradient(circle at 50% 35%, #3f7ee0 0%, #1f4fb0 45%, #0f2a6e 100%) !important; box-shadow: inset 0 0 6px rgba(0, 0, 30, .7) !important; }
+.screen.hd5.hd7 .eq7-s .eq-ic img:first-child { width: 92% !important; height: 92% !important; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .55)) !important; }
+.screen.hd5.hd7 .eq7-s:hover { filter: brightness(1.1); }
+@media (max-height: 480px) { .screen.hd5.hd7 .eq7 { width: 80% !important; } }
+:root.ui2[data-theme] .screen.hd5.hd7 .eq7-s .eq-ic { left: 3px !important; top: 3px !important; right: auto !important; bottom: auto !important; width: calc(100% - 6px) !important; height: calc(100% - 6px) !important; margin: 0 !important; padding: 0 !important; }
