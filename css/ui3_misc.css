@@ -613,3 +613,24 @@
 @keyframes fb10Fl { 0%, 100% { transform: translate(-50%, 0); } 50% { transform: translate(-50%, -4%); } }
 .screen.fb10 .fb10-r b { font-size: 15px; }
 .screen.fb10 .fb10-r small { flex-direction: column; align-items: flex-end; gap: 0; line-height: 1.15; }
+/* 6/12: Trang Bị — hào quang sau tướng, huy hiệu bộ nhỏ ở góc, co giãn theo chiều cao màn điện thoại dài */
+.screen.eq10 .eq-ic { position: relative; }
+.screen.eq10 .eq-ic .eq-set { position: absolute !important; right: -5px; bottom: -5px; width: 42% !important; height: 42% !important; object-fit: contain; filter: drop-shadow(0 1px 2px #000); }
+.screen.eq10 .eq10-l { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.screen.eq10 .eq10-doll { min-height: 0; align-items: stretch; padding: 4px 0 8px; }
+.screen.eq10 .eq10-col { justify-content: center; min-height: 0; gap: 3%; }
+.screen.eq10 .eq10-sl { flex: 0 1 30%; min-height: 0 !important; max-height: 74px; }
+.screen.eq10 .eq10-sl .eq-ic { height: auto !important; max-height: 54px; aspect-ratio: 1; align-self: center; }
+.screen.eq10 .eq10-hero { min-height: 0; align-items: center; }
+.screen.eq10 .eq10-aura { position: absolute; left: 50%; top: 42%; width: 128%; aspect-ratio: 1; object-fit: contain; transform: translate(-50%, -50%); pointer-events: none; animation: eq10Spin 30s linear infinite; opacity: .95; }
+.screen.eq10 .eq10-ring { top: 42%; }
+.screen.eq10 .eq10-hero img:not(.eq10-aura) { position: absolute; left: 50%; top: 42%; transform: translate(-50%, -50%); max-height: 82%; max-width: 110%; margin: 0; }
+.screen.eq10 .eq10-pw { bottom: 0; }
+.screen.eq10 .eq10-r { min-height: 0; overflow: hidden; gap: 6px; }
+.screen.eq10 .eq10-hd, .screen.eq10 .eq10-st, .screen.eq10 .eq10-up, .screen.eq10 .eq10-acts, .screen.eq10 .eq10-lh { flex: none; }
+.screen.eq10 .eq10-best { height: 50px; font-size: 25px; }
+@keyframes eq10Spin { to { transform: translate(-50%, -50%) rotate(360deg); } }
+.screen.eq10 .eq10-aura { width: 165%; opacity: 1; filter: brightness(1.25) saturate(1.2) drop-shadow(0 0 12px rgba(255, 210, 110, .6)); }
+.screen.eq10 .eq10-ring { background: radial-gradient(circle, rgba(255, 220, 140, .35), rgba(120, 90, 200, .15) 50%, transparent 70%); }
+.screen.eq10 .eq10-hero img.eq10-aura { position: absolute; max-height: none; max-width: none; height: auto; margin: 0; filter: brightness(1.15) drop-shadow(0 0 10px rgba(255, 210, 110, .5)); }
+.screen.eq10 .eq10-hero { overflow: visible; }
