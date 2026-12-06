@@ -642,3 +642,16 @@
 .screen.eq10 .eq10-sl[style*="--rc"] .eq9-sn small { color: var(--rc) !important; font-weight: 800 !important; }
 .screen.eq10 .eq10-it { border-width: 2px; box-shadow: 0 0 6px color-mix(in srgb, var(--rc) 45%, transparent); }
 .screen.eq10 .eq10-it .eq-ic { border-radius: 6px; border: 1.5px solid var(--rc); background: radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--rc) 40%, #1a1c40), #14163a 75%); }
+/* 6/12: Trận Pháp vừa 1 màn (iPhone) — khoá chiều cao, các phần co theo */
+.screen.fm9 { display: flex; flex-direction: column; overflow: hidden; }
+.screen.fm9 .fm9-body { flex: 1 1 0; min-height: 0; grid-template-rows: minmax(0, 1fr); }
+.screen.fm9 .fm9-list, .screen.fm9 .fm9-stage, .screen.fm9 .fm9-side { min-height: 0; max-height: 100%; }
+.screen.fm9 .fm9-ls { overflow: hidden; gap: 4px; }
+.screen.fm9 .fm9-r { flex: 1 1 0; min-height: 0; padding-top: 2px; padding-bottom: 2px; }
+.screen.fm9 .fm9-r > img { height: min(52px, 90%); width: auto; aspect-ratio: 1; }
+.screen.fm9 .fm9-rt b { font-size: 14px; line-height: 1.1; } .screen.fm9 .fm9-rt small { font-size: 10.5px; line-height: 1.2; }
+.screen.fm9 .fm9-side { overflow: hidden; gap: 3px; padding-top: 2.5%; padding-bottom: 3%; }
+.screen.fm9 .fm9-big { width: auto; height: 30%; min-height: 0; flex: 0 1 auto; }
+.screen.fm9 .fm9-n { font-size: 21px; } .screen.fm9 .fm9-stars i { font-size: 18px; }
+.screen.fm9 .fm9-cmp p { min-height: 0; padding: 3px 4px; font-size: 11.5px; }
+.screen.fm9 .fm9-btns button { height: 40px; font-size: 17px; }
