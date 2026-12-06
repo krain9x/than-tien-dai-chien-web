@@ -707,3 +707,33 @@
 .ck9 .dg-card video, .ck9 .dg-card > img:first-child { width: 100%; height: 100%; object-fit: cover; display: block; }
 .ck9 .dg-card.off > img:first-child, .ck9 .dg-card.off video { filter: grayscale(.65) brightness(.75); }
 .ck9 .dg-card .dg-ci { position: absolute; left: 6px; bottom: 6px; width: 30%; aspect-ratio: 1; border-radius: 8px; border: 1.5px solid #ffd56a; object-fit: cover; box-shadow: 0 2px 6px rgba(0, 0, 0, .6); }
+/* ==================== 7/12: BÍ TỊCH UR / SSR (Kinh Các) ==================== */
+.ck-card.bt-ssr { --rc: #b05ae8; box-shadow: 0 0 10px #b05ae866, 0 4px 10px #0003; }
+.ck-card.bt-ur { --rc: #ffc23a; border-image: linear-gradient(135deg, #ffe58a, #ff8a3a, #ff5ad0, #7ac8ff, #ffe58a) 1; border-style: solid; box-shadow: 0 0 14px #ffc23a88, 0 4px 10px #0003; border-radius: 6px; }
+.ck-card.bt-ssr.red { --rc: #ff4a3a; box-shadow: 0 0 12px #ff5a3a99, 0 4px 10px #0003; }
+.ck-card.off > img { filter: grayscale(.7) brightness(.55); }
+.ck-card .bt-tag { position: absolute; left: 3px; top: 3px; z-index: 2; padding: 0 6px; border-radius: 8px; font: 900 11px/1.5 'Baloo 2', sans-serif; color: #fff; text-shadow: 0 1px 2px #000; }
+.ck-card.bt-ssr .bt-tag { background: linear-gradient(180deg, #c27aff, #6a2ab0); border: 1px solid #f0d6ff; }
+.ck-card.bt-ur .bt-tag { background: linear-gradient(90deg, #ff8a3a, #ff5ad0, #7a8aff); border: 1px solid #fff1c2; }
+.ck-card .bt-plus { position: absolute; right: 3px; top: 3px; z-index: 2; padding: 0 5px; border-radius: 6px; font: 900 11px/1.5 'Baloo 2', sans-serif; color: #fff; background: #0a1030cc; border: 1px solid #ffd56a; }
+.ck-card .bt-lock { position: absolute; left: 50%; top: 38%; transform: translate(-50%, -50%); font-size: 22px; z-index: 2; filter: drop-shadow(0 2px 3px #000); }
+.ck-card .bt-cuc { position: absolute; left: 0; right: 0; bottom: 36px; text-align: center; font: 900 10px 'Baloo 2', sans-serif; font-style: normal; color: #ff6a4a; text-shadow: 0 1px 2px #000; z-index: 2; }
+.ck-card .ck-st.red { color: #ff4a3a; }
+.ck-card video { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.ck9 .bt-rows { display: flex; flex-direction: column; gap: 6px; overflow-y: auto; min-height: 0; flex: 1; scrollbar-width: thin; }
+.ck9 .bt-h { margin: 4px 0 0; font: 900 18px 'Baloo 2', sans-serif; color: #ffd56a; text-shadow: 0 2px 2px #000; }
+.ck9 .bt-h.ssr { color: #e0b0ff; }
+.ck9 .bt-h small { font: 700 12px 'Baloo 2', sans-serif; color: #f2d9b0; margin-left: 6px; }
+.ck9 .bt-g { display: flex; flex-wrap: wrap; gap: 8px; }
+.ck9 .bt-g .ck-card { width: 112px; }
+.ck-card.bt-kv { width: 92px; aspect-ratio: 3 / 4; display: grid; place-items: center; background: radial-gradient(circle, #6a4ab0, #24164a); --rc: #8a6ad8; }
+.ck-card.bt-kv.thuong { background: radial-gradient(circle, #a06ae0, #3a1a6a); }
+.ck-card .bt-kvn { font: 900 28px 'Baloo 2', sans-serif; color: #ffe9a8; text-shadow: 0 2px 4px #000; }
+.ck-det .ck-card.big video { width: 100%; }
+.ck-card .bt-cuc { top: 24px; bottom: auto; left: 3px; right: auto; padding: 0 5px; border-radius: 6px; background: #3a0a08cc; border: 1px solid #ff6a4a; color: #ffb09a; }
+.ck-det .ck-stat span { flex: 1 1 auto; white-space: nowrap; }
+.ck-det .ck-rs span { color: #4a2a10 !important; font-weight: 700; }
+.ck-det .ck-rs span b { color: #8a1a08; }
+.ck-det .ck-stat { display: flex !important; align-items: center; gap: 8px; grid-template-columns: none !important; }
+.ck-det .ck-stat span { position: static !important; width: auto !important; }
+.ck-det .ck-stat b, .ck-det .ck-stat i { position: static !important; flex: none; }
