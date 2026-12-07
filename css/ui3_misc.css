@@ -978,3 +978,4 @@
 /* 7/12: nhãn UR chữ đen (trắng chói trên nền cầu vồng) */
 .ck-card.bt-ssr .bt-tag, .ck9 .k6-sl > .bt-tag { color: #14102a; text-shadow: none; }
 .ck9 .k6-pill.ssr, .ck9 .k6-urt { color: #14102a; text-shadow: none; }
+.ck9 .k6-sl > .bt-tag, .ck9 .k6-sl .bt-tag { background: linear-gradient(90deg, #ff3a3a, #ff9a2a, #e8d020, #3ac85a, #3a9aff, #8a4aff, #d04aff); border: 1px solid #fff; color: #14102a; text-shadow: none; }
