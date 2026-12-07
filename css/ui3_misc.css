@@ -931,3 +931,50 @@
 .ck9 .bk-ci.ur { filter: hue-rotate(270deg) saturate(1.6) brightness(1.05); }
 .ck9 .bk-car .ck-card.off > img, .ck9 .k6-qc .ck-card.off > img { filter: grayscale(.55) brightness(.6) !important; }
 .ck9 .bk-st { position: relative; } .ck9 .bk-st::before, .ck9 .bk-st::after { content: '❖'; position: absolute; top: 50%; transform: translateY(-50%); color: #e9bd5c; font-size: 12px; } .ck9 .bk-st::before { left: -14px; } .ck9 .bk-st::after { right: -14px; }
+
+/* ==================== 7/12: đổi phẩm — Bí Tịch Thần = UR (khung đuổi sáng + loé), Tuyệt Phẩm = SSR (tím) ==================== */
+@property --chs { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+.ck-card.bt-ssr { --rc: #ffc23a; border-color: #ffc23a; border-image: none; border-radius: 14px; box-shadow: 0 0 14px #ffc23a88, 0 4px 10px #0003; }
+.ck-card.bt-ur { --rc: #b05ae8; border-image: none; border-radius: 14px; box-shadow: 0 0 10px #b05ae866, 0 4px 10px #0003; }
+.ck-card.bt-ssr .bt-tag { background: linear-gradient(90deg, #ff8a3a, #ff5ad0, #7a8aff); border: 1px solid #fff1c2; }
+.ck-card.bt-ur .bt-tag { background: linear-gradient(180deg, #c27aff, #6a2ab0); border: 1px solid #f0d6ff; }
+.ck-card.bt-ssr:not(.off)::before { content: ''; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: 10px; padding: 3px;
+  background: conic-gradient(from var(--chs), transparent 0 55%, #fff6c8 72%, #ffd23a 80%, #ff5ad0 88%, #7ac8ff 95%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: bt-chase 2.4s linear infinite; }
+.ck-card.bt-ssr:not(.off)::after { content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; border-radius: 10px;
+  background: linear-gradient(115deg, transparent 38%, rgba(255, 255, 255, .55) 50%, transparent 62%); background-size: 260% 100%; background-position: 160% 0; mix-blend-mode: screen; animation: bt-glint 3.6s ease-in-out infinite; }
+@keyframes bt-chase { to { --chs: 360deg; } }
+@keyframes bt-glint { 0%, 55% { background-position: 160% 0; } 100% { background-position: -60% 0; } }
+@media (prefers-reduced-motion: reduce) { .ck-card.bt-ssr::before, .ck-card.bt-ssr::after { animation: none; } }
+.ck9 .c-ur { color: #d58aff; } .ck9 .c-ssr { color: #ffd56a; }
+.ck9 .bk-ci.ur { filter: hue-rotate(270deg) saturate(1.6) brightness(1.05); } .ck9 .bk-ci.ssr { filter: none; }
+.ck9 .k6-pill.ssr { background: linear-gradient(180deg, #ffd56a, #e3a63c); border-color: #fff1c2; color: #4a2a00; text-shadow: none; }
+.ck9 .k6-pill.ur { background: linear-gradient(180deg, #a466ff, #6a2fd0); border-color: #ffb0f0; }
+.ck9 .k6-bar.ssr u { background: linear-gradient(90deg, #ffd56a, #e3a63c); } .ck9 .k6-bar.ur u { background: linear-gradient(90deg, #c88aff, #8a4ae0); }
+
+/* ==================== 7/12 (2): UR = 7 màu cầu vồng, SSR = vàng — cả hai có viền đuổi nhau ==================== */
+.ck-card.bt-ssr { --rc: #ff8a3a; border-color: transparent; background: linear-gradient(#1a1240, #1a1240) padding-box, conic-gradient(#ff3a3a, #ff9a2a, #ffe23a, #4ae04a, #3ac8ff, #4a5aff, #c24aff, #ff3a3a) border-box; box-shadow: 0 0 14px #c24aff77, 0 4px 10px #0003; }
+.ck-card.bt-ur { --rc: #ffc23a; border-color: #ffc23a; box-shadow: 0 0 14px #ffc23a99, 0 4px 10px #0003; }
+.ck-card.bt-ssr .bt-tag { background: linear-gradient(90deg, #ff3a3a, #ff9a2a, #e8d020, #3ac85a, #3a9aff, #8a4aff, #d04aff); border: 1px solid #fff; }
+.ck-card.bt-ur .bt-tag { background: linear-gradient(180deg, #ffe27a, #e3a63c); color: #4a2a00; text-shadow: none; border: 1px solid #fff1c2; }
+.ck-card.bt-ssr:not(.off)::before { background: conic-gradient(from var(--chs), transparent 0 50%, #ff3a3a 58%, #ffe23a 66%, #4ae04a 74%, #3ac8ff 82%, #8a4aff 90%, #fff 97%, transparent 100%); }
+.ck-card.bt-ur:not(.off)::before { content: ''; position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: 10px; padding: 3px;
+  background: conic-gradient(from var(--chs), transparent 0 55%, #fff6c8 72%, #ffd23a 82%, #ff9a2a 92%, transparent 100%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; animation: bt-chase 2.4s linear infinite; }
+.ck-card.bt-ur:not(.off)::after { content: ''; position: absolute; inset: 0; z-index: 2; pointer-events: none; border-radius: 10px;
+  background: linear-gradient(115deg, transparent 38%, rgba(255, 255, 255, .5) 50%, transparent 62%); background-size: 260% 100%; background-position: 160% 0; mix-blend-mode: screen; animation: bt-glint 3.6s ease-in-out infinite; }
+/* nhãn/icon Vạn Kinh Các: class ssr = UR (7 màu), class ur = SSR (vàng) */
+.ck9 .k6-pill.ssr { background: linear-gradient(90deg, #ff3a3a, #ff9a2a, #e8d020, #3ac85a, #3a9aff, #8a4aff, #d04aff); border-color: #fff; color: #fff; text-shadow: 0 1px 2px #000; }
+.ck9 .k6-pill.ur { background: linear-gradient(180deg, #ffe27a, #e3a63c); border-color: #fff1c2; color: #4a2a00; text-shadow: none; }
+.ck9 .k6-bar.ssr u, .ck9 .bk-bar.ssr u { background: linear-gradient(90deg, #ff3a3a, #ff9a2a, #e8d020, #3ac85a, #3a9aff, #8a4aff, #d04aff); }
+.ck9 .k6-bar.ur u, .ck9 .bk-bar.ur u { background: linear-gradient(90deg, #ffe27a, #e3a63c); }
+.ck9 .k6-urt { background: linear-gradient(90deg, #ff3a3a, #ff9a2a, #e8d020, #3ac85a, #3a9aff, #8a4aff, #d04aff); border-color: #fff; text-shadow: 0 1px 2px #000; }
+.ck9 .c-ssr { background: linear-gradient(90deg, #ff5a5a, #ffc23a, #4ae08a, #3ac8ff, #c24aff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ck9 .c-ur { color: #ffd56a; }
+.ck9 .bk-ci.ur { filter: none; }
+.ck9 .bk-ci.ssr { filter: hue-rotate(-20deg) saturate(1.6); animation: bk-hue 4s linear infinite; }
+@keyframes bk-hue { to { filter: hue-rotate(340deg) saturate(1.6); } }
+.ck9 .bk-h.ur span { border-color: #ffd56a; } .ck9 .bk-h.ssr span { border-color: #ff9aff; }
+/* 7/12: nhãn UR chữ đen (trắng chói trên nền cầu vồng) */
+.ck-card.bt-ssr .bt-tag, .ck9 .k6-sl > .bt-tag { color: #14102a; text-shadow: none; }
+.ck9 .k6-pill.ssr, .ck9 .k6-urt { color: #14102a; text-shadow: none; }
