@@ -1128,3 +1128,38 @@
 .ck9 .mg-pd { width: 44%; max-width: 170px; margin-bottom: 24%; }
 .ck9 .mg-alt { mix-blend-mode: screen; z-index: 1; width: 120%; } .ck9 .mg-vx { mix-blend-mode: normal; } .ck9 .mg-c { isolation: auto; overflow: visible; }
 .ck9 .mg-alt { bottom: 5%; width: 110%; } .ck9 .mg-pd { margin-bottom: 30%; width: 42%; }
+
+/* ==================== 8/12: popup Thiên Thư theo mẫu Codex 1–4 (navy + vàng, tiêu đề đọc được) ==================== */
+.tk-res-box, .ld-pick-box, .ck-det-box { position: relative; background: linear-gradient(180deg, #232a68, #12163f) !important; border: 3px solid #e9bd5c !important; border-radius: 18px !important; box-shadow: 0 0 0 2px rgba(255, 213, 106, .35) inset, 0 10px 40px #000a, 0 0 24px rgba(233, 189, 92, .35) !important; color: #fff3d1 !important; }
+.tk-res-box::before, .ld-pick-box::before, .ck-det-box::before { content: ''; position: absolute; left: 50%; top: -30px; width: 150px; height: 40px; transform: translateX(-50%); background: url(../art/chankinh/tk7_lotus.webp) center / contain no-repeat; pointer-events: none; z-index: 3; }
+.tk-res-box h3, .ld-pick-box h3 { color: #ffd56a !important; font: 900 24px 'Baloo 2', sans-serif; text-shadow: 0 2px 3px #000, 0 0 10px rgba(255, 154, 42, .6); margin: 4px 0 10px; }
+.tk-res-box h3 small { color: #fff3d1; font-size: 14px; }
+.tk-res-box small, .tk-r small { color: #fff3d1 !important; }
+.tk-res-box .btn, .ld-pick-box .btn { border-radius: 22px; border: 2px solid #fff1c2; background: linear-gradient(180deg, #2ab87a, #137a52) !important; color: #fff !important; font: 900 18px 'Baloo 2', sans-serif; padding: 4px 34px; }
+/* Thư Bảo Khố */
+.tk-shop-l { grid-template-columns: 1fr !important; gap: 8px; min-width: min(80vw, 420px); }
+.tk-si { flex-direction: row !important; flex-wrap: wrap; align-items: center; gap: 2px 10px !important; padding: 8px 12px !important; border-radius: 12px !important; background: linear-gradient(180deg, rgba(40, 46, 110, .9), rgba(20, 22, 62, .9)) !important; border: 1.5px solid rgba(233, 189, 92, .75) !important; text-align: left; }
+.tk-si b { flex: 1 1 60%; font: 800 16px 'Baloo 2', sans-serif; color: #fff3d1; } .tk-si small { flex: 1 1 60%; opacity: .8; font-size: 12px; }
+.tk-si .btn.small { flex: none; margin-left: auto; align-self: center; padding: 3px 14px !important; font-size: 15px !important; border-radius: 14px; background: linear-gradient(180deg, #243a8a, #141c54) !important; border: 2px solid #e9bd5c !important; color: #ffd56a !important; } .tk-si .btn.small.gold { background: linear-gradient(180deg, #ffe27a, #e39a1a) !important; color: #5a2a00 !important; }
+/* Tỷ lệ */
+.rt-l { display: flex; flex-direction: column; gap: 6px; min-width: min(80vw, 440px); margin-bottom: 10px; }
+.rt-r { display: flex; align-items: center; gap: 10px; padding: 6px 12px; border-radius: 12px; background: linear-gradient(180deg, rgba(40, 46, 110, .9), rgba(20, 22, 62, .9)); border: 1.5px solid rgba(233, 189, 92, .7); text-align: left; }
+.rt-r > span:nth-child(2) { flex: 1; display: flex; flex-direction: column; } .rt-r b { font: 800 16px 'Baloo 2', sans-serif; color: #fff3d1; } .rt-r small { opacity: .8; font-size: 12px; }
+.rt-r em { font: 900 22px 'Baloo 2', sans-serif; font-style: normal; color: #ffd56a; }
+.rt-b { flex: none; min-width: 56px; padding: 2px 8px; border-radius: 14px; text-align: center; font: 900 14px 'Baloo 2', sans-serif; border: 2px solid #fff1c2; color: #14102a; }
+.rt-b.ur { background: linear-gradient(90deg, #ff3a3a, #ff9a2a, #e8d020, #3ac85a, #3a9aff, #8a4aff, #d04aff); } .rt-b.ssr { background: linear-gradient(180deg, #ffe27a, #e3a63c); } .rt-b.th { background: linear-gradient(180deg, #c27aff, #7a2ae0); color: #fff; } .rt-b.tn { background: linear-gradient(180deg, #6ac8ff, #2a7ae0); color: #fff; }
+/* Chọn Tâm Nguyện / Rương chọn */
+.tk-res-g { gap: 10px !important; max-width: min(92vw, 720px); max-height: 60vh; overflow-y: auto; padding: 8px; }
+.tk-r.pickc small { font-size: 11px; color: #ffd56a !important; }
+.tk-res .tk-r.pickc:hover .ck-card, .tk-res .tk-r.pickc:focus .ck-card { filter: drop-shadow(0 0 8px #ffd56a); transform: translateY(-3px); }
+/* Popup chi tiết thẻ */
+.ck-det-box h4 { color: #ffd56a !important; }
+.ck-stat { background: linear-gradient(180deg, rgba(48, 54, 124, .95), rgba(26, 28, 76, .95)) !important; color: #fff !important; border: 1px solid rgba(233, 189, 92, .45); }
+.ck-stat b { color: #fff3d1 !important; } .ck-stat b.up { color: #6aff9a !important; } .ck-stat i { color: #6aff9a !important; }
+.ck-eff { background: rgba(10, 12, 48, .7) !important; border: 1px solid rgba(233, 189, 92, .5); } .ck-eff p { color: #fff3d1 !important; }
+.ck-rs { color: #fff3d1 !important; } .ck-rs b { color: #ffd56a; }
+.ck-up { background: rgba(10, 12, 48, .75) !important; color: #fff3d1 !important; border: 1px solid rgba(233, 189, 92, .5); } .ck-up b.ok { color: #6aff9a !important; } .ck-up b.no { color: #ff7a6a !important; } .ck-up.max { color: #ffd56a !important; }
+.ck-up .btn.gold { background: linear-gradient(180deg, #ffe27a, #e39a1a) !important; color: #5a2a00 !important; border: 2px solid #fff1c2; border-radius: 18px; font: 900 18px 'Baloo 2', sans-serif; padding: 4px 22px; }
+.ck-det-box .ck-lv { color: #ffd56a !important; background: rgba(10, 8, 40, .8) !important; border: 1.5px solid #e9bd5c; }
+.ck-nav { color: #ffd56a !important; }
+.ck-rs span, .ck-rs span * { color: #fff3d1 !important; } .ck-rs span b { color: #ffd56a !important; }
