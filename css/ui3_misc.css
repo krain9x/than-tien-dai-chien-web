@@ -1246,3 +1246,11 @@ body.ftflow #ui > .screen { visibility: hidden !important; }
 .cr-box h3, .cr-box h4 { color: #fff !important; text-shadow: 0 2px 4px rgba(0,0,0,.7) !important; }
 @media (max-height: 520px) { .cr-box { zoom: .9; } }
 #teamBar { zoom: .8; }
+
+/* 8/12 (3): tạo nhân vật căn giữa tiêu đề + nhãn trắng + tướng nhỏ thêm 10%; công pháp: chữ dài cắt bằng … không tràn khung */
+.cr-box h3 { display: block !important; width: max-content !important; margin: 0 auto 6px !important; }
+.cr-name label { color: #fff !important; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
+@media (max-height: 520px) { .cr-h img { height: 52px !important; } .cr-box { padding-bottom: 12px !important; } .cr-box > .btn { margin-bottom: 4px !important; } }
+.cp-card { overflow: hidden !important; }
+.cp-card small { display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 5; line-clamp: 5; overflow: hidden !important; text-overflow: ellipsis; overflow-wrap: anywhere; }
+.cp-card b { overflow-wrap: anywhere; }
