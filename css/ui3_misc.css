@@ -1187,3 +1187,21 @@
 .tkc-g { width: min(66vw, 620px); top: 8%; gap: 8px 10px; } .tkc-g.one { width: min(28vw, 220px); top: 10%; }
 .tkc-c .ck-card.sm { font-size: 11px; } .tkc-c small { font-size: 11px; } .tkc-tap { bottom: 3%; } .tkc-mile { bottom: 9%; }
 .tkc-c .bt-kv { aspect-ratio: 3 / 4; }
+
+/* ==================== 8/12 (v2): cảnh Thỉnh Thư mượt kiểu Chiêu Mộ ==================== */
+.tkc { perspective: 1400px; }
+.tkc-cam { position: absolute; inset: 0; transform: scale(1); transform-origin: 50% 60%; transition: transform 4.9s linear; will-change: transform; } .tkc-cam.push { transform: scale(1.1); }
+.tkc-cam .tkc-v { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.tkc-v.punch { animation: tkcPunch .45s ease-out; } @keyframes tkcPunch { 0% { transform: scale(1); } 30% { transform: scale(1.16); } 100% { transform: scale(1); } }
+.tkc-dim { position: absolute; inset: 0; background: rgba(6, 8, 30, 0); transition: background 1s; pointer-events: none; z-index: 1; } .tkc.cards .tkc-dim { background: rgba(6, 8, 30, .5); }
+.tkc.cards::after { display: none; }
+.tkc-c { transition: none; opacity: 0; transform: scale(.4); } .tkc-c.on { opacity: 1; transform: none; animation: tkcPop .38s cubic-bezier(.2, 1.6, .4, 1) backwards; } .tkc-c.on.nt { animation: none; }
+@keyframes tkcPop { 0% { opacity: 0; transform: scale(.3) translateY(24px); } 100% { opacity: 1; transform: none; } }
+.tkc-c.rr-ur.on, .tkc-c.rr-ssr.on { animation: none; filter: drop-shadow(0 0 12px #ffd56a); transform: scale(1.06); z-index: 2; }
+.tkc-g.one .tkc-c.on { transform: none; }
+.tkc-sp { position: absolute; left: 50%; top: 46%; width: min(30vw, 240px); z-index: 7; opacity: 0; transform: translate(-50%, -50%); pointer-events: none; display: flex; flex-direction: column; align-items: center; gap: 2px; will-change: transform; }
+.tkc-sp.in { opacity: 1; animation: tkcFlip .6s cubic-bezier(.2, 1.15, .3, 1) backwards; filter: drop-shadow(0 0 22px #ffd56a); } .tkc-sp.rr-ur.in { filter: drop-shadow(0 0 28px #ff9aff) drop-shadow(0 0 40px #7ac8ff); }
+@keyframes tkcFlip { 0% { transform: translate(-50%, -50%) perspective(900px) rotateY(95deg) scale(.45); opacity: 0; filter: brightness(5); } 55% { opacity: 1; filter: brightness(2.2); } 100% { transform: translate(-50%, -50%) perspective(900px) rotateY(0) scale(1); } }
+.tkc-sp .ck-card { width: 100%; max-width: none; } .tkc-sp small { font: 800 13px 'Baloo 2', sans-serif; color: #fff3d1; text-shadow: 0 1px 3px #000; }
+.bt-kv { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; } .bt-kv img { width: 52%; height: auto; object-fit: contain; margin-bottom: 6px; filter: drop-shadow(0 0 8px #ffd56a); } .bt-kv img.rb { filter: hue-rotate(270deg) saturate(1.6) drop-shadow(0 0 8px #d58aff); }
+.tkc-c .bt-kv .bt-kvn { position: absolute; right: 6px; top: 6px; font-size: 16px; }
