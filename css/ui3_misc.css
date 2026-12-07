@@ -1214,3 +1214,15 @@
 .ck-det-box { max-width: calc(100vw - var(--sal, 0px) - var(--sar, 0px) - var(--sa-l, 0px) - var(--sa-r, 0px) - 16px); }
 .tk-res-box, .ld-pick-box { max-height: calc(100vh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 24px); overflow-y: auto; }
 .tkc-g { margin-left: calc((var(--sal, 0px) - var(--sar, 0px)) / 2); }
+
+/* ==================== 8/12: màn tải — Ngộ Không cưỡi Cân Đẩu Vân + bảng tải cập nhật ==================== */
+.ld-run { width: 140px !important; margin-left: -70px !important; bottom: 12px !important; z-index: 3; animation: ldFly .55s ease-in-out infinite alternate !important; filter: drop-shadow(0 6px 6px rgba(0,0,0,.45)) !important; }
+@keyframes ldFly { from { transform: translateY(2px) rotate(-1.5deg); } to { transform: translateY(-7px) rotate(1.5deg); } }
+.ld-bar { overflow: visible; }
+.ld-puff { position: absolute; z-index: 2; width: 26px; height: 20px; margin-left: -34px; border-radius: 50%; pointer-events: none; opacity: 0;
+  background: radial-gradient(ellipse at 40% 35%, #fff 0 38%, #fff4cf 62%, rgba(255,236,170,0) 74%); filter: drop-shadow(0 0 4px rgba(255,214,110,.8));
+  animation: ldPuff .95s ease-out forwards; }
+@keyframes ldPuff { 0% { opacity: .95; transform: translate(0, 0) scale(calc(var(--s, 1) * .5)); } 100% { opacity: 0; transform: translate(-46px, -6px) scale(calc(var(--s, 1) * 1.5)); } }
+.ld-upd { margin: 0 auto 12px; width: min(86%, 440px); padding: 8px 14px; border-radius: 12px; background: rgba(20, 10, 34, .78); border: 1.5px solid #e9bd5c; box-shadow: 0 4px 14px rgba(0,0,0,.5); font-family: 'Baloo 2', sans-serif; color: #fff3d1; text-align: center; line-height: 1.35; }
+.ld-upd[hidden] { display: none; }
+.ld-upd b { display: block; color: #ffd56a; font-size: 15px; } .ld-upd span { display: block; font-size: 13px; opacity: .95; } .ld-upd em { font-style: normal; color: #7be8ff; font-weight: 800; }
