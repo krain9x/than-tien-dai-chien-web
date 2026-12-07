@@ -1240,3 +1240,9 @@ body.ftflow #ui > .screen { visibility: hidden !important; }
   .cr-heroes { gap: 6px !important; } .cr-h { padding: 4px !important; border-width: 2px !important; } .cr-h img { height: 58px !important; } .cr-h b { font-size: 12px !important; } .cr-h small { font-size: 9px !important; line-height: 1.1 !important; }
   .cr-box > .btn { margin-top: 5px !important; padding: 3px 18px !important; font-size: 14px !important; }
 }
+
+/* 8/12 (2): form tạo nhân vật nhỏ thêm 10%, căn giữa, tiêu đề chữ trắng; thẻ tướng trong trận nhỏ 20% */
+.cr-box { text-align: center; } .cr-row { justify-content: center !important; } .cr-name { text-align: center !important; } .cr-name > div { justify-content: center; }
+.cr-box h3, .cr-box h4 { color: #fff !important; text-shadow: 0 2px 4px rgba(0,0,0,.7) !important; }
+@media (max-height: 520px) { .cr-box { zoom: .9; } }
+#teamBar { zoom: .8; }
