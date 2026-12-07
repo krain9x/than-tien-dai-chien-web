@@ -1163,3 +1163,4 @@
 .ck-det-box .ck-lv { color: #ffd56a !important; background: rgba(10, 8, 40, .8) !important; border: 1.5px solid #e9bd5c; }
 .ck-nav { color: #ffd56a !important; }
 .ck-rs span, .ck-rs span * { color: #fff3d1 !important; } .ck-rs span b { color: #ffd56a !important; }
+.ck-det .ck-rs span { color: #fff3d1 !important; } .ck-det .ck-rs span b { color: #ffd56a !important; }
