@@ -1164,3 +1164,26 @@
 .ck-nav { color: #ffd56a !important; }
 .ck-rs span, .ck-rs span * { color: #fff3d1 !important; } .ck-rs span b { color: #ffd56a !important; }
 .ck-det .ck-rs span { color: #fff3d1 !important; } .ck-det .ck-rs span b { color: #ffd56a !important; }
+
+/* ==================== 8/12: cảnh Thỉnh Thư (.tkc) ==================== */
+.tkc { position: fixed; inset: 0; z-index: 9000; background: #000; overflow: hidden; cursor: pointer; user-select: none; }
+.tkc-v { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.tkc-fl { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; transition: opacity .12s; } .tkc-fl.on { opacity: .75; }
+.tkc.shake { animation: tkcShake .36s linear; } @keyframes tkcShake { 0%, 100% { transform: none; } 20% { transform: translate(5px, -3px); } 40% { transform: translate(-5px, 3px); } 60% { transform: translate(3px, 4px); } 80% { transform: translate(-3px, -2px); } }
+.tkc::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, .55)); pointer-events: none; z-index: 1; }
+.tkc.cards::after { content: ''; position: absolute; inset: 0; background: rgba(6, 8, 30, .35); pointer-events: none; z-index: 1; }
+.tkc-g { position: absolute; left: 50%; top: 9%; transform: translateX(-50%); width: min(88vw, 900px); display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px 14px; z-index: 3; align-items: start; }
+.tkc-g.one { grid-template-columns: 1fr; width: min(34vw, 250px); top: 12%; }
+.tkc-c { display: flex; flex-direction: column; align-items: center; gap: 2px; opacity: 0; transform: scale(.55); transition: opacity .25s, transform .4s cubic-bezier(.2, 1.5, .4, 1); }
+.tkc-c.on { opacity: 1; transform: none; } .tkc-c .ck-card { width: 100%; max-width: none; } .tkc-c small { font: 800 12px 'Baloo 2', sans-serif; color: #fff3d1; text-shadow: 0 1px 3px #000; }
+.tkc-c.rr-ur.on, .tkc-c.rr-ssr.on { animation: tkcGlow 1.4s ease-out; filter: drop-shadow(0 0 14px #ffd56a); } @keyframes tkcGlow { 0% { filter: brightness(3) drop-shadow(0 0 40px #fff); } 100% { filter: brightness(1) drop-shadow(0 0 14px #ffd56a); } }
+.tkc-g.one .tkc-c.on { transform: scale(1.1); } .tkc-g:not(.one) .tkc-c.rr-ur.on, .tkc-g:not(.one) .tkc-c.rr-ssr.on { transform: scale(1.12); z-index: 2; }
+.tkc-l { position: absolute; z-index: 4; font: 900 22px 'Baloo 2', sans-serif; font-style: normal; color: #ffd56a; text-shadow: 0 0 10px #ff9a2a, 0 0 18px #fff3d1; pointer-events: none; opacity: 1; transform: translate(0, 0); will-change: transform, opacity; }
+.tkc.t-ur .tkc-l { background: linear-gradient(90deg, #ff5a5a, #ffc23a, #4ae08a, #3ac8ff, #c24aff); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; filter: drop-shadow(0 0 8px #fff); }
+.tkc.t-thuong .tkc-l { color: #e0b0ff; text-shadow: 0 0 10px #a050ff; } .tkc.t-tinh .tkc-l { color: #c8f4ff; text-shadow: 0 0 10px #4ac8ff; }
+.tkc-tap { position: absolute; left: 0; right: 0; bottom: 6%; text-align: center; font: 800 18px 'Baloo 2', sans-serif; color: #fff3d1; text-shadow: 0 2px 4px #000; opacity: 0; transition: opacity .4s; z-index: 5; } .tkc.done .tkc-tap { opacity: 1; animation: tkcPulse 1.4s infinite; } @keyframes tkcPulse { 50% { opacity: .45; } }
+.tkc-mile { position: absolute; left: 50%; bottom: 14%; transform: translateX(-50%); margin: 0; padding: 4px 16px; border-radius: 14px; background: rgba(10, 8, 40, .8); border: 1px solid #e9bd5c; font: 800 14px 'Baloo 2', sans-serif; color: #ffd56a; z-index: 5; white-space: nowrap; }
+.tkc-skip { position: absolute; top: 12px; right: 14px; z-index: 6; padding: 3px 16px; border-radius: 16px; border: 1.5px solid rgba(233, 189, 92, .8); background: rgba(10, 8, 40, .7); color: #fff3d1; font: 800 14px 'Baloo 2', sans-serif; cursor: pointer; }
+.tkc-g { width: min(66vw, 620px); top: 8%; gap: 8px 10px; } .tkc-g.one { width: min(28vw, 220px); top: 10%; }
+.tkc-c .ck-card.sm { font-size: 11px; } .tkc-c small { font-size: 11px; } .tkc-tap { bottom: 3%; } .tkc-mile { bottom: 9%; }
+.tkc-c .bt-kv { aspect-ratio: 3 / 4; }
