@@ -737,3 +737,197 @@
 .ck-det .ck-stat { display: flex !important; align-items: center; gap: 8px; grid-template-columns: none !important; }
 .ck-det .ck-stat span { position: static !important; width: auto !important; }
 .ck-det .ck-stat b, .ck-det .ck-stat i { position: static !important; flex: none; }
+
+/* ==================== 7/12: CHÂN KINH mẫu Codex 1 (2 băng chuyền + Bộ sưu tập) — .bk-* ==================== */
+.ck9 .bk-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 20%; gap: 10px; height: 100%; min-height: 0; }
+.ck9 .bk-main { min-width: 0; display: flex; flex-direction: column; gap: 4px; min-height: 0; }
+.ck9 .bk-h { display: flex; align-items: center; gap: 8px; margin: 4px 0 0; }
+.ck9 .bk-h img { width: 34px; height: 34px; object-fit: contain; }
+.ck9 .bk-h b { font: 900 20px 'Baloo 2', sans-serif; color: #ffd56a; text-shadow: 0 2px 2px #000; }
+.ck9 .bk-h span { font: 800 14px/1.7 'Baloo 2', sans-serif; color: #fff; padding: 0 14px; border-radius: 14px; background: #1a1240; border: 1.5px solid rgba(233, 189, 92, .7); }
+.ck9 .bk-h.ssr span { border-color: #c27aff; }
+.ck9 .bk-h i { flex: 1; height: 1px; background: linear-gradient(90deg, #e9bd5c, transparent); }
+.ck9 .bk-car { display: flex; align-items: center; gap: 6px; }
+.ck9 .bk-cards { flex: 1; display: flex; justify-content: center; gap: 1.6%; min-width: 0; }
+.ck9 .bk-car.ur .ck-card { width: 18%; max-width: 150px; }
+.ck9 .bk-car.ssr .ck-card { width: 13.2%; max-width: 116px; }
+.ck9 .bk-car .ck-card > img { aspect-ratio: 3 / 4; width: 100%; height: auto; object-fit: cover; }
+.ck9 .bk-ar { flex: none; width: 30px; height: 56px; border: 0; background: none; cursor: pointer; font: 900 40px/1 'Baloo 2', sans-serif; color: #ffd56a; text-shadow: 0 2px 3px #000; }
+.ck9 .bk-ar:disabled { opacity: .3; cursor: default; }
+.ck9 .bk-dots { display: flex; align-items: center; justify-content: center; gap: 6px; }
+.ck9 .bk-dots i { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid #e9bd5c; background: #1a1240; }
+.ck9 .bk-dots i.on { background: #ffd56a; }
+.ck9 .bk-dots span { margin-left: 12px; font: 700 13px 'Baloo 2', sans-serif; color: #fff3d1; }
+.ck9 .bk-side { display: flex; flex-direction: column; align-items: stretch; gap: 14px; padding: 14px 12px; border-radius: 16px; border: 2px solid #c9a24e; background: linear-gradient(180deg, rgba(28, 24, 70, .95), rgba(16, 14, 44, .95)); }
+.ck9 .bk-st { align-self: center; padding: 2px 22px; border-radius: 16px; border: 1.5px solid #e9bd5c; font: 900 18px 'Baloo 2', sans-serif; color: #ffd56a; background: #120e34; }
+.ck9 .bk-cs { display: flex; align-items: center; gap: 8px; }
+.ck9 .bk-ci { width: 40px; height: 40px; flex: none; object-fit: contain; }
+.ck9 .bk-ci.ur { filter: hue-rotate(250deg) saturate(1.4); }
+.ck9 .bk-cs > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.ck9 .bk-cs span { display: flex; justify-content: space-between; font: 800 15px 'Baloo 2', sans-serif; color: #fff; }
+.ck9 .bk-cs em { font-style: normal; color: #fff3d1; }
+.ck9 .bk-bar { display: block; height: 10px; border-radius: 6px; background: #0a0828; border: 1px solid rgba(233, 189, 92, .6); overflow: hidden; }
+.ck9 .bk-bar u { display: block; height: 100%; text-decoration: none; background: linear-gradient(90deg, #ff6ad0, #c27aff); }
+.ck9 .bk-bar.ssr u { background: linear-gradient(90deg, #ffd56a, #e3a63c); }
+.ck9 .bk-dv { height: 1px; background: linear-gradient(90deg, transparent, #e9bd5c, transparent); }
+.ck9 .bk-kv { display: flex; flex-direction: column; align-items: center; padding: 8px; border-radius: 12px; border: 1.5px solid #e9bd5c; background: #120e34; }
+.ck9 .bk-kv small { font: 800 15px 'Baloo 2', sans-serif; color: #fff3d1; }
+.ck9 .bk-kv b { font: 900 17px 'Baloo 2', sans-serif; color: #ffd56a; }
+.ck9 .bk-main .ck-filter { margin-bottom: 0; }
+.ck9 .bk-car .ck-card .ck-st { font-size: 12px; } .ck9 .bk-car.ur .ck-card b { font-size: 13px; }
+.ck9 .bk-car .ck-card { aspect-ratio: 3 / 4; height: auto; }
+.ck9 .bk-car .ck-card > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; }
+.ck9 .bk-car.ssr .ck-card b { font-size: 11px; bottom: 16px; line-height: 1.05; }
+.ck9 .bk-car.ssr .ck-card .bt-cuc { top: 22px; font-size: 9px; }
+.ck9 .bk-car.ssr .ck-card .ck-st { font-size: 10px; }
+
+/* ==================== 7/12: KINH CÁC mẫu Codex (Thỉnh Kinh 1 · Quy Tông 1 · Linh Đài 1 · Đồ Giám 5) — .k6-* ==================== */
+.ck9 .ck-panel { background: linear-gradient(180deg, rgba(26, 30, 72, .96), rgba(18, 20, 52, .96)) !important; border-color: #c9a24e; }
+.ck9 .k6-bk { width: 30px; height: 30px; object-fit: contain; flex: none; }
+.ck9 .k6-ln { flex: 1; height: 1px; background: linear-gradient(90deg, rgba(233, 189, 92, .8), transparent); }
+.ck9 .k6-info h3, .ck9 .k6-box h4 { display: flex; align-items: center; gap: 6px; margin: 0; }
+.ck9 .k6-box h4 b { font: 900 17px 'Baloo 2', sans-serif; color: #ffd56a; text-shadow: 0 2px 2px #000; white-space: nowrap; }
+/* Thỉnh Kinh */
+.ck9 .k6-tk { display: flex; flex-direction: column; gap: 10px; height: 100%; min-height: 0; }
+.ck9 .k6-top { flex: 1; min-height: 0; display: grid; grid-template-columns: 56% 1fr; border-radius: 14px; border: 2px solid #c9a24e; overflow: hidden; background: #161a46; }
+.ck9 .k6-ban { min-height: 0; overflow: hidden; }
+.ck9 .k6-ban img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ck9 .k6-info { display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 10px 16px; min-width: 0; }
+.ck9 .k6-info h3 b { font: 900 30px 'Baloo 2', sans-serif; color: #ffd56a; text-shadow: 0 2px 3px #000; }
+.ck9 .k6-info h3 .k6-bk { width: 40px; height: 40px; }
+.ck9 .k6-info p { margin: 0; font: 800 14px/1.45 'Baloo 2', sans-serif; color: #f2f2ff; }
+.ck9 .c-ur { color: #ffd56a; } .ck9 .c-ssr { color: #d58aff; }
+.ck9 .k6-pity { display: flex; align-items: center; gap: 10px; }
+.ck9 .k6-pill { flex: none; font: 900 14px/1.6 'Baloo 2', sans-serif; color: #fff; padding: 0 9px; border-radius: 12px; border: 2px solid #ffd56a; background: linear-gradient(180deg, #8a4ae0, #5a28b0); }
+.ck9 .k6-pill.ur { background: linear-gradient(180deg, #a466ff, #6a2fd0); border-color: #ffb0f0; }
+.ck9 .k6-pity > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.ck9 .k6-pity span { display: flex; justify-content: space-between; font: 800 14px 'Baloo 2', sans-serif; color: #fff; }
+.ck9 .k6-pity em { font-style: normal; color: #ffd56a; }
+.ck9 .k6-bar { display: block; height: 11px; border-radius: 7px; background: #0b0d2c; border: 1.5px solid rgba(233, 189, 92, .7); overflow: hidden; }
+.ck9 .k6-bar u { display: block; height: 100%; text-decoration: none; background: linear-gradient(90deg, #ffe27a, #e3a63c); }
+.ck9 .k6-bar.ssr u { background: linear-gradient(90deg, #c88aff, #8a4ae0); }
+.ck9 .k6-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 4px; }
+.ck9 .k6-gb { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; padding: 6px 8px; border-radius: 10px; cursor: pointer; border: 2px solid #fff1c2; background: linear-gradient(180deg, #ffe89a, #f2c14e 55%, #d99a2a); box-shadow: 0 3px 0 #9a6414, 0 4px 10px rgba(0, 0, 0, .45); color: #4a2606; }
+.ck9 .k6-gb b { font: 900 21px/1.15 'Baloo 2', sans-serif; } .ck9 .k6-gb small { font: 800 13px 'Baloo 2', sans-serif; display: flex; align-items: center; gap: 3px; }
+.ck9 .k6-gb.sm { padding: 6px 26px; align-self: center; } .ck9 .k6-gb.sm b { font-size: 18px; }
+.ck9 .k6-row3 { flex: none; display: grid; grid-template-columns: 1fr 1.45fr 1fr; gap: 10px; }
+.ck9 .k6-box { display: flex; flex-direction: column; gap: 6px; padding: 8px 12px; border-radius: 14px; border: 2px solid #c9a24e; background: rgba(20, 22, 58, .95); min-width: 0; }
+.ck9 .k6-sub { margin: 0; font: 800 13px 'Baloo 2', sans-serif; color: #fff; }
+.ck9 .k6-wish { display: flex; align-items: center; gap: 12px; }
+.ck9 .k6-wc { position: relative; flex: none; width: 62px; aspect-ratio: 3 / 4; border-radius: 8px; overflow: hidden; border: 2px solid transparent; background: linear-gradient(#1a1240, #1a1240) padding-box, linear-gradient(135deg, #ff6ad0, #ffd56a, #6ad0ff) border-box; }
+.ck9 .k6-wc img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ck9 .k6-wc.empty { display: grid; place-items: center; } .ck9 .k6-wc.empty b { font: 900 30px 'Baloo 2', sans-serif; color: #ffd56a; }
+.ck9 .k6-urt { position: absolute; left: 2px; top: 2px; font: 900 10px/1.4 'Baloo 2', sans-serif; font-style: normal; color: #fff; padding: 0 5px; border-radius: 7px; background: linear-gradient(180deg, #a466ff, #6a2fd0); border: 1px solid #ffd56a; }
+.ck9 .k6-wc em { position: absolute; left: 0; right: 0; bottom: 1px; text-align: center; font: 900 9px 'Baloo 2', sans-serif; font-style: normal; color: #ffd56a; text-shadow: 0 1px 2px #000; }
+.ck9 .k6-bb { flex: 1; min-width: 0; padding: 6px 10px; border-radius: 8px; cursor: pointer; font: 800 14px 'Baloo 2', sans-serif; color: #fff; border: 2px solid #6a8ad8; background: linear-gradient(180deg, #2a3a80, #1a2458); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ck9 .k6-trk { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); padding-top: 2px; }
+.ck9 .k6-tl { position: absolute; left: 12.5%; right: 12.5%; top: 31px; height: 4px; border-radius: 3px; background: #5a5a78; }
+.ck9 .k6-tl u { display: block; height: 100%; text-decoration: none; border-radius: 3px; background: #ffd56a; }
+.ck9 .k6-m { position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.ck9 .k6-m > span { font: 900 14px 'Baloo 2', sans-serif; color: #fff; }
+.ck9 .k6-m.on > span { color: #ffd56a; }
+.ck9 .k6-dot { width: 14px; height: 14px; border-radius: 50%; border: 2.5px solid #b8b8cc; background: #20224a; z-index: 1; }
+.ck9 .k6-m.on .k6-dot { background: #ffd56a; border-color: #fff1c2; box-shadow: 0 0 8px #ffd56a; }
+.ck9 .k6-m img { width: 46px; height: 40px; object-fit: contain; }
+.ck9 .k6-m img.lk { filter: grayscale(1) brightness(.85); }
+.ck9 .k6-lock { position: absolute; top: 46px; font-style: normal; font-size: 15px; }
+.ck9 .k6-m small { font: 800 10.5px/1.5 'Baloo 2', sans-serif; color: #fff; padding: 0 6px; border-radius: 8px; border: 1.5px solid #c27aff; background: #2a1458; white-space: nowrap; }
+.ck9 .k6-m small.ur { border-color: #ffd56a; background: #3a2a10; }
+.ck9 .k6-chb { align-self: center; padding: 2px 14px; border-radius: 10px; cursor: pointer; font: 800 12px 'Baloo 2', sans-serif; color: #4a2606; border: 1.5px solid #fff1c2; background: linear-gradient(180deg, #ffe89a, #e3a63c); }
+.ck9 .k6-pa { margin: 6px 0; text-align: center; font: 800 16px 'Baloo 2', sans-serif; color: #fff; } .ck9 .k6-pa b { color: #ffd56a; margin: 0 4px; }
+/* Vạn Pháp Quy Tông */
+.ck9 .k6-qt { display: flex; flex-direction: column; gap: 7px; height: 100%; min-height: 0; overflow-y: auto; }
+.ck9 .k6-qr { flex: 1 0 auto; display: grid; grid-template-columns: 22% minmax(0, 1fr) 29%; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 14px; border: 2px solid #c9a24e; background: rgba(22, 24, 62, .95); }
+.ck9 .k6-ql { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.ck9 .k6-ql img { width: 54px; height: 54px; object-fit: contain; flex: none; }
+.ck9 .k6-ql span { display: flex; flex-direction: column; align-items: center; flex: 1; min-width: 0; }
+.ck9 .k6-ql b { font: 900 19px/1.05 'Baloo 2', sans-serif; color: #ffd56a; text-shadow: 0 2px 2px #000; text-align: center; }
+.ck9 .k6-orn { width: 70%; height: 8px; margin-top: 4px; background: radial-gradient(circle, #ffd56a 2px, transparent 3px) center / 8px 8px no-repeat, linear-gradient(90deg, transparent, #e9bd5c, transparent) center / 100% 1.5px no-repeat; }
+.ck9 .k6-qc { display: flex; justify-content: center; gap: 2%; padding-right: 10px; border-right: 1.5px solid rgba(233, 189, 92, .45); }
+.ck9 .k6-qc .ck-card { width: 17%; max-width: 74px; aspect-ratio: 1 / 1.1; height: auto; }
+.ck9 .k6-qc .ck-card > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ck9 .k6-qc .ck-card b { font-size: 9px; bottom: 11px; line-height: 1.05; }
+.ck9 .k6-qc .ck-card .ck-st { font-size: 8px; } .ck9 .k6-qc .ck-card .bt-cuc { top: 16px; font-size: 7.5px; padding: 0 3px; }
+.ck9 .k6-qc .ck-card .bt-tag { font-size: 8px; }
+.ck9 .k6-qm { display: flex; flex-direction: column; gap: 3px; }
+.ck9 .k6-qm span { display: flex; align-items: center; gap: 6px; font: 700 13px 'Baloo 2', sans-serif; color: #e8e8ff; white-space: nowrap; }
+.ck9 .k6-qm span b { color: #e8e8ff; } .ck9 .k6-qm span.on b { color: #ffd56a; }
+.ck9 .k6-qm i { flex: none; width: 11px; height: 11px; transform: rotate(45deg); border: 2px solid #8aa0e0; background: transparent; }
+.ck9 .k6-qm span.on i { border-color: #fff1c2; background: linear-gradient(135deg, #fff1a0, #e3a63c); box-shadow: 0 0 6px #ffd56a; }
+/* Linh Đài */
+.ck9 .k6-ld { display: grid; grid-template-columns: minmax(0, 1fr) 20%; gap: 10px; height: 100%; min-height: 0; }
+.ck9 .k6-alt { position: relative; min-height: 0; border-radius: 14px; border: 2px solid #c9a24e; background: radial-gradient(ellipse at 50% 62%, rgba(255, 200, 90, .18), transparent 55%), #161a46; overflow: hidden; }
+.ck9 .k6-fig { position: absolute; left: 50%; bottom: 9%; transform: translateX(-50%); height: 72%; object-fit: contain; }
+.ck9 .k6-arc { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ck9 .k6-sl { position: absolute; transform: translateX(-50%); width: 10%; aspect-ratio: 3 / 3.3; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 0; border-radius: 10px; cursor: pointer; border: 2.5px solid #c27aff; background: linear-gradient(180deg, #2a2060, #1a1444); box-shadow: 0 0 12px rgba(194, 122, 255, .45); }
+.ck9 .k6-sl .bt-tag { position: absolute; left: 4px; top: 4px; }
+.ck9 .k6-sl small { font: 800 12px 'Baloo 2', sans-serif; color: #fff; position: absolute; bottom: 5px; left: 0; right: 0; text-align: center; }
+.ck9 .k6-sl.lock { cursor: default; background: linear-gradient(180deg, #3a2a6a, #241850); }
+.ck9 .k6-lk { font-size: 22px; } .ck9 .k6-plus { font: 900 40px/1 'Baloo 2', sans-serif; color: #ffe8a8; margin-bottom: 10px; }
+.ck9 .k6-sl.on { padding: 0; border: 0; background: none; box-shadow: none; } .ck9 .k6-sl.on .ck-card { width: 100%; height: 100%; }
+.ck9 .k6-hint { position: absolute; left: 0; right: 0; bottom: 4px; margin: 0; text-align: center; font: 800 15px 'Baloo 2', sans-serif; color: #fff; text-shadow: 0 2px 3px #000; }
+.ck9 .k6-eff { display: flex; flex-direction: column; align-items: stretch; gap: 10px; padding: 14px 10px; border-radius: 16px; border: 2px solid #c9a24e; background: linear-gradient(180deg, rgba(28, 24, 70, .95), rgba(16, 14, 44, .95)); min-height: 0; overflow-y: auto; }
+.ck9 .k6-eff .bk-st { display: flex; align-items: center; gap: 4px; font-size: 14px; padding: 2px 10px; white-space: nowrap; }
+.ck9 .k6-eff .bk-st img { width: 22px; height: 22px; }
+.ck9 .k6-none { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; }
+.ck9 .k6-none img { width: 64%; filter: grayscale(1) brightness(1.3) opacity(.7); } .ck9 .k6-none b { font: 800 14px 'Baloo 2', sans-serif; color: #fff; }
+.ck9 .k6-ef { display: flex; align-items: center; gap: 6px; } .ck9 .k6-ef img { width: 34px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 5px; border: 1.5px solid #c27aff; }
+.ck9 .k6-ef span { display: flex; flex-direction: column; min-width: 0; } .ck9 .k6-ef b { font: 800 12px/1.1 'Baloo 2', sans-serif; color: #ffd56a; } .ck9 .k6-ef small { font: 600 10.5px/1.2 'Baloo 2', sans-serif; color: #dcdcff; }
+.ck9 .k6-eff .bk-dv { margin-top: auto; }
+/* Đồ Giám (mẫu 5) */
+.ck9 .dg-top button { padding: 4px 18px; border: 2px solid #d9b66a; background: #1a1d4a; color: #fff3d1; }
+.ck9 .dg-top button.on { background: linear-gradient(180deg, #5ab0ff, #2a78d8); color: #fff; border-color: #9ad0ff; box-shadow: 0 0 10px rgba(90, 176, 255, .5); }
+.ck9 .dg-cnt { font: 800 16px 'Baloo 2', sans-serif; color: #ffd56a; } .ck9 .dg-cnt b { font-size: 18px; }
+.ck9 .dg-tree { background: rgba(24, 26, 64, .9); border-color: rgba(201, 162, 78, .6); gap: 5px; padding: 8px 10px; }
+.ck9 .dg-hd span { display: flex; align-items: center; justify-content: center; gap: 6px; font: 900 14px/1.7 'Baloo 2', sans-serif; color: #ffd56a; border: 1.5px solid #c9a24e; clip-path: polygon(6% 0, 94% 0, 100% 50%, 94% 100%, 6% 100%, 0 50%); background: linear-gradient(180deg, #3a2a10, #22180a); }
+.ck9 .dg-hd span img { width: 22px; height: 22px; object-fit: contain; }
+.ck9 .dg-base .dg-n { flex: 0 0 38%; border-color: #ffd56a; background: linear-gradient(180deg, #5a3210, #3a1e08); } .ck9 .dg-base small { font: 700 14px 'Baloo 2', sans-serif; color: #ffd56a; }
+.ck9 .dg-n { border: 1.5px solid rgba(201, 162, 78, .7); background: linear-gradient(180deg, #4a2a12, #2e1808); }
+.ck9 .dg-n.off { filter: none; background: linear-gradient(180deg, #2a2c44, #1c1e34); border-color: rgba(160, 160, 190, .45); }
+.ck9 .dg-n.off .dg-ic img { filter: grayscale(1) brightness(.8); }
+.ck9 .dg-ic { border-radius: 50%; } .ck9 .dg-ic i { border-radius: 3px; background: rgba(150, 30, 20, .95); }
+.ck9 .dg-n b { font-size: 13px; }
+.ck9 .dg-ar { color: #ffd56a; font-size: 18px; }
+.ck9 .dg-pk .dg-n { background: linear-gradient(180deg, #2a2c44, #1c1e34); border-color: rgba(160, 160, 190, .5); } .ck9 .dg-pk .dg-n.on { background: linear-gradient(180deg, #4a2a12, #2e1808); border-color: #ffd56a; }
+.ck9 .dg-pl { color: #ffd56a; font-size: 18px; }
+.ck9 .dg-det { background: linear-gradient(180deg, #3a1e0c, #24120a) !important; border: 2px solid #c9a24e !important; }
+.ck9 .dg-det h4 { color: #ff9a3a; font-size: 15px; }
+.ck9 .k6-ban img { object-position: 22% 50%; }
+.ck9 .k6-info { gap: 5px; padding: 8px 14px; justify-content: space-evenly; }
+.ck9 .k6-info h3 b { font-size: 27px; line-height: 1.1; } .ck9 .k6-info p { font-size: 13px; line-height: 1.35; }
+.ck9 .k6-gb { padding: 3px 8px; } .ck9 .k6-gb b { font-size: 19px; }
+.ck9 .k6-tk { gap: 8px; } .ck9 .k6-box { gap: 3px; padding: 5px 12px 7px; }
+.ck9 .k6-wc { width: 46px; } .ck9 .k6-m img { height: 32px; } .ck9 .k6-lock { top: 40px; }
+.ck9 .k6-top { flex: 1 1 62%; }
+.ck9 .k6-qt { overflow: hidden; gap: 6px; }
+.ck9 .k6-qr { flex: 1 1 0; min-height: 0; padding: 4px 12px; }
+.ck9 .k6-qc { height: 100%; align-items: stretch; gap: 1.6%; }
+.ck9 .k6-qc .ck-card { height: 100%; width: auto; max-width: none; aspect-ratio: .88; }
+.ck9 .k6-qc .ck-card .bt-lock { top: 30%; bottom: auto; transform: translate(-50%, 0); font-size: 15px; }
+.ck9 .k6-qc .ck-card b { font-size: 9.5px; bottom: 10px; }
+.ck9 .k6-ql img { width: 58px; height: 58px; }
+.ck9 .ck-panel:has(.k6-qt) { padding: 8px 10px; }
+.ck9 .k6-qt { gap: 5px; } .ck9 .k6-qr { padding: 3px 10px; grid-template-columns: 19% minmax(0, 1fr) 28%; }
+.ck9 .k6-qc .ck-card { aspect-ratio: .92; }
+.ck9 .k6-qc .ck-card .bt-lock { top: 18%; font-size: 13px; }
+.ck9 .k6-qc .ck-card b { font-size: 9px; line-height: 1.08; bottom: 9px; left: 2px; right: 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ck9 .k6-qc .ck-card .ck-st { bottom: 0; }
+.ck9 .k6-qc .ck-card > img { object-position: 50% 12%; }
+.ck9 .k6-sl { width: 12.5%; aspect-ratio: 1 / 1.02; overflow: hidden; }
+.ck9 .k6-sl > .bt-tag { position: absolute; left: 5px; top: 5px; z-index: 2; padding: 0 7px; border-radius: 9px; font: 900 12px/1.5 'Baloo 2', sans-serif; color: #fff; background: linear-gradient(180deg, #c27aff, #6a2ab0); border: 1px solid #f0d6ff; }
+.ck9 .k6-sli { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; filter: grayscale(.4) brightness(.55) sepia(.3) hue-rotate(220deg); }
+.ck9 .k6-sl .k6-lk, .ck9 .k6-sl small { position: relative; z-index: 1; }
+.ck9 .k6-sl small { position: absolute; font-size: 13px; text-shadow: 0 1px 3px #000; white-space: nowrap; }
+.ck9 .k6-lk { margin-bottom: 8px; font-size: 26px; filter: drop-shadow(0 2px 3px #000); }
+.ck9 .k6-fig { height: 80%; bottom: 7%; }
+.ck9 .k6-dm { position: absolute; width: 9px; height: 9px; transform: translate(-50%, -50%) rotate(45deg); background: #fff1c2; box-shadow: 0 0 8px #ffd56a; }
+.ck9 .k6-sl.add small { font-size: 14px; }
+.ck9 .k6-sli { object-position: 50% 28%; filter: grayscale(.85) brightness(.8) contrast(.9); opacity: .75; }
+.ck9 .k6-sl.lock::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(90, 50, 170, .45), rgba(40, 20, 90, .65)); z-index: 0; }
+.ck9 .k6-sl.lock > * { z-index: 1; }
+.ck9 .k6-fig { height: 68%; bottom: 9%; }
+.ck9 .bk-car.ssr .ck-card { width: 13.4%; max-width: 140px; }
+.ck9 .bk-car.ur .ck-card { max-width: 168px; }
+.ck9 .bk-ci.ur { filter: hue-rotate(270deg) saturate(1.6) brightness(1.05); }
+.ck9 .bk-car .ck-card.off > img, .ck9 .k6-qc .ck-card.off > img { filter: grayscale(.55) brightness(.6) !important; }
+.ck9 .bk-st { position: relative; } .ck9 .bk-st::before, .ck9 .bk-st::after { content: '❖'; position: absolute; top: 50%; transform: translateY(-50%); color: #e9bd5c; font-size: 12px; } .ck9 .bk-st::before { left: -14px; } .ck9 .bk-st::after { right: -14px; }
