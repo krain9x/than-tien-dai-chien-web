@@ -1254,3 +1254,143 @@ body.ftflow #ui > .screen { visibility: hidden !important; }
 .cp-card { overflow: hidden !important; }
 .cp-card small { display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 5; line-clamp: 5; overflow: hidden !important; text-overflow: ellipsis; overflow-wrap: anywhere; }
 .cp-card b { overflow-wrap: anywhere; }
+
+/* ==================== 8/12: quay x10 theo mẫu 1 (khung viền sáng + dải chữ vàng + thẻ lớn) ==================== */
+.tkc-g:not(.one) { width: min(86vw, 112vh, 820px) !important; top: 6% !important; gap: 12px 14px !important; }
+.tkc-c { position: relative; }
+.tkc-c::before { content: ''; position: absolute; inset: -5px; border-radius: 14px; border: 2px solid #7ad8ff; background: rgba(18, 14, 52, .55); box-shadow: 0 0 14px #5ac8ff, inset 0 0 16px rgba(120, 200, 255, .35); opacity: 0; pointer-events: none; transition: opacity .3s; }
+.tkc.frames .tkc-c:not(.on) { opacity: 1 !important; transform: none !important; }
+.tkc.frames .tkc-c:not(.on) > * { visibility: hidden; }
+.tkc.frames .tkc-c:not(.on)::before { opacity: 1; animation: tkcFrIn .5s backwards; animation-delay: calc(var(--i, 0) * 70ms); }
+@keyframes tkcFrIn { from { opacity: 0; transform: scale(.7); } to { opacity: 1; transform: none; } }
+.tkc-c.rr-thuong::before { border-color: #c48aff; box-shadow: 0 0 14px #a050ff, inset 0 0 16px rgba(190, 120, 255, .4); }
+.tkc-c.rr-ssr::before { border: 3px solid #ffd56a; box-shadow: 0 0 20px #ffb02a, inset 0 0 20px rgba(255, 200, 80, .5); }
+.tkc-c.rr-ur::before { border: 3px solid transparent; background: linear-gradient(rgba(24, 14, 56, .75), rgba(24, 14, 56, .75)) padding-box, linear-gradient(135deg, #ff5a5a, #ffc23a, #4ae08a, #3ac8ff, #c24aff) border-box; box-shadow: 0 0 26px #d58aff, 0 0 40px rgba(255, 220, 120, .6); }
+.tkc-c.on::before { opacity: 0; }
+.tkc-st { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; overflow: visible; }
+.tkc-st .st { fill: none; stroke: #ffd56a; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 3 11; filter: drop-shadow(0 0 5px #ffb02a); opacity: .9; animation: tkcFlow 1.1s linear infinite; }
+.tkc-st .st.rr-thuong { stroke: #d6a8ff; filter: drop-shadow(0 0 5px #a050ff); } .tkc-st .st.rr-tinh { stroke: #9fe6ff; filter: drop-shadow(0 0 5px #4ac8ff); }
+.tkc-st .st.rr-ur { stroke: #ffe9a0; stroke-width: 4; filter: drop-shadow(0 0 8px #ff9aff); }
+@keyframes tkcFlow { to { stroke-dashoffset: -30; } }
+.tkc.done .tkc-st { opacity: .35; transition: opacity 1s; }
+/* kinh văn vàng chảy thay dải chấm */
+.tkc-st .st { stroke-dasharray: none; stroke-width: 1.5; opacity: .22; animation: none; }
+.tkc-st .kv { font: 900 17px 'Baloo 2', serif; fill: #ffd56a; letter-spacing: 3px; filter: drop-shadow(0 0 5px #ff9a2a) drop-shadow(0 0 2px #fff3d1); }
+.tkc-st .kv.rr-ur { font-size: 21px; fill: #fff2c0; filter: drop-shadow(0 0 7px #ff9aff) drop-shadow(0 0 3px #fff); }
+.tkc-st .kv.rr-ssr { font-size: 19px; fill: #ffe08a; }
+/* kinh văn theo màu phẩm */
+.tkc-st .kv.rr-tinh { fill: #9fe6ff; filter: drop-shadow(0 0 5px #4ac8ff) drop-shadow(0 0 2px #fff); }
+.tkc-st .kv.rr-thuong { fill: #d6a8ff; filter: drop-shadow(0 0 6px #a050ff) drop-shadow(0 0 2px #fff); }
+.tkc-st .kv.rr-ssr { fill: #ffd56a; filter: drop-shadow(0 0 7px #ff9a2a) drop-shadow(0 0 2px #fff3d1); }
+.tkc-st .kv.rr-ur { fill: url(#tkRb); filter: drop-shadow(0 0 8px #fff) drop-shadow(0 0 4px #ff9aff); }
+
+/* ==================== 8/12: khung thẻ vẽ riêng theo phẩm (Codex) ==================== */
+.tkc-c::before { border: 0 !important; box-shadow: none !important; background: radial-gradient(ellipse at 50% 38%, rgba(70, 46, 130, .6), rgba(12, 8, 36, .8)) !important; inset: -1px !important; border-radius: 10px !important; }
+.tkc-c::after { content: ''; position: absolute; inset: -16px -13px; background: center / 100% 100% no-repeat; z-index: 3; pointer-events: none; opacity: 0; }
+.tkc-c.rr-tinh::after { background-image: url(../art/chankinh/fr_tinh.webp); }
+.tkc-c.rr-thuong::after { background-image: url(../art/chankinh/fr_thuong.webp); }
+.tkc-c.rr-ssr::after { background-image: url(../art/chankinh/fr_ssr.webp); inset: -20px -16px; filter: drop-shadow(0 0 8px rgba(255, 190, 60, .7)); }
+.tkc-c.rr-ur::after { background-image: url(../art/chankinh/fr_ur.webp); inset: -22px -18px; filter: drop-shadow(0 0 10px rgba(255, 160, 255, .8)); }
+.tkc.frames .tkc-c::after { opacity: 1; animation: tkcFrIn .5s backwards; animation-delay: calc(var(--i, 0) * 70ms); }
+.tkc.frames .tkc-c.on::before { opacity: 0; }
+/* chỉnh lại sao cho khung không đè nhau */
+.tkc-g:not(.one) { width: min(84vw, 104vh, 780px) !important; gap: 26px 28px !important; top: 7% !important; }
+.tkc-c::after { inset: -11px -9px; } .tkc-c.rr-ssr::after { inset: -14px -11px; } .tkc-c.rr-ur::after { inset: -15px -12px; }
+.tkc-c small { margin-top: 9px; }
+/* 8/12: bỏ khung viền (nhìn rối) — giữ kinh văn chảy theo màu phẩm + thẻ lớn */
+.tkc-c::before, .tkc-c::after { display: none !important; }
+.tkc-g:not(.one) { width: min(88vw, 112vh, 820px) !important; gap: 14px 16px !important; }
+.tkc-c small { margin-top: 2px; }
+
+/* ==================== 8/12: ĐỒ GIÁM theo mẫu J — phòng trưng bày ==================== */
+.ck9 .dg-gal { gap: 5px; padding: 6px 10px 8px; overflow-y: auto; background: linear-gradient(180deg, rgba(40, 24, 80, .85), rgba(16, 10, 44, .92)); }
+.ck9 .dg-ped { display: flex; justify-content: center; }
+.ck9 .dg-bs { display: flex; align-items: center; gap: 10px; padding: 3px 18px 3px 6px; border-radius: 30px; border: 2px solid rgba(233, 189, 92, .8); background: linear-gradient(180deg, rgba(90, 50, 140, .85), rgba(36, 20, 70, .95)); cursor: pointer; box-shadow: 0 0 14px rgba(255, 200, 90, .35); }
+.ck9 .dg-bs .dg-ic { width: 44px; height: 44px; border-radius: 50%; border: 2px solid #ffd56a; box-shadow: 0 0 12px #ffb02a; }
+.ck9 .dg-bn { display: flex; flex-direction: column; text-align: left; } .ck9 .dg-bn b { font: 900 16px 'Baloo 2', sans-serif; color: #fff3d1; line-height: 1.1; } .ck9 .dg-bn small { font: 700 11px 'Baloo 2', sans-serif; color: #f2d9b0; }
+.ck9 .dg-bs.off { filter: grayscale(.7) brightness(.85); } .ck9 .dg-bs.sel { border-color: #fff; box-shadow: 0 0 16px #ffd56a; }
+.ck9 .dg-grid { display: grid; grid-template-columns: 58px repeat(5, minmax(0, 1fr)); gap: 5px 6px; align-items: stretch; }
+.ck9 .dg-ch { display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 2px 4px; border-radius: 9px; background: linear-gradient(180deg, #6a46b0, #3a2478); border: 1.5px solid rgba(233, 189, 92, .75); min-width: 0; }
+.ck9 .dg-ch b { font: 800 12px 'Baloo 2', sans-serif; color: #fff3d1; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ck9 .dg-bar { width: 88%; height: 6px; border-radius: 4px; background: rgba(0, 0, 0, .45); overflow: hidden; } .ck9 .dg-bar i { display: block; height: 100%; background: linear-gradient(90deg, #ffd56a, #ff9a2a); }
+.ck9 .dg-ch small { font: 800 10px 'Baloo 2', sans-serif; color: #ffe9b8; line-height: 1; }
+.ck9 .dg-rl { display: grid; place-items: center; padding: 0 2px; border-radius: 9px; font: 900 12px/1.1 'Baloo 2', sans-serif; color: #ffd56a; text-align: center; background: linear-gradient(180deg, rgba(90, 50, 150, .9), rgba(40, 22, 80, .95)); border: 1.5px solid rgba(233, 189, 92, .7); }
+.ck9 .dg-rl.pk { color: #ff9a5a; }
+.ck9 .dg-c { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-width: 0; min-height: 54px; padding: 3px 3px 2px; border-radius: 10px; cursor: pointer; border: 1.5px solid rgba(233, 189, 92, .8); background: linear-gradient(180deg, rgba(255, 235, 170, .16), rgba(80, 40, 120, .4)); box-shadow: inset 0 0 12px rgba(255, 200, 90, .28), 0 0 8px rgba(255, 190, 70, .25); }
+.ck9 .dg-c .dg-ic { width: 32px; height: 32px; border-radius: 50%; border: 0; background: none; }
+.ck9 .dg-c b { max-width: 100%; font: 800 10.5px/1.1 'Baloo 2', sans-serif; color: #fff3d1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ck9 .dg-c em { position: absolute; left: 4px; top: 1px; font: 800 9px 'Baloo 2', sans-serif; font-style: normal; color: #ffd56a; text-shadow: 0 1px 2px #000; }
+.ck9 .dg-c.off { filter: grayscale(.85) brightness(.72); border-color: rgba(170, 170, 190, .45); box-shadow: none; background: rgba(60, 60, 80, .45); }
+.ck9 .dg-lk { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); font-size: 15px; text-decoration: none; filter: none; text-shadow: 0 1px 3px #000; }
+.ck9 .dg-c.sel { border: 2.5px solid #fff3b0; box-shadow: 0 0 14px #ffd56a; filter: none; }
+.ck9 .dg-em { display: block; }
+.ck9 .dg-c { min-height: 52px; padding: 3px 3px 3px; }
+.ck9 .dg-c .dg-ic { width: 30px; height: 30px; }
+.ck9 .dg-c b { white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; text-align: center; font-size: 10px; min-height: 22px; }
+.ck9 .dg-lk { top: 9px; }
+.ck9 .dg-gal { gap: 3px; } .ck9 .dg-grid { gap: 4px 5px; } .ck9 .dg-bs .dg-ic { width: 38px; height: 38px; }
+
+/* ==================== 8/12: CHIÊU MỘ theo mẫu F — tranh cuộn ==================== */
+.gc2.gcF .gc2-bg { background-image: url(../art/gacha/gcF_bg.webp) !important; background-size: 100% 100% !important; filter: none !important; animation: none !important; }
+.gc2.gcF .gc2-rays, .gc2.gcF .gc2-vortex, .gc2.gcF .gc2-motes { display: none !important; }
+.gc2.gcF .gc2-hero { left: 16% !important; bottom: 2% !important; height: 88% !important; max-width: 42% !important; filter: drop-shadow(0 6px 10px rgba(80, 40, 90, .35)) !important; animation: gc2Float 5s ease-in-out infinite !important; }
+/* thẻ gỗ treo = 4 bảng */
+.gc2.gcF .gc2-tabs { left: 2.6%; top: 19%; bottom: auto; width: 19%; gap: 6px; overflow: visible; z-index: 3; }
+.gc2.gcF .gc2-grp { gap: 6px; } .gc2.gcF .gc2-grp > small { display: none !important; }
+.gc2.gcF .gc2-tab, :root[data-night] .gc2.gcF .gc2-tab { flex-direction: row; justify-content: center; align-items: center; gap: 6px; min-height: 54px; padding: 8px 10px 14px !important; border: 0 !important; border-radius: 0 !important; background: url(../art/gacha/gcF_plaque.webp) center / 100% 100% no-repeat !important; box-shadow: none !important; transform: none; filter: brightness(.82) saturate(.9); transition: transform .2s, filter .2s; }
+.gc2.gcF .gc2-tab img { display: none; }
+.gc2.gcF .gc2-tab span { font: 800 12px/1.05 'Baloo 2', sans-serif; color: #f9e6bb !important; text-align: center; text-shadow: 0 1px 2px #2a0a10; }
+.gc2.gcF .gc2-tab.on, :root[data-night] .gc2.gcF .gc2-tab.on { filter: brightness(1.12) saturate(1.1) drop-shadow(0 0 8px rgba(255, 200, 90, .85)); transform: translateX(8px); background: url(../art/gacha/gcF_plaque.webp) center / 100% 100% no-repeat !important; }
+.gc2.gcF .gc2-tab.on span { color: #fff3c0 !important; }
+.gc2.gcF .gc2-tab .dot { top: 4px; right: 8px; }
+/* tên tướng thư pháp trên vệt mực + dấu UP/SR */
+.gc2.gcF .gc2-feat { position: absolute; left: 53%; top: 15%; width: 20%; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 18px 18px 12px; background: url(../art/gacha/gcF_ink.webp) center / 100% 100% no-repeat; z-index: 3; text-align: center; }
+.gc2.gcF .gc2-feat b { font: 900 clamp(20px, 3.2vw, 34px)/1.02 'Baloo 2', sans-serif; font-style: italic; color: #ffe08a !important; -webkit-text-stroke: 0; text-shadow: 0 2px 3px rgba(0, 0, 0, .7), 0 0 10px rgba(255, 190, 70, .55) !important; }
+.gc2.gcF .gc2-feat small { font: 700 12px 'Baloo 2', sans-serif; color: #f3e2c8; }
+.gc2.gcF .gc2-seals { display: flex; gap: 12px; margin-top: 6px; }
+.gc2.gcF .gc2-up { font-style: normal; font: 900 14px 'Baloo 2', sans-serif; color: #fff; padding: 3px 10px; border-radius: 4px; background: #c8202a; border: 2px solid #ffd8d0; box-shadow: 0 0 0 2px #8a1018; transform: rotate(-4deg); }
+.gc2.gcF .gc2-seals .tag, .gc2.gcF .gc2-seals [class*="rar"] { transform: rotate(3deg); }
+/* tờ giấy thông tin bên phải */
+.gc2.gcF .gc2-info, :root[data-night] .gc2.gcF .gc2-info { right: 3.8%; top: 17%; width: 24%; padding: 12px 14px 12px; gap: 6px; border-radius: 10px; background: linear-gradient(180deg, rgba(255, 249, 232, .96), rgba(246, 232, 204, .96)) !important; border: 2px solid #c8a05a; box-shadow: 0 4px 14px rgba(90, 50, 100, .3), inset 0 0 18px rgba(200, 160, 90, .25); color: #4a2a3a; text-shadow: none !important; z-index: 3; }
+.gc2.gcF .gc2-title, :root[data-night] .gc2.gcF .gc2-title { align-self: center; padding: 0 0 4px !important; background: none !important; font: 900 clamp(15px, 1.9vw, 21px)/1.1 'Baloo 2', sans-serif; color: #5a2a60 !important; border-bottom: 1px solid rgba(160, 110, 80, .5); text-shadow: none !important; }
+.gc2.gcF .gc2-title::after { display: none; }
+.gc2.gcF .gc2-type, :root[data-night] .gc2.gcF .gc2-type { align-self: center; background: none !important; border: 0 !important; color: #7a4a5a !important; font: 700 12px 'Baloo 2', sans-serif; padding: 0; }
+.gc2.gcF .gc2-desc { text-align: center; color: #5a3a4a; font-size: 12.5px; }
+.gc2.gcF .gc2-tok { text-align: center; color: #5a2a60; } .gc2.gcF .gc2-tok b { color: #c8202a; }
+.gc2.gcF .gc2-mini { justify-content: center; }
+.gc2.gcF .gc2-mini .btn { background: linear-gradient(#f4e3c0, #e0c690) !important; color: #5a2a60 !important; border: 2px solid #b08a4a !important; text-shadow: none !important; box-shadow: none !important; }
+/* nút ngọc bích + son đỏ, dải bảo hiểm */
+.gc2.gcF .gc2-btns { right: auto; left: 40%; bottom: 7%; gap: 16px; z-index: 3; }
+.gc2.gcF .gc2-btns .btn, :root[data-night] .gc2.gcF .gc2-btns .btn { min-width: 0; width: clamp(150px, 19vw, 230px); height: clamp(52px, 8.6vh, 74px); padding: 4px 18px 8px !important; border: 0 !important; box-shadow: none !important; background-size: 100% 100% !important; background-repeat: no-repeat !important; color: #fff !important; overflow: visible; }
+.gc2.gcF .gc2-b1 { background-image: url(../art/gacha/gcF_btn_teal.webp) !important; }
+.gc2.gcF .gc2-b10 { background-image: url(../art/gacha/gcF_btn_red.webp) !important; }
+.gc2.gcF .gc2-btns .btn::after { display: none; }
+.gc2.gcF .gc2-btns .btn span { font: 900 clamp(15px, 1.9vw, 20px)/1 'Baloo 2', sans-serif; text-shadow: 0 2px 3px rgba(0, 0, 0, .55); } .gc2.gcF .gc2-btns .btn small { font: 800 12px 'Baloo 2', sans-serif; text-shadow: 0 1px 2px rgba(0, 0, 0, .55); }
+.gc2.gcF .gc2-b10 em { top: -14px; right: 6px; background: linear-gradient(#ffd56a, #e0a020) !important; color: #5a2a00 !important; border: 1.5px solid #fff3c0 !important; }
+.gc2.gcF .gc2-pity { position: absolute; left: 44%; bottom: 1.5%; transform: translateX(-4%); width: 38%; display: flex; align-items: center; justify-content: center; gap: 8px; color: #5a2a60; text-shadow: none; z-index: 3; font: 800 14px 'Baloo 2', sans-serif; }
+.gc2.gcF .gc2-pity b { color: #c8202a; font-size: 18px; min-width: 0; }
+.gc2.gcF .gc2-pbar { flex: 1; max-width: 90px; height: 7px; border-radius: 5px; background: rgba(90, 40, 80, .25); overflow: hidden; } .gc2.gcF .gc2-pbar i { display: block; height: 100%; background: linear-gradient(90deg, #ffd56a, #c8202a); }
+.gc2.gcF .gc2-free { color: #5a2a60 !important; text-shadow: none !important; right: 3.8%; bottom: 3%; }
+/* chỉnh lần 2 */
+:root .gc2.gcF .gc2-tab span, :root[data-night] .gc2.gcF .gc2-tab span { color: #fbe9c0 !important; font-size: 13px !important; text-shadow: 0 1px 3px #2a0a10, 0 0 4px #2a0a10 !important; }
+:root .gc2.gcF .gc2-tab.on span { color: #fff6cc !important; }
+.gc2.gcF .gc2-tab, :root[data-night] .gc2.gcF .gc2-tab { min-height: 62px; padding: 10px 12px 18px !important; }
+.gc2.gcF .gc2-tabs { top: 17%; width: 20%; }
+:root .gc2.gcF #g1, :root[data-night] .gc2.gcF #g1 { background: url(../art/gacha/gcF_btn_teal.webp) center / 100% 100% no-repeat !important; border: 0 !important; box-shadow: none !important; }
+:root .gc2.gcF #g10, :root[data-night] .gc2.gcF #g10 { background: url(../art/gacha/gcF_btn_red.webp) center / 100% 100% no-repeat !important; border: 0 !important; box-shadow: none !important; }
+.gc2.gcF .gc2-btns { left: 46%; bottom: 5%; }
+.gc2.gcF .gc2-hero { left: 15% !important; height: 86% !important; max-width: 36% !important; }
+.gc2.gcF .gc2-feat { left: 49%; top: 13%; width: 21%; }
+.gc2.gcF .gc2-info, :root[data-night] .gc2.gcF .gc2-info { width: 25%; right: 3.4%; top: 15%; }
+.gc2.gcF .gc2-desc { font-size: 13.5px; } .gc2.gcF .gc2-tok { font-size: 13px; } .gc2.gcF .gc2-type { font-size: 13px; }
+.gc2.gcF .gc2-pity { left: 46%; transform: none; bottom: 14%; }
+/* chỉnh lần 3 */
+:root .gc2.gcF .gc2-desc, :root[data-night] .gc2.gcF .gc2-desc { color: #4a2a3a !important; font-weight: 700; background: none !important; border: 0 !important; }
+:root .gc2.gcF .gc2-info p, :root[data-night] .gc2.gcF .gc2-info p { color: #4a2a3a !important; }
+:root .gc2.gcF #gcRate, :root .gc2.gcF #gcBox, :root[data-night] .gc2.gcF #gcRate, :root[data-night] .gc2.gcF #gcBox { background: linear-gradient(#fff2cc, #e8c880) !important; color: #5a2a60 !important; border: 2px solid #b08a4a !important; border-radius: 10px !important; text-shadow: none !important; font-weight: 900; }
+.gc2.gcF .gc2-feat small { margin-top: 2px; font-size: 13px; color: #ffeccc; text-shadow: 0 1px 3px #000; }
+.gc2.gcF .gc2-free { right: auto !important; left: 4%; bottom: 1.6%; }
+.gc2.gcF .gc2-btns { bottom: 11% !important; }
+.gc2.gcF .gc2-pity { bottom: 3.2% !important; left: 45% !important; width: 40% !important; justify-content: center; }
+.gc2.gcF .gc2-pity { background: rgba(255, 248, 232, .94); border: 1.5px solid #c8a05a; border-radius: 14px; padding: 2px 14px; width: auto !important; max-width: 42%; }
+.gc2.gcF .gc2-free { text-shadow: 0 1px 2px rgba(255, 255, 255, .8) !important; }
