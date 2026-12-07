@@ -1,0 +1,36 @@
+/* 4/12 — CHIÊU MỘ theo mock_gacha ("Thiên Cung Kim Ngọc"). Chỉ vỏ, không đổi chức năng. */
+/* tab banner: khung xanh đêm viền vàng, đang chọn vàng kim chữ nâu */
+:root.ui2[data-theme] .gc2-tabs { gap: 8px !important; width: 150px !important; }
+:root.ui2[data-theme] .gc2-grp > small { color: var(--tc-goldtxt, #ffd466) !important; font-weight: 800; text-shadow: 0 1px 3px rgba(0,0,0,.9); letter-spacing: .3px; }
+:root.ui2[data-theme] .gc2-tab { background: linear-gradient(180deg, rgba(36,53,90,.95), rgba(18,26,46,.95)) !important; border: 1.5px solid rgba(230,185,92,.7) !important; border-radius: 12px !important;
+  color: #fff8eb !important; box-shadow: 0 3px 8px rgba(0,0,0,.4) !important; min-height: 54px; }
+:root.ui2[data-theme] .gc2-tab span { color: #fff8eb !important; font-weight: 800 !important; text-shadow: 0 1px 2px rgba(0,0,0,.8) !important; }
+:root.ui2[data-theme] .gc2-tab img { border-radius: 8px !important; box-shadow: 0 0 0 1.5px #e6b95c !important; }
+:root.ui2[data-theme] .gc2-tab.on { background: linear-gradient(180deg, #ffe082, #e5a93b) !important; border-color: #fff3c4 !important; box-shadow: 0 0 0 1px rgba(230,185,92,.5), 0 0 14px rgba(255,200,90,.55) !important; transform: translateX(4px); }
+:root.ui2[data-theme] .gc2-tab.on span { color: #3a1d06 !important; text-shadow: none !important; }
+/* bảng thông tin bên phải: khung xanh đêm viền vàng kép */
+:root.ui2[data-theme] .gc2-info { background: linear-gradient(180deg, rgba(28,41,70,.94), rgba(18,26,46,.94)) !important; border: 2px solid #e6b95c !important; border-radius: 16px !important;
+  box-shadow: inset 0 0 0 1px rgba(255,231,163,.22), 0 10px 26px rgba(0,0,0,.5) !important; }
+:root.ui2[data-theme] .gc2-title { background: linear-gradient(180deg, #2a3e68, #16213c) !important; border: 1.5px solid #e6b95c !important; color: #ffe7a3 !important; text-shadow: 0 1px 2px #000 !important; border-radius: 12px !important; }
+:root.ui2[data-theme] .gc2-type { background: rgba(10,16,32,.6) !important; border: 1px solid rgba(230,185,92,.5) !important; color: #d9e4f8 !important; }
+:root.ui2[data-theme] .gc2-feat b { font-size: 30px !important; color: #fff3cf !important; text-shadow: 0 2px 0 #4a2a08, 0 0 12px rgba(255,200,90,.6) !important; }
+:root.ui2[data-theme] .gc2-feat small, :root.ui2[data-theme] .gc2-desc { color: #c9d6ee !important; }
+:root.ui2[data-theme] .gc2-desc { background: rgba(247,239,224,.08); border: 1px solid rgba(230,185,92,.25); border-radius: 10px; padding: 6px 8px; }
+:root.ui2[data-theme] .gc2-pity span, :root.ui2[data-theme] .gc2-pity > b { color: #ffe7a3 !important; }
+:root.ui2[data-theme] .gc2-pbar { height: 12px !important; border-radius: 8px !important; background: rgba(8,12,24,.8) !important; border: 1px solid rgba(230,185,92,.6) !important; }
+:root.ui2[data-theme] .gc2-pbar i { background: linear-gradient(90deg, #ffb53a, #ffe27a) !important; border-radius: 8px !important; box-shadow: 0 0 8px rgba(255,200,90,.6); }
+/* nút: Chiêu ×1 = ngọc (phụ), Chiêu ×10 = đỏ son (chính duy nhất) */
+:root.ui2[data-theme] .gc2-btns { gap: 14px !important; }
+:root.ui2[data-theme] .gc2-btns .btn { min-height: 64px !important; min-width: 168px !important; border-radius: 18px !important; }
+:root.ui2[data-theme] .gc2-btns .btn span { font-size: 22px !important; font-weight: 900 !important; }
+:root.ui2[data-theme] .gc2-btns .btn small { font-size: 15px !important; font-weight: 800 !important; }
+:root.ui2[data-theme] .gc2-btns .gc2-b1:not(:disabled) { background: linear-gradient(180deg, #2fb8a3 0%, #1e8e7e 50%, #146358 100%) !important; border: 2.5px solid #f5c869 !important; color: #f2fffc !important;
+  box-shadow: inset 0 2px 0 rgba(200,255,240,.4), 0 4px 12px rgba(0,30,20,.45) !important; text-shadow: 0 1px 0 rgba(0,40,30,.7) !important; }
+:root.ui2[data-theme] .gc2-btns .gc2-b1 :is(span, small) { color: #f2fffc !important; }
+:root.ui2[data-theme] .gc2-btns .gc2-b10:not(:disabled) { background: linear-gradient(180deg, #f2604a 0%, #d93829 45%, #a61b12 100%) !important; border: 2.5px solid #f5c869 !important; color: #fffdf7 !important;
+  box-shadow: inset 0 2px 0 rgba(255,220,180,.45), 0 0 16px rgba(255,120,60,.45), 0 4px 12px rgba(60,10,0,.45) !important; }
+:root.ui2[data-theme] .gc2-btns .gc2-b10 :is(span, small) { color: #fffdf7 !important; }
+:root.ui2[data-theme] .gc2-btns .gc2-b10 em { background: linear-gradient(180deg, #ffe58f, #e5a93b) !important; color: #3a1d06 !important; border: 1px solid #fff3c4 !important; }
+/* Thần Duyên · Tranh Đoạt: tiêu đề trên bảng xanh đêm — dải xanh đêm viền vàng, chữ vàng sáng (trước: chữ trắng trên tấm kem) */
+:root.ui2[data-theme] .td9-pan h3 { background: linear-gradient(180deg, #2a3e68, #16213c) !important; border: 1.5px solid #e6b95c !important; border-radius: 12px !important; color: #ffe7a3 !important; text-shadow: 0 1px 2px #000 !important; padding: 6px 0 !important; }
+:root.ui2[data-theme] .td9-pan :is(.td9-tabs) > button:not(.on) { color: #d9e4f8 !important; }
