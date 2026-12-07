@@ -979,3 +979,74 @@
 .ck-card.bt-ssr .bt-tag, .ck9 .k6-sl > .bt-tag { color: #14102a; text-shadow: none; }
 .ck9 .k6-pill.ssr, .ck9 .k6-urt { color: #14102a; text-shadow: none; }
 .ck9 .k6-sl > .bt-tag, .ck9 .k6-sl .bt-tag { background: linear-gradient(90deg, #ff3a3a, #ff9a2a, #e8d020, #3ac85a, #3a9aff, #8a4aff, #d04aff); border: 1px solid #fff; color: #14102a; text-shadow: none; }
+
+/* ==================== 7/12: THỈNH THƯ theo mẫu người dùng (.tk7): video nền, 2 thẻ UP, nút x1/x10 ==================== */
+.ck9 .tk7 { position: relative; height: 100%; min-height: 0; border-radius: 14px; overflow: hidden; border: 2px solid #c9a24e; background: #0a0828; }
+.ck9 .tk7-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ck9 .tk7-up { position: absolute; top: 8%; width: 17%; max-width: 150px; display: flex; flex-direction: column; align-items: center; gap: 4px; z-index: 2; }
+.ck9 .tk7-up.l { left: 7%; } .ck9 .tk7-up.r { right: 22%; }
+.ck9 .tk7-upt { font: 900 18px 'Baloo 2', sans-serif; color: #ffd56a; text-shadow: 0 2px 3px #000, 0 0 10px #ff9a2a; }
+.ck9 .tk7-up .ck-card { width: 100%; max-width: none; }
+.ck9 .tk7-side { position: absolute; right: 2.5%; top: 14%; z-index: 3; display: flex; flex-direction: column; gap: 8px; align-items: center; }
+.ck9 .tk7-ic { display: flex; flex-direction: column; align-items: center; gap: 1px; border: 0; background: none; cursor: pointer; color: #fff3d1; font: 800 13px 'Baloo 2', sans-serif; text-shadow: 0 1px 3px #000; }
+.ck9 .tk7-ic i { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font: 900 22px 'Baloo 2', sans-serif; font-style: normal; color: #ffd56a; background: radial-gradient(#3a2a70, #140e34); border: 2px solid #e9bd5c; overflow: hidden; }
+.ck9 .tk7-ic i img { width: 100%; height: 100%; object-fit: cover; }
+.ck9 .tk7-ic.sm i { width: 38px; height: 38px; font-size: 18px; } .ck9 .tk7-ic.sm { font-size: 11px; }
+.ck9 .tk7-ic.hot i { box-shadow: 0 0 10px #ff6a4a; border-color: #ff8a6a; }
+.ck9 .tk7-pity { position: absolute; left: 50%; bottom: 20%; transform: translateX(-50%); z-index: 3; padding: 4px 20px; border-radius: 14px; background: rgba(10, 8, 40, .72); border-top: 1px solid #c9a24e; border-bottom: 1px solid #c9a24e; font: 800 15px 'Baloo 2', sans-serif; color: #fff; white-space: nowrap; }
+.ck9 .tk7-pity b { color: #ffd56a; font-size: 18px; } .ck9 .tk7-pity .tk7-ur { background: linear-gradient(90deg, #ff3a3a, #ff9a2a, #e8d020, #3ac85a, #3a9aff, #8a4aff, #d04aff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ck9 .tk7-btns { position: absolute; left: 50%; bottom: 4%; transform: translateX(-50%); z-index: 3; display: flex; gap: 5%; width: 74%; }
+.ck9 .tk7-btns button { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; padding: 4px 8px 6px; border-radius: 18px; cursor: pointer; font-family: 'Baloo 2', sans-serif; color: #fff3d1; border: 3px solid #e9bd5c; box-shadow: 0 4px 10px #0008; }
+.ck9 .tk7-btns b { font-size: 24px; line-height: 1.1; text-shadow: 0 2px 3px #000; } .ck9 .tk7-btns small { font: 800 14px 'Baloo 2', sans-serif; display: flex; gap: 4px; align-items: center; }
+.ck9 .tk7-b1 { background: linear-gradient(180deg, #2a3a8a, #141c54); } .ck9 .tk7-b10 { background: linear-gradient(180deg, #e8483a, #a01818); }
+.ck9 .tk7-free { position: absolute; left: -8px; top: -12px; transform: rotate(-12deg); padding: 0 14px; font: 900 13px/1.6 'Baloo 2', sans-serif; font-style: normal; color: #fff; background: linear-gradient(180deg, #ff6a4a, #c82a1a); border: 2px solid #ffd56a; border-radius: 6px; }
+.ck9 .tk7-up .ck-card.off > img { filter: none; } .ck9 .tk7-up .bt-lock { display: none; }
+.ck9 .tk7-up .ck-card.off { opacity: 1; }
+
+/* 7/12 (2): theo mẫu đã chọn — khung vàng chạm khắc, nút đài sen, thẻ UP nhỏ lại 10% */
+.ck9 .tk7 { border: 0; border-radius: 6px; }
+.ck9 .tk7-fr { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 4; pointer-events: none; }
+.ck9 .tk7-up { width: 15.3%; max-width: 135px; top: 12%; }
+.ck9 .tk7-btns { width: 78%; gap: 4%; bottom: 6%; }
+.ck9 .tk7-btns button { border: 0; box-shadow: none; background-color: transparent; background-repeat: no-repeat; background-size: 100% 100%; padding: 12px 8px 20px; filter: drop-shadow(0 4px 6px #0009); }
+.ck9 .tk7-b1 { background-image: url(../art/chankinh/tk7_btn_blue.webp); } .ck9 .tk7-b10 { background-image: url(../art/chankinh/tk7_btn_red.webp); }
+.ck9 .tk7-free { background: url(../art/chankinh/tk7_ribbon.webp) center / 100% 100% no-repeat; border: 0; border-radius: 0; padding: 4px 16px; top: -16px; left: -14px; text-shadow: 0 1px 2px #000; }
+.ck9 .tk7-pity { background: rgba(8, 10, 40, .82); border: 1px solid #e9bd5c; border-radius: 16px; bottom: 21%; }
+.ck9 .tk7-btns { bottom: 9%; width: 74%; } .ck9 .tk7-btns button { padding: 4px 8px 15px; } .ck9 .tk7-btns b { font-size: 21px; } .ck9 .tk7-btns small { font-size: 13px; }
+.ck9 .tk7-pity { bottom: 27%; font-size: 14px; padding: 3px 18px; }
+.ck9 .tk7-btns { width: 82%; bottom: 7%; } .ck9 .tk7-btns button { padding: 9px 8px 21px; } .ck9 .tk7-btns b { font-size: 24px; } .ck9 .tk7-btns small { font-size: 14px; }
+.ck9 .tk7-pity { bottom: 29%; }
+
+/* 7/12 (3): hoa văn khung vàng + lotus cho cả 5 tab; căn giữa sách và 2 thẻ UP */
+.ck9 .ck-panel { position: relative; }
+.ck9 .ck-panel::after { content: ''; position: absolute; inset: 0; z-index: 6; pointer-events: none; background: url(../art/chankinh/tk7_frame.webp) center / 100% 100% no-repeat; }
+.ck9 .ck-panel.orn { padding: 14px 18px !important; }
+.ck9 .ck-panel.tkp { padding: 0 !important; overflow: hidden; }
+.ck9 .ck-panel.tkp .tk7 { border-radius: 0; }
+.ck9::before { content: ''; position: absolute; left: 50%; top: 52px; width: 190px; height: 48px; transform: translateX(-50%); z-index: 9; pointer-events: none; background: url(../art/chankinh/tk7_lotus.webp) center / contain no-repeat; }
+.ck9 .ck-tabs { border: 2px solid #e9bd5c; border-radius: 14px; box-shadow: inset 0 0 0 2px rgba(255, 213, 106, .25), 0 0 10px rgba(233, 189, 92, .35); }
+.ck9 .tk7-bg { transform: translateX(-2.3%) scale(1.05); }
+.ck9 .tk7-up { top: 12%; width: 15.3%; max-width: 135px; }
+.ck9 .tk7-up.l { left: 16.3%; right: auto; } .ck9 .tk7-up.r { right: 16.3%; left: auto; }
+.ck9::before { display: none; }
+.ck9 .ck-panel::after { top: -7%; bottom: 0; inset-inline: 0; height: auto; }
+.ck9 .ck-panel.orn { padding: 20px 20px 16px !important; }
+.ck9 .ck-panel.tkp { overflow: visible; } .ck9 .ck-panel.tkp .tk7 { overflow: hidden; }
+
+/* 7/12 (4): viền UR 7 màu / SSR vàng LUÔN hiện (cả thẻ chưa có), chạy đuổi nhau */
+.ck-card.bt-ssr, .ck-card.bt-ur { --bw: 4px; border-color: transparent !important; overflow: visible; }
+.ck-card.bt-ssr.sm, .ck-card.bt-ur.sm { --bw: 3px; } .ck-card.bt-ssr.big, .ck-card.bt-ur.big { --bw: 5px; }
+.ck-card.bt-ssr::before, .ck-card.bt-ssr.off::before { content: ''; position: absolute; inset: calc(var(--bw) * -1); z-index: 5; pointer-events: none; border-radius: 15px; padding: var(--bw); animation: bt-chase 3s linear infinite;
+  background: conic-gradient(from var(--chs), #ff3a3a, #ff9a2a, #ffe23a, #4ae04a, #3ac8ff, #4a5aff, #c24aff, #ff3a3a);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+.ck-card.bt-ssr.off::before { opacity: .65; }
+.ck-card.bt-ur::before, .ck-card.bt-ur.off::before { content: ''; position: absolute; inset: calc(var(--bw) * -1); z-index: 5; pointer-events: none; border-radius: 15px; padding: var(--bw); animation: bt-chase 3s linear infinite;
+  background: conic-gradient(from var(--chs), #b8801a, #ffe27a, #fff6c8, #ffd23a, #c98a1a, #ffe27a, #b8801a);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+.ck-card.bt-ur.off::before { opacity: .65; }
+.ck-card.bt-ssr { box-shadow: 0 0 12px #c24aff66, 0 4px 10px #0003; } .ck-card.bt-ur { box-shadow: 0 0 12px #ffc23a77, 0 4px 10px #0003; }
+/* sửa: thẻ đã có bị viền cũ (inset 0) đè → viền nằm trong; ép về viền ngoài như thẻ chưa có */
+.ck-card.bt-ssr:not(.off)::before, .ck-card.bt-ur:not(.off)::before { inset: calc(var(--bw) * -1) !important; padding: var(--bw) !important; border-radius: 15px !important; z-index: 5 !important; animation: bt-chase 3s linear infinite !important; }
+.ck-card.bt-ssr:not(.off)::before { background: conic-gradient(from var(--chs), #ff3a3a, #ff9a2a, #ffe23a, #4ae04a, #3ac8ff, #4a5aff, #c24aff, #ff3a3a) !important; }
+.ck-card.bt-ur:not(.off)::before { background: conic-gradient(from var(--chs), #b8801a, #ffe27a, #fff6c8, #ffd23a, #c98a1a, #ffe27a, #b8801a) !important; }
+.ck-card.bt-ssr:not(.off)::after, .ck-card.bt-ur:not(.off)::after { border-radius: 10px; }
