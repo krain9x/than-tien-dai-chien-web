@@ -1,0 +1,161 @@
+/* 8/12: Nhiệm Vụ — mẫu 4 (kính xanh). Chính tuyến / Hằng ngày / Hằng tuần / Thành tựu. Biểu tượng: art/uikit/qm4/ */
+.screen.qm4 { --q4-bg: rgba(10, 26, 62, .78); --q4-bd: rgba(108, 196, 255, .42); --q4-cy: #46d6ff; --q4-cy2: #1c8fd8; --q4-gd: #ffd35a; --q4-tx: #eaf6ff;
+  background: linear-gradient(180deg, rgba(6, 14, 40, .55), rgba(6, 14, 40, .78)), url(../art/uikit/night_bg.webp) center / cover !important;
+  color: var(--q4-tx); padding: 0 !important; overflow: hidden !important; font-family: inherit; }
+.qm4 .qm4-tabs { position: absolute; left: 22px; right: 22px; top: 60px; height: 40px; display: flex; gap: 12px; align-items: center; z-index: 3; }
+.qm4 .qm4-t { flex: 0 0 150px; height: 38px; border-radius: 20px; border: 1.5px solid var(--q4-bd); background: linear-gradient(180deg, rgba(24, 48, 96, .92), rgba(10, 24, 58, .92));
+  color: #cfe8ff; font-weight: 800; font-size: 15px; position: relative; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12); }
+.qm4 .qm4-t.on { background: linear-gradient(180deg, #6ff0ff, #18a6e6); color: #04233f; border-color: #bff6ff; box-shadow: 0 0 14px rgba(70, 214, 255, .6); }
+.qm4.qm4-ach .qm4-t.on { background: linear-gradient(180deg, #ffe58a, #f2b21c); color: #3a2200; border-color: #fff1b8; box-shadow: 0 0 14px rgba(255, 210, 80, .55); }
+.qm4 .qm4-t .dot, .qm4 .qm4-g .dot { position: absolute; top: 3px; right: 8px; width: 9px; height: 9px; border-radius: 50%; background: #ff4a4a; box-shadow: 0 0 6px #ff4a4a; }
+.qm4 .qm4-all { margin-left: auto; height: 36px; padding: 0 16px; border-radius: 18px; border: 1.5px solid #bff6ff; background: linear-gradient(180deg, #1d6fb0, #0b3f7a); color: #e9fbff; font-weight: 800; font-size: 14px; display: flex; align-items: center; gap: 6px; opacity: .55; }
+.qm4 .qm4-all.on { opacity: 1; box-shadow: 0 0 12px rgba(70, 214, 255, .55); }
+.qm4 .qm4-all img { width: 22px; height: 22px; object-fit: contain; }
+.qm4 .qm4-body { position: absolute; left: 18px; right: 18px; top: 110px; bottom: 12px; display: flex; gap: 12px; }
+.qm4 .qm4-panel { background: var(--q4-bg); border: 1.5px solid var(--q4-bd); border-radius: 14px; box-shadow: inset 0 0 18px rgba(70, 160, 255, .12), 0 4px 16px rgba(0, 0, 0, .35); backdrop-filter: blur(2px); }
+.qm4 img { pointer-events: none; }
+/* thanh tiến độ */
+.qm4 .qm4-bar { position: relative; height: 8px; border-radius: 6px; background: rgba(0, 10, 30, .75); border: 1px solid rgba(110, 190, 255, .25); overflow: hidden; }
+.qm4 .qm4-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; background: linear-gradient(90deg, #1aa7ff, #6ff0ff); box-shadow: 0 0 8px rgba(70, 214, 255, .7); }
+.qm4 .qm4-bar.big { height: 12px; }
+/* nút */
+.qm4 .qm4-b { height: 28px; min-width: 84px; border-radius: 15px; font-weight: 800; font-size: 13.5px; border: 1.5px solid; padding: 0 10px; }
+.qm4 .qm4-b.go { background: linear-gradient(180deg, #2aa8ff, #0a5fc0); border-color: #9fe2ff; color: #fff; }
+.qm4 .qm4-b.go2 { background: linear-gradient(180deg, #0b3f74, #0a2c56); border-color: var(--q4-cy); color: #c9f4ff; box-shadow: 0 0 10px rgba(70, 214, 255, .5); }
+.qm4 .qm4-b.gold { background: linear-gradient(180deg, #ffe17a, #f0a81a); border-color: #fff0b0; color: #3a2000; box-shadow: 0 0 10px rgba(255, 200, 60, .55); }
+.qm4 .qm4-b.off { background: rgba(120, 140, 170, .35); border-color: rgba(180, 200, 230, .35); color: #c8d4e4; }
+.qm4 .qm4-chip { display: inline-flex; align-items: center; position: relative; width: 30px; height: 30px; border-radius: 7px; background: linear-gradient(180deg, #2a5aa0, #14306a); border: 1px solid rgba(140, 210, 255, .55); justify-content: center; margin-right: 4px; }
+.qm4 .qm4-chip img { width: 24px; height: 24px; object-fit: contain; }
+.qm4 .qm4-chip i { position: absolute; right: 1px; bottom: -2px; font-style: normal; font-size: 10px; font-weight: 900; color: #fff; text-shadow: 0 0 3px #000, 0 0 2px #000; }
+/* ---- Chính tuyến */
+.qm4 .qm4-mq { flex: 1; padding: 10px 12px 10px 14px; display: flex; flex-direction: column; }
+.qm4 .qm4-chh { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.qm4 .qm4-chh img { width: 44px; height: 44px; object-fit: contain; }
+.qm4 .qm4-chh b { font-size: 20px; color: #fff; white-space: nowrap; }
+.qm4 .qm4-chh b + .qm4-bar { flex: 0 0 300px; }
+.qm4 .qm4-mrows { flex: 1; display: flex; flex-direction: column; gap: 6px; overflow-y: auto; padding-left: 26px; position: relative; }
+.qm4 .qm4-mrows::before { content: ''; position: absolute; left: 10px; top: 14px; bottom: 14px; width: 2px; background: rgba(110, 200, 255, .35); }
+.qm4 .qm4-mrow { position: relative; display: flex; align-items: center; gap: 10px; height: 46px; flex: 0 0 46px; padding: 0 10px; border-radius: 10px; background: rgba(20, 44, 92, .72); border: 1px solid rgba(110, 190, 255, .28); }
+.qm4 .qm4-mrow.cur { background: linear-gradient(90deg, rgba(30, 110, 170, .85), rgba(18, 60, 120, .85)); border-color: var(--q4-cy); box-shadow: 0 0 12px rgba(70, 214, 255, .5); }
+.qm4 .qm4-mrow.lock { opacity: .72; }
+.qm4 .qm4-st { position: absolute; left: -26px; width: 22px; height: 22px; border-radius: 50%; border: 2px solid rgba(140, 220, 255, .8); background: #0a2448; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #8ff0ff; }
+.qm4 .qm4-mrow.cur .qm4-st { background: radial-gradient(circle, #8ff6ff 0 35%, #0a2448 40%); box-shadow: 0 0 8px var(--q4-cy); }
+.qm4 .qm4-st img { width: 16px; height: 16px; }
+.qm4 .qm4-mrow .qm4-ic, .qm4 .qm4-row .qm4-ic { width: 36px; height: 36px; object-fit: contain; flex: 0 0 36px; }
+.qm4 .qm4-mrow .qm4-nm { flex: 0 0 240px; font-size: 15px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qm4 .qm4-chips { flex: 0 0 104px; display: flex; }
+.qm4 .qm4-un { flex: 1; font-size: 12.5px; color: #bcd6f0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qm4 .qm4-un em { font-style: normal; color: var(--q4-gd); }
+.qm4 .qm4-n { font-size: 13px; color: #dfefff; white-space: nowrap; min-width: 54px; text-align: right; }
+.qm4 .qm4-ok { width: 24px; height: 24px; border-radius: 50%; border: 2px solid #7ff0a6; color: #7ff0a6; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+.qm4 .qm4-sage { flex: 0 0 300px; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 14px; overflow: hidden; }
+.qm4 .qm4-sage > img { height: 66%; object-fit: contain; filter: drop-shadow(0 0 14px rgba(120, 200, 255, .55)); }
+.qm4 .qm4-bub { position: absolute; top: 18px; left: 18px; right: 18px; background: #fff; color: #10233f; border-radius: 22px; padding: 12px 14px; font-weight: 800; font-size: 16px; text-align: center; box-shadow: 0 4px 12px rgba(0, 0, 0, .35); }
+.qm4 .qm4-bub::after { content: ''; position: absolute; left: 50%; bottom: -12px; border: 8px solid transparent; border-top-color: #fff; transform: translateX(-50%); }
+.qm4 .qm4-plate { margin-top: 6px; padding: 6px 22px; border-radius: 16px; background: linear-gradient(180deg, #123468, #0a1e44); border: 1.5px solid var(--q4-gd); color: #fff; font-size: 16px; }
+/* ---- Ngày / Tuần */
+.qm4.qm4-day .qm4-body, .qm4.qm4-week .qm4-body { flex-direction: column; gap: 8px; }
+.qm4 .qm4-act { flex: 0 0 86px; position: relative; padding: 8px 18px; display: flex; align-items: center; gap: 16px; }
+.qm4 .qm4-ah { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+.qm4 .qm4-ah img { width: 46px; height: 46px; object-fit: contain; }
+.qm4 .qm4-ah b { font-size: 19px; color: #fff; display: block; }
+.qm4 .qm4-ah small { font-size: 12px; color: #a9cdee; }
+.qm4 .qm4-act.day .qm4-ah { flex-direction: row; } .qm4 .qm4-act.day .qm4-ah b + small { margin-left: -4px; }
+.qm4 .qm4-rf { position: absolute; right: 16px; top: -26px; font-size: 13px; color: #d8ecff; }
+.qm4 .qm4-track { flex: 1; position: relative; height: 70px; margin: 0 40px 0 20px; }
+.qm4 .qm4-track .qm4-bar { position: absolute; left: 0; right: 0; bottom: 14px; height: 10px; }
+.qm4 .qm4-tk0 { position: absolute; left: -10px; bottom: 4px; width: 26px; height: 22px; border-radius: 11px; background: #0a2a54; border: 1px solid var(--q4-cy); font-size: 12px; text-align: center; line-height: 20px; }
+.qm4 .qm4-chest { position: absolute; bottom: 0; transform: translateX(-50%); width: 62px; height: 70px; background: none; border: 0; padding: 0; }
+.qm4 .qm4-chest img { width: 50px; height: 50px; object-fit: contain; display: block; margin: 0 auto; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .5)); }
+.qm4 .qm4-chest.got img { filter: grayscale(.7) brightness(.8); }
+.qm4 .qm4-chest.ready img { animation: q4bob 1s ease-in-out infinite; filter: drop-shadow(0 0 10px #ffd35a); }
+@keyframes q4bob { 50% { transform: translateY(-4px); } }
+.qm4 .qm4-chest span { display: block; margin: -4px auto 0; width: 42px; height: 20px; border-radius: 10px; background: #0a2a54; border: 1px solid var(--q4-cy); font-size: 12px; font-weight: 800; color: #fff; line-height: 18px; }
+.qm4 .qm4-list { flex: 1; padding: 8px 12px; display: flex; flex-direction: column; gap: 5px; overflow-y: auto; }
+.qm4 .qm4-row { display: flex; align-items: center; gap: 12px; height: 38px; flex: 0 0 38px; padding: 0 10px; border-radius: 9px; background: rgba(20, 44, 92, .7); border: 1px solid rgba(110, 190, 255, .22); }
+.qm4 .qm4-row.done { border-color: rgba(255, 211, 90, .6); }
+.qm4 .qm4-row.got { opacity: .66; }
+.qm4 .qm4-row .qm4-ic { width: 32px; height: 32px; flex: 0 0 32px; }
+.qm4 .qm4-row .qm4-nm { flex: 0 0 300px; font-size: 14.5px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qm4 .qm4-pt { flex: 0 0 76px; font-weight: 900; color: var(--q4-cy); font-size: 14px; }
+.qm4 .qm4-pt.w { color: var(--q4-gd); display: flex; align-items: center; gap: 3px; flex: 0 0 64px; }
+.qm4 .qm4-pt.w img { width: 20px; height: 20px; }
+.qm4 .qm4-row .qm4-bar { flex: 1; }
+.qm4 .qm4-row .qm4-n { flex: 0 0 74px; }
+.qm4 .qm4-row .qm4-b { flex: 0 0 96px; }
+.qm4 .qm4-hint { text-align: center; color: #ffd98a; font-style: italic; font-size: 13.5px; margin-top: 4px; }
+.qm4.qm4-week .qm4-row .qm4-nm { flex-basis: 330px; }
+/* ---- Thành tựu */
+.qm4 .qm4-gl { flex: 0 0 170px; padding: 10px 8px; display: flex; flex-direction: column; gap: 8px; }
+.qm4 .qm4-g { position: relative; height: 58px; border-radius: 10px; border: 1.5px solid rgba(110, 190, 255, .3); background: rgba(16, 38, 82, .8); display: flex; align-items: center; gap: 8px; padding: 0 8px; color: #e6f3ff; text-align: left; }
+.qm4 .qm4-g.on { border-color: var(--q4-cy); background: linear-gradient(90deg, rgba(30, 110, 170, .9), rgba(14, 50, 104, .9)); box-shadow: 0 0 10px rgba(70, 214, 255, .45); }
+.qm4 .qm4-g img { width: 34px; height: 34px; object-fit: contain; }
+.qm4 .qm4-g b { flex: 1; font-size: 13.5px; line-height: 1.15; }
+.qm4 .qm4-g small { font-size: 13px; color: #fff; font-weight: 800; }
+.qm4 .qm4-ar { flex: 1; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.qm4 .qm4-ahd { flex: 0 0 64px; display: flex; align-items: center; padding: 0 18px; background: linear-gradient(90deg, rgba(16, 60, 120, .9), rgba(10, 30, 70, .6)); }
+.qm4 .qm4-ahd b { font-size: 26px; color: #fff; }
+.qm4 .qm4-ahd em { font-style: normal; color: var(--q4-cy); margin-left: 8px; }
+.qm4 .qm4-av { margin-left: auto; width: 54px; height: 54px; border-radius: 50%; overflow: hidden; border: 2px solid var(--q4-gd); background: #0a2448; }
+.qm4 .qm4-av img, .qm4 .qm4-av video { width: 100%; height: 100%; object-fit: cover; }
+.qm4 .qm4-acards { flex: 1; display: flex; flex-direction: column; gap: 8px; overflow-y: auto; padding-right: 4px; }
+.qm4 .qm4-acard { flex: 0 0 72px; display: flex; align-items: center; gap: 12px; padding: 0 14px; }
+.qm4 .qm4-acard.ready { border-color: var(--q4-cy); box-shadow: 0 0 12px rgba(70, 214, 255, .35); }
+.qm4 .qm4-acard.all { opacity: .7; }
+.qm4 .qm4-med { width: 52px; height: 52px; border-radius: 50%; flex: 0 0 52px; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle, #1c3c74, #0a1c40); border: 2px solid #c9a24a; box-shadow: 0 0 6px rgba(255, 210, 120, .4); }
+.qm4 .qm4-med img { width: 38px; height: 38px; object-fit: contain; }
+.qm4 .qm4-am { flex: 1; min-width: 0; }
+.qm4 .qm4-am b { display: block; font-size: 16.5px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qm4 .qm4-am small { display: block; font-size: 13px; color: var(--q4-cy); margin: 1px 0 5px; }
+.qm4 .qm4-tiers { display: flex; gap: 4px; flex: 0 0 auto; }
+.qm4 .qm4-tiers img { width: 24px; height: 24px; object-fit: contain; filter: grayscale(.9) brightness(.65); }
+.qm4 .qm4-tiers img.lit { filter: none; }
+.qm4 .qm4-acard .qm4-n { flex: 0 0 90px; }
+.qm4 .qm4-rw { flex: 0 0 120px; display: flex; align-items: center; gap: 4px; justify-content: center; }
+.qm4 .qm4-rw img { width: 48px; height: 48px; object-fit: contain; }
+.qm4 .qm4-title { font-style: normal; font-size: 12px; font-weight: 800; color: #fff3c4; padding: 4px 8px; border-radius: 8px; background: linear-gradient(180deg, #a3301e, #5e1408); border: 1.5px solid #ffcf5a; white-space: nowrap; }
+.qm4 .qm4-acard .qm4-b { flex: 0 0 96px; height: 34px; border-radius: 17px; font-size: 15px; }
+/* khung logic của game 960×540 -> thu phần thân về đúng tỉ lệ mẫu */
+.qm4 .qm4-tabs, .qm4 .qm4-body { zoom: .88; }
+.qm4 .qm4-tabs { top: 66px; left: 22px; right: 22px; }
+.qm4 .qm4-body { top: 120px; left: 18px; right: 18px; bottom: 10px; }
+.qm4 .qm4-mq { min-width: 0; overflow: hidden; }
+/* khung thật của game 1080×540 (2:1): nén chiều cao để đủ 10 dòng */
+.qm4 .qm4-mrow { height: 38px; flex-basis: 38px; }
+.qm4 .qm4-mrows { gap: 4px; }
+.qm4 .qm4-chh { margin-bottom: 4px; } .qm4 .qm4-chh img { width: 38px; height: 38px; }
+.qm4 .qm4-act { flex-basis: 74px; }
+.qm4 .qm4-track { height: 62px; } .qm4 .qm4-chest { height: 62px; } .qm4 .qm4-chest img { width: 44px; height: 44px; }
+.qm4 .qm4-list { gap: 4px; padding: 6px 12px; }
+.qm4 .qm4-row { height: 34px; flex-basis: 34px; }
+.qm4 .qm4-hint { margin-top: 0; font-size: 13px; }
+.qm4 .qm4-acard { flex-basis: 66px; }
+.qm4 .qm4-ahd { flex-basis: 56px; }
+.qm4 .qm4-g { height: 54px; }
+.qm4 .qm4-sage > img { height: 62%; }
+/* chữ to hơn cho giống mẫu */
+.qm4 .qm4-t { font-size: 17px; }
+.qm4 .qm4-row .qm4-nm { font-size: 16.5px; flex-basis: 330px; }
+.qm4.qm4-week .qm4-row .qm4-nm { flex-basis: 360px; }
+.qm4 .qm4-pt { font-size: 16px; flex-basis: 90px; }
+.qm4 .qm4-row .qm4-n { font-size: 15px; flex-basis: 80px; }
+.qm4 .qm4-row .qm4-bar { flex: 0 1 380px; margin-left: auto; }
+.qm4 .qm4-row .qm4-b, .qm4 .qm4-mrow .qm4-b { font-size: 15px; height: 28px; min-width: 104px; }
+.qm4 .qm4-mrow .qm4-nm { font-size: 16.5px; flex-basis: 270px; }
+.qm4 .qm4-un { font-size: 14px; } .qm4 .qm4-n { font-size: 15px; }
+.qm4 .qm4-chip { width: 34px; height: 34px; } .qm4 .qm4-chip img { width: 28px; height: 28px; } .qm4 .qm4-chip i { font-size: 11px; }
+.qm4 .qm4-chips { flex-basis: 118px; }
+.qm4 .qm4-ah b { font-size: 21px; } .qm4 .qm4-ah small { font-size: 14px; }
+.qm4 .qm4-gl { flex-basis: 200px; } .qm4 .qm4-g b { font-size: 16px; } .qm4 .qm4-g small { font-size: 15px; } .qm4 .qm4-g img { width: 38px; height: 38px; }
+.qm4 .qm4-am b { font-size: 19px; } .qm4 .qm4-am small { font-size: 15px; }
+.qm4 .qm4-ahd b { font-size: 30px; }
+.qm4 .qm4-acard .qm4-n { font-size: 16px; } .qm4 .qm4-tiers img { width: 28px; height: 28px; }
+.qm4 .qm4-bub { font-size: 18px; } .qm4 .qm4-plate { font-size: 18px; }
+.qm4 .qm4-chh b { font-size: 23px; }
+/* cảnh núi rừng mờ sau lưng Thái Bạch Kim Tinh */
+.qm4 .qm4-sage::before { content: ''; position: absolute; inset: 0; background: url(../art/uikit/qm4/sage_bg.webp) center / cover no-repeat; opacity: .55; filter: blur(1.2px) saturate(.9);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.35) 0%, #000 35%, #000 80%, rgba(0,0,0,.6) 100%); mask-image: linear-gradient(180deg, rgba(0,0,0,.35) 0%, #000 35%, #000 80%, rgba(0,0,0,.6) 100%); border-radius: 14px; }
+.qm4 .qm4-sage > * { position: relative; z-index: 1; }
+.qm4 .qm4-sage .qm4-bub { position: absolute; z-index: 2; }
+.qm4 .qm4-sage::before { opacity: .95; filter: blur(.6px) brightness(1.35) saturate(1.05); }
+.qm4 .qm4-sage { background: rgba(10, 26, 62, .35); }
