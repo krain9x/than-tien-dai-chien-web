@@ -1,0 +1,7 @@
+Nhạc nền:
+- bgm_home.mp3   : "Shenxian" – PeriTune – https://peritune.com/blog/2020/06/05/shenxian/
+- bgm_login.mp3  : "Folk_Chinese" – PeriTune – https://peritune.com/blog/2018/01/14/folk_chinese/
+- bgm_battle.mp3 : "Wuxia2 (Orchestra)" – PeriTune – https://peritune.com/blog/2018/10/13/wuxia2/
+- bgm_boss.mp3   : "EpicBattle_Deity" – PeriTune – https://peritune.com/blog/2022/05/09/epicbattle_deity/
+  PeriTune: dùng thương mại được, ghi nguồn tuỳ chọn (bài trước 3/2026: CC BY 4.0 kèm ngoại lệ của tác giả). Music by PeriTune (peritune.com)
+- bgm_story.mp3  : "Lunar New Year – Chinese Epic Cinematic Music" – FASSounds – Pixabay Content License – https://pixabay.com/music/china-lunar-new-year-chinese-epic-cinematic-music-280690/
