@@ -1,0 +1,129 @@
+/* ===== 9/12 · Sự Kiện Tuần mẫu 3 (H1–H6): kính xanh đậm, khung vàng, băng cuộn tiêu đề ===== */
+html body #ui .screen.ew9.ew3 { color: #fff; }
+html body #ui .screen.ew9.ew3::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6, 14, 40, .1), rgba(6, 14, 40, .45)); pointer-events: none; }
+/* tab sự kiện */
+html body #ui .screen.ew3 .ew-tabs { top: 50px; gap: 8px; }
+html body #ui .screen.ew3 .ew-tabs button { height: 32px; border-radius: 16px; border: 1.5px solid rgba(108, 196, 255, .55); background: linear-gradient(180deg, rgba(24, 48, 96, .95), rgba(10, 24, 58, .95)); color: #dff1ff; font-size: 13.5px; box-shadow: none; }
+html body #ui .screen.ew3 .ew-tabs button.on { background: linear-gradient(180deg, #ffe58a, #f2b21c); color: #3a2200; border-color: #fff1b8; box-shadow: 0 0 10px rgba(255, 211, 77, .7); }
+/* băng cuộn tiêu đề */
+html body #ui .screen.ew3 .ew-title { top: 82px; height: 60px; }
+html body #ui .screen.ew3 .ew-title h2 { background: url(../art/uikit/arena/td_banner.webp) center / 100% 100% no-repeat; padding: 8px 74px 14px; font-size: 23px; color: #6a2a06; text-shadow: 0 1px 0 #fff3c0; }
+html body #ui .screen.ew3 .ew-days { padding: 1px 12px; border-radius: 10px; background: linear-gradient(180deg, #ff6a5a, #c8221a); color: #fff; font: 800 11.5px 'Baloo 2', sans-serif; border: 1px solid #ffd0a0; }
+/* khung chính */
+html body #ui .screen.ew3 .ew-main { top: 146px; background: rgba(10, 26, 62, .86) !important; border: 2px solid #e6b95c !important; box-shadow: 0 0 0 1.5px rgba(255, 230, 160, .35), 0 0 18px rgba(70, 160, 255, .3) !important; border-radius: 18px; }
+html body #ui .screen.ew3 .ew-cur b { color: #fff; } html body #ui .screen.ew3 .ew-cur small { color: #bcd8f5; }
+/* cột phải: boss */
+html body #ui .screen.ew3 .ew-boss { background: linear-gradient(180deg, rgba(22, 40, 90, .95), rgba(10, 22, 56, .95)) !important; border: 2px solid #e6b95c !important; border-radius: 18px; box-shadow: 0 0 16px rgba(70, 160, 255, .3) !important; }
+html body #ui .screen.ew3 .ew-boss h4 { background: url(../art/uikit/arena/name_banner.webp) center / 100% 100% no-repeat; color: #fff; padding: 4px 34px 8px; text-shadow: 0 1px 2px #000; }
+html body #ui .screen.ew3 .ew-boss b { color: #ffe27a; } html body #ui .screen.ew3 .ew-boss small { color: #bcd8f5; }
+html body #ui .screen.ew3 .ew-links .btn { border-radius: 12px !important; font-weight: 900; }
+html body #ui .screen.ew3 .ew-links #evShop { background: linear-gradient(180deg, #ffe17a, #f0a81a) !important; color: #3a2000 !important; border: 2px solid #fff0b0 !important; }
+html body #ui .screen.ew3 .ew-links #evRank { background: linear-gradient(180deg, #34c8a8, #12866e) !important; color: #fff !important; border: 2px solid #a8ffe8 !important; }
+html body #ui .screen.ew3 .ew-score { background: rgba(10, 26, 62, .9); border: 1.5px solid rgba(108, 196, 255, .5); border-radius: 12px; }
+
+/* ===== H1: Tây Thiên Thỉnh Kinh — bản đồ đi cờ ===== */
+html body #ui .screen.ew3.ew-thinhkinh .ew-main { top: 82px; padding: 6px !important; display: flex; flex-direction: column; gap: 6px; flex-wrap: nowrap; }
+html body #ui .screen.ew3.ew-thinhkinh .ew-title { left: calc(24px + var(--sal)); right: auto; width: 360px; top: 84px; z-index: 4; }
+html body #ui .screen.ew3.ew-thinhkinh .ew-cur { display: none; }
+.ek-map { position: relative; flex: 1; min-height: 0; border-radius: 12px; overflow: hidden; }
+.ek-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.ek-map::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6, 14, 40, .35), transparent 30%, transparent 75%, rgba(6, 14, 40, .3)); pointer-events: none; }
+.ek-road { position: absolute; left: 0; top: 8%; width: 100%; height: 90%; overflow: visible; z-index: 1; }
+.ek-road path { fill: none; stroke: #b5832a; stroke-width: 26; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; filter: drop-shadow(0 3px 3px rgba(0, 0, 0, .45)); }
+.ek-road path.l2 { stroke: #f6dc9a; stroke-width: 18; filter: none; }
+.ek-map .ek-t, .ek-map .ek-lbl, .ek-map .ek-tok { position: absolute; transform: translate(-50%, -50%); margin-top: calc(8px + 0px); z-index: 2; }
+.ek-map > .ek-t, .ek-map > .ek-lbl, .ek-map > .ek-tok { top: 0; }
+.ek-t { width: 46px; height: 46px; border-radius: 50%; background: radial-gradient(circle at 50% 35%, #fff6d8, #f0c870 60%, #b8842a); border: 2.5px solid #fff2b8; box-shadow: 0 3px 6px rgba(0, 0, 0, .45); display: flex; align-items: center; justify-content: center; }
+.ek-t img { width: 34px; height: 34px; object-fit: contain; margin-top: -10px; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .4)); }
+.ek-t b { position: absolute; bottom: -9px; left: 50%; transform: translateX(-50%); min-width: 24px; padding: 0 5px; border-radius: 9px; background: #3a2208; border: 1.5px solid #ffd35a; color: #fff; font: 900 12px/16px 'Baloo 2', sans-serif; text-align: center; }
+.ek-t.t-mon { background: radial-gradient(circle at 50% 35%, #e8d0ff, #9a5ad8 60%, #4a1a7a); border-color: #e0b8ff; }
+.ek-t.t-chest { background: radial-gradient(circle at 50% 35%, #fff8e0, #ffc94a 60%, #c07a10); }
+.ek-t.t-start { width: 52px; height: 52px; }
+.ek-t.past { filter: saturate(.55) brightness(.85); }
+.ek-t.on { box-shadow: 0 0 0 3px #fff, 0 0 18px 6px rgba(255, 220, 90, .9); animation: ekPulse 1.4s ease-in-out infinite; }
+@keyframes ekPulse { 50% { box-shadow: 0 0 0 3px #fff, 0 0 26px 10px rgba(255, 220, 90, .6); } }
+.ek-lbl { padding: 1px 10px; border-radius: 8px; background: linear-gradient(180deg, #e0483a, #9a1a12); border: 1.5px solid #ffd0a0; color: #fff; font: 900 12px 'Baloo 2', sans-serif; white-space: nowrap; pointer-events: none; z-index: 3 !important; }
+.ek-lbl.s { margin-top: 44px !important; } .ek-lbl.e { margin-top: -40px !important; }
+.ek-tok { width: 96px; height: auto; margin-top: -26px !important; z-index: 4 !important; transition: left .24s ease, top .24s ease; filter: drop-shadow(0 4px 4px rgba(0, 0, 0, .5)); pointer-events: none; }
+/* các ô/nhãn/quân đặt theo % của khung đường (top 8%, cao 90%) */
+.ek-map > .ek-t, .ek-map > .ek-lbl, .ek-map > .ek-tok { translate: 0 0; }
+/* thanh dưới */
+.ek-bar { flex: none; display: flex; align-items: center; gap: 12px; height: 64px; padding: 0 12px; border-radius: 12px; background: linear-gradient(180deg, rgba(22, 40, 90, .95), rgba(10, 22, 56, .95)); border: 1.5px solid rgba(230, 185, 92, .7); }
+.ek-cur { display: flex; flex-direction: column; min-width: 150px; } .ek-cur b { font: 900 16px 'Baloo 2', sans-serif; color: #fff; } .ek-cur small { font: 700 12px 'Baloo 2', sans-serif; color: #bcd8f5; }
+.ek-roll { position: relative; display: flex; align-items: center; gap: 6px; height: 54px; padding: 0 18px 0 8px; border-radius: 28px; border: 2.5px solid #fff0b0; background: linear-gradient(180deg, #ffe17a, #f0a81a); color: #3a2000; cursor: pointer; box-shadow: 0 0 14px rgba(255, 200, 60, .7); animation: ekGlow 1.8s ease-in-out infinite; }
+.ek-roll:disabled { animation: none; filter: grayscale(.7); opacity: .8; }
+@keyframes ekGlow { 50% { box-shadow: 0 0 24px rgba(255, 210, 80, 1); } }
+.ek-roll img { width: 50px; height: 50px; object-fit: contain; margin-top: -8px; }
+.ek-roll b { display: flex; flex-direction: column; font: 900 17px/1.05 'Baloo 2', sans-serif; } .ek-roll b small { font: 700 11px 'Baloo 2', sans-serif; }
+.ek-roll .ew-die { position: absolute; left: 22px; top: -14px; min-width: 22px; height: 22px; border-radius: 6px; background: #fff; color: #c8221a; font: 900 15px/22px 'Baloo 2', sans-serif; text-align: center; box-shadow: 0 2px 4px rgba(0, 0, 0, .4); }
+.ek-roll .ew-die:empty { display: none; }
+.ek-laps { flex: 1; min-width: 0; } .ek-laps h4 { margin: 0 0 2px; font: 800 12px 'Baloo 2', sans-serif; color: #ffe27a; text-align: center; }
+.ek-laps > div { display: flex; gap: 6px; }
+.ek-lap { flex: 1; min-width: 0; height: 36px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 8px; border: 1.5px solid rgba(108, 196, 255, .45); background: rgba(10, 26, 62, .9); color: #fff; padding: 0 2px; }
+.ek-lap small { font: 800 10.5px/1 'Baloo 2', sans-serif; color: #dff1ff; } .ek-lap .ew-rw { display: flex; gap: 3px; font: 800 10px 'Baloo 2', sans-serif; white-space: nowrap; overflow: hidden; }
+.ek-lap .ew-rw .ic { width: 14px; height: 14px; }
+.ek-lap.ready { border-color: #ffd35a; box-shadow: 0 0 10px rgba(255, 211, 90, .8); background: linear-gradient(180deg, #5a4210, #3a2a08); }
+.ek-lap.done { opacity: .55; }
+/* đường và ô dùng chung khung toạ độ = toàn bản đồ */
+.ek-road { top: 0 !important; left: 0 !important; width: 100% !important; height: 100% !important; }
+.ek-map .ek-t, .ek-map .ek-lbl { margin-top: 0; }
+html body #ui .screen.ew3.ew-thinhkinh .ew-title { left: calc(12px + var(--sal)); right: calc(312px + var(--sar)); width: auto; top: 86px; height: 46px; }
+html body #ui .screen.ew3.ew-thinhkinh .ew-title h2 { font-size: 19px; padding: 5px 60px 11px; }
+html body #ui .screen.ew3.ew-thinhkinh .ew-days { position: absolute; margin-left: 330px; top: 12px; }
+.ek-lap:disabled { filter: none !important; opacity: 1; }
+.ek-lap.done:disabled { opacity: .55; }
+.ek-lbl.s { margin-top: 0 !important; margin-left: -72px; }
+/* ===== thẻ con chung (H2 Bàn Đào, H3 Phong Thần, H4 Hồ Yêu) ===== */
+html body #ui .screen.ew3 .ew-st, html body #ui .screen.ew3 .ew-m, html body #ui .screen.ew3 .ew-scroll, html body #ui .screen.ew3 .ew-feed, html body #ui .screen.ew3 .ew-side .ew-dice, html body #ui .screen.ew3 .ew-ms {
+  background: linear-gradient(180deg, rgba(30, 52, 112, .95), rgba(12, 26, 66, .95)) !important; border: 1.5px solid rgba(230, 185, 92, .75) !important; border-radius: 12px !important; box-shadow: inset 0 0 10px rgba(80, 170, 255, .18) !important; color: #fff !important; }
+html body #ui .screen.ew3 .ew-st *, html body #ui .screen.ew3 .ew-m *, html body #ui .screen.ew3 .ew-scroll *, html body #ui .screen.ew3 .ew-feed *, html body #ui .screen.ew3 .ew-side *, html body #ui .screen.ew3 .ew-ms h4 { color: #fff !important; -webkit-text-fill-color: #fff; text-shadow: none !important; }
+html body #ui .screen.ew3 .ew-st small, html body #ui .screen.ew3 .ew-feed small, html body #ui .screen.ew3 .ew-side small, html body #ui .screen.ew3 .ew-scroll small { color: #bcd8f5 !important; -webkit-text-fill-color: #bcd8f5; }
+html body #ui .screen.ew3 .ew-feed b, html body #ui .screen.ew3 .ew-ms h4, html body #ui .screen.ew3 .ew-scroll h4, html body #ui .screen.ew3 .ew-side .ew-dice > b { color: #ffe27a !important; -webkit-text-fill-color: #ffe27a; }
+html body #ui .screen.ew3 .ew-st.ready, html body #ui .screen.ew3 .ew-m.ready { border-color: #ffd35a !important; box-shadow: 0 0 12px rgba(255, 211, 90, .85) !important; background: linear-gradient(180deg, #5a4210, #3a2a08) !important; }
+html body #ui .screen.ew3 .ew-st.done, html body #ui .screen.ew3 .ew-m.done { opacity: .55; }
+html body #ui .screen.ew3 .ew-hr { background: rgba(10, 22, 56, .8) !important; border: 1px solid rgba(108, 196, 255, .4) !important; border-radius: 10px !important; }
+html body #ui .screen.ew3 .ew-btns .btn, html body #ui .screen.ew3 .ew-btns button { border-radius: 14px !important; font-weight: 900 !important; background: linear-gradient(180deg, #ffe17a, #f0a81a) !important; border: 2px solid #fff0b0 !important; color: #3a2000 !important; -webkit-text-fill-color: #3a2000; box-shadow: 0 0 10px rgba(255, 200, 60, .45) !important; }
+html body #ui .screen.ew3 .ew-btns .btn.red { background: linear-gradient(180deg, #ff6a5a, #c8221a) !important; color: #fff !important; -webkit-text-fill-color: #fff; border-color: #ffd0a0 !important; }
+html body #ui .screen.ew3 .ew-btns button:disabled { filter: grayscale(.6); opacity: .75; }
+html body #ui .screen.ew3 .ew-rw, html body #ui .screen.ew3 .ew-rw * { color: #fff !important; -webkit-text-fill-color: #fff; }
+html body #ui .screen.ew3.ew-bandao .ew-treeimg { filter: drop-shadow(0 0 18px rgba(255, 230, 140, .7)); }
+html body #ui .screen.ew3.ew-hoyeu .ew-main { background: rgba(40, 14, 60, .86) !important; border-color: #e6b95c !important; }
+
+/* ===== H5 Đổi thưởng + H6 Xếp hạng tuần (bảng nổi) ===== */
+html body #ui .modal.ew-modal.ew-modal .xfer { background: linear-gradient(180deg, rgba(18, 36, 84, .97), rgba(8, 18, 48, .97)) !important; border: 2.5px solid #e6b95c !important; border-radius: 20px !important; box-shadow: 0 0 0 2px rgba(255, 230, 160, .3), 0 0 26px rgba(70, 160, 255, .45) !important; color: #fff !important; }
+html body #ui .modal.ew-modal.ew-modal .xfer h3 { background: url(../art/uikit/arena/td_banner.webp) center / 100% 100% no-repeat !important; color: #6a2a06 !important; -webkit-text-fill-color: #6a2a06; padding: 8px 70px 14px !important; text-shadow: 0 1px 0 #fff3c0 !important; border: 0 !important; box-shadow: none !important; }
+html body #ui .modal.ew-modal.ew-modal .xfer .hint, html body #ui .modal.ew-modal.ew-modal .xfer .hint * { color: #dff1ff !important; -webkit-text-fill-color: #dff1ff; background: none !important; }
+html body #ui .modal.ew-modal.ew-modal .xfer .hint b { color: #ffe27a !important; -webkit-text-fill-color: #ffe27a; }
+html body #ui .modal.ew-modal.ew-modal .sh6-card { background: linear-gradient(180deg, rgba(30, 52, 112, .96), rgba(12, 26, 66, .96)) !important; border: 1.5px solid rgba(230, 185, 92, .8) !important; border-radius: 12px !important; box-shadow: inset 0 0 12px rgba(80, 170, 255, .2) !important; }
+html body #ui .modal.ew-modal.ew-modal .sh6-card::before, html body #ui .modal.ew-modal.ew-modal .sh6-card::after { display: none !important; }
+html body #ui .modal.ew-modal.ew-modal .sh6-card b { color: #fff !important; -webkit-text-fill-color: #fff; text-shadow: none !important; }
+html body #ui .modal.ew-modal.ew-modal .sh6-card small { color: #bcd8f5 !important; -webkit-text-fill-color: #bcd8f5; background: rgba(0, 0, 0, .3) !important; border-radius: 8px; padding: 0 8px; }
+html body #ui .modal.ew-modal.ew-modal .sh6-buy { background: linear-gradient(180deg, #ffe17a, #f0a81a) !important; border: 2px solid #fff0b0 !important; border-radius: 12px !important; color: #fff !important; -webkit-text-fill-color: #fff; font-weight: 900 !important; text-shadow: 0 1px 2px rgba(90, 40, 0, .9) !important; }
+html body #ui .modal.ew-modal.ew-modal .sh6-buy:disabled { filter: grayscale(.55); opacity: .8; }
+html body #ui .modal.ew-modal.ew-modal .sh6-card.sold { opacity: .5; }
+html body #ui .modal.ew-modal.ew-modal .res-btns .btn { background: linear-gradient(180deg, #34c8a8, #12866e) !important; border: 2px solid #a8ffe8 !important; color: #fff !important; -webkit-text-fill-color: #fff; border-radius: 14px !important; font-weight: 900; }
+html body #ui .modal.ew-modal.ew-modal .ew-rl, html body #ui .modal.ew-modal.ew-modal .ew-rr { background: rgba(10, 22, 56, .85) !important; border: 1.5px solid rgba(108, 196, 255, .45) !important; border-radius: 12px !important; }
+html body #ui .modal.ew-modal.ew-modal .ew-rr h4 { color: #ffe27a !important; -webkit-text-fill-color: #ffe27a; }
+html body #ui .modal.ew-modal.ew-modal .ew-rrw { background: linear-gradient(90deg, rgba(30, 52, 112, .95), rgba(14, 28, 72, .95)) !important; border: 1px solid rgba(230, 185, 92, .6) !important; border-radius: 10px !important; color: #fff !important; }
+html body #ui .modal.ew-modal.ew-modal .ew-rrw *, html body #ui .modal.ew-modal.ew-modal .ew-rrow * { color: #fff !important; -webkit-text-fill-color: #fff; }
+html body #ui .modal.ew-modal.ew-modal .ew-rrow { background: rgba(20, 40, 90, .7) !important; border-bottom: 1px solid rgba(110, 190, 255, .2) !important; border-radius: 8px; }
+html body #ui .modal.ew-modal.ew-modal .ew-rrow span { color: #ffd35a !important; -webkit-text-fill-color: #ffd35a; }
+html body #ui .modal.ew-modal.ew-modal .ew-rrow.me { background: linear-gradient(90deg, #3a2a08, #6a4a12, #3a2a08) !important; border: 1.5px solid #ffd35a !important; }
+html body #ui .modal.ew-modal.ew-modal .ew-rrow i { font-size: 0 !important; width: 30px; height: 30px; background: center / contain no-repeat; display: inline-flex; align-items: center; justify-content: center; }
+html body #ui .modal.ew-modal.ew-modal .ew-rrow i.n1 { background-image: url(../art/uikit/arena/medal1.webp) !important; }
+html body #ui .modal.ew-modal.ew-modal .ew-rrow i.n2 { background-image: url(../art/uikit/arena/medal2.webp) !important; }
+html body #ui .modal.ew-modal.ew-modal .ew-rrow i.n3 { background-image: url(../art/uikit/arena/medal3.webp) !important; }
+html body #ui .modal.ew-modal.ew-modal .ew-rrow i.n4 { font-size: 14px !important; color: #ffd35a !important; -webkit-text-fill-color: #ffd35a; font-style: normal; font-weight: 900; }
+html body #ui .modal.ew-modal.ew-modal .rk8-empty { background: none !important; border: 0 !important; color: #dff1ff !important; -webkit-text-fill-color: #dff1ff; }
+
+html body #ui .modal.ew-modal.ew-modal .ew-rrow i { background-color: transparent !important; border: 0 !important; box-shadow: none !important; }
+html body #ui .modal.ew-modal.ew-modal .xfer h3, html body #ui .screen.ew3 .ew-boss h4 { background: url(../art/uikit/arena/td_banner.webp) center / 100% 100% no-repeat !important; color: #5a2206 !important; -webkit-text-fill-color: #5a2206; font-weight: 900 !important; text-shadow: 0 1px 0 #fff3c0 !important; }
+html body #ui .screen.ew3 .ew-boss h4 { padding: 6px 40px 12px !important; }
+html body #ui .modal.ew-modal.ew-modal .sh6-img { background: radial-gradient(circle, rgba(90, 170, 255, .35), transparent 70%) !important; border: 0 !important; }
+html body #ui .modal.ew-modal.ew-modal .xfer { margin-top: 22px !important; max-height: calc(100% - 34px) !important; overflow-y: auto; padding-top: 6px !important; }
+html body #ui .modal.ew-modal.ew-modal .sh6-card { padding-top: 6px !important; padding-bottom: 6px !important; }
+html body #ui .modal.ew-modal.ew-modal .xfer { overflow: visible !important; margin-top: 30px !important; }
+/* chữ trên băng cuộn: trắng viền tối cho rõ */
+html body #ui .screen.ew3 .ew-title h2, html body #ui .screen.ew3 .ew-boss h4, html body #ui .modal.ew-modal.ew-modal .xfer h3 {
+  color: #fff !important; -webkit-text-fill-color: #fff !important;
+  text-shadow: 0 0 2px #3a1400, 1px 1px 0 #3a1400, -1px 1px 0 #3a1400, 1px -1px 0 #3a1400, -1px -1px 0 #3a1400, 0 2px 4px rgba(0, 0, 0, .6) !important; }
