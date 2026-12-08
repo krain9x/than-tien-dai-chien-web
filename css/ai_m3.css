@@ -52,3 +52,7 @@ html body #ui#ui .screen.lu6 .lu6-side.lu6-side::before { content: '' !important
 html body #ui#ui .screen.lu6 .lu6-side.lu6-side { isolation: isolate !important; z-index: 3; }
 html body #ui#ui .screen.lu6 .lu6-side.lu6-side::before { display: none !important; }
 html body .modal.cp-modal .cp-list::after { display: none !important; }
+/* 9/12 QA: hướng dẫn chọn công pháp không chặn thẻ — lớp phủ cho bấm xuyên, chỉ hộp chữ nhận chạm */
+html body .coach.pass { pointer-events: none !important; background: none !important; }
+html body .coach.pass .coach-box, html body .coach.pass .coach-btns button { pointer-events: auto !important; }
+html body .coach.pass .coach-hole { box-shadow: 0 0 0 4px #ffd35a, 0 0 26px 8px rgba(255, 211, 90, .8) !important; background: none !important; }
