@@ -106,3 +106,37 @@ html body .home4.h4-v3 > .h4-quick { bottom: 70px !important; }
 :root.ui2[data-theme] .home4.h4-v3 .h4-track em { white-space: nowrap !important; flex: none !important; }
 :root.ui2[data-theme] .home4.h4-v3 .h4-track { width: 340px !important; max-width: 340px !important; }
 :root.ui2[data-theme] .home4.h4-v3 .h4-track em { font-size: 12.5px !important; }
+
+/* ===== 9/12 · Đợt 1 theo báo cáo AAA: nút bị cắt, chữ đè, tên cắt, chữ khó đọc ===== */
+/* Bí Cảnh: thu banner để nút Khiêu chiến nằm trọn trong màn */
+html body #ui .screen.tr-bc .bc8-tiers > * { min-height: 0 !important; padding-top: 3px !important; padding-bottom: 3px !important; }
+html body #ui .screen.tr-bc .bc8-go { margin-bottom: 12px !important; }
+/* Cây Tiền: cây nhỏ lại, nút lắc nằm trọn */
+html body #ui .screen.dn-tr .tree { height: 280px !important; } html body #ui .screen.dn-tr .tree img { max-height: 100% !important; }
+html body #ui .screen.dn-tr #trGo { margin-bottom: 10px !important; }
+/* Điểm danh tháng: bỏ dòng chữ nhỏ bị nút đè (thông tin đã có ở mục Nhiệm Vụ) */
+html body #ui .screen.evh9 .ev6-box .hint { display: none !important; }
+/* Cài Đặt: thẻ giao diện không bị cắt đáy */
+html body .modal.set-modal .th-opt img { height: 58px !important; object-fit: cover; }
+html body .modal.set-modal .th-opt { padding-bottom: 6px !important; }
+/* nút "Nhận thử" (chỉ bản test): dời lên góc phải trên, không đè nút Chiêu 10 lần; bản chính thức ẩn hẳn */
+html body .gc2-free { position: fixed !important; top: 8px !important; right: 470px !important; left: auto !important; bottom: auto !important; z-index: 40; font-size: 11px !important; padding: 2px 10px !important; border-radius: 10px; background: rgba(8, 18, 48, .85) !important; border: 1px solid rgba(230, 185, 92, .6) !important; color: #ffe27a !important; -webkit-text-fill-color: #ffe27a; }
+html:not(.env-test) .gc2-free { display: none !important; }
+/* Tiên Minh · Thành viên: cột tên rộng hơn */
+html body #ui .screen.tm-screen .tg-mh, html body #ui .screen.tm-screen .tg-mr { grid-template-columns: 2.4fr .95fr .8fr .5fr !important; }
+html body #ui .screen.tm-screen .tg-mn { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+/* Gợi ý chương: hàng khắc hệ nền xanh đậm chữ trắng */
+html body .modal.set-modal .mp-hbody :is(.chap-el, .chap-traits > *, .ct) { background: rgba(20, 40, 96, .88) !important; border: 1.5px solid rgba(230, 185, 92, .55) !important; border-radius: 10px !important; color: #fff !important; -webkit-text-fill-color: #fff; }
+html body .modal.set-modal .mp-hbody :is(.chap-el, .chap-traits, .ct) b { color: #ffe27a !important; -webkit-text-fill-color: #ffe27a; }
+/* Danh Hiệu: hàng xanh đậm, chữ sáng */
+html body .modal .fm-box .fm-list > * { background: linear-gradient(90deg, rgba(34, 58, 120, .94), rgba(16, 32, 80, .94)) !important; border: 1.5px solid rgba(230, 185, 92, .55) !important; border-radius: 12px !important; color: #fff !important; }
+html body .modal .fm-box .fm-list > * :is(b, span, div) { color: #fff !important; -webkit-text-fill-color: #fff; }
+html body .modal .fm-box .fm-list > * small { color: #bcd8f5 !important; -webkit-text-fill-color: #bcd8f5; }
+html body .modal .fm-box .fm-list .fm-on { color: #7dffb0 !important; -webkit-text-fill-color: #7dffb0; }
+html body .modal .fm-box .fm-list .fm-lk { color: #ffd35a !important; -webkit-text-fill-color: #ffd35a; }
+html body .modal .fm-box > .hint, html body .modal .fm-box > .hint b { color: #e8f3ff !important; -webkit-text-fill-color: #e8f3ff; }
+html body .modal.set-modal .buff-body { scrollbar-width: thin; }
+html body #ui .screen.tm-screen .tg-mn { font-size: 12px !important; }
+html body #ui .screen.tm-screen .tg-mn img { flex: none; }
+html body #ui .tg-mem .tg-mh, html body #ui .tg-mem .tg-mr { grid-template-columns: 2.4fr .95fr .8fr .5fr !important; }
+html body #ui .tg-mem .tg-mn { font-size: 12px !important; white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important; }
