@@ -140,3 +140,21 @@ html body #ui .screen.tm-screen .tg-mn { font-size: 12px !important; }
 html body #ui .screen.tm-screen .tg-mn img { flex: none; }
 html body #ui .tg-mem .tg-mh, html body #ui .tg-mem .tg-mr { grid-template-columns: 2.4fr .95fr .8fr .5fr !important; }
 html body #ui .tg-mem .tg-mn { font-size: 12px !important; white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important; }
+/* 9/12 AAA mục 3: tính năng mới bay về sảnh */
+.unf { position: fixed; inset: 0; z-index: 9000; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle, rgba(10, 20, 50, .55), rgba(0, 0, 0, .35)); animation: unfIn .35s ease; }
+.unf.go { background: none; pointer-events: none; }
+.unf-card { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 18px 34px 16px; border-radius: 22px; background: linear-gradient(180deg, rgba(26, 46, 104, .97), rgba(10, 22, 58, .97)); border: 2.5px solid #ffd35a; box-shadow: 0 0 0 2px rgba(255, 230, 160, .35), 0 0 40px rgba(255, 211, 90, .7); transition: transform .6s cubic-bezier(.5, -0.2, .4, 1), opacity .6s ease; animation: unfPop .5s cubic-bezier(.2, 1.4, .4, 1); }
+.unf-card small { color: #ffe27a; font: 900 13px 'Baloo 2', sans-serif; letter-spacing: 2px; }
+.unf-card img { width: 86px; height: 86px; object-fit: contain; filter: drop-shadow(0 0 14px rgba(255, 220, 120, .9)); }
+.unf-card .unf-star { font-size: 60px; color: #ffd35a; font-style: normal; }
+.unf-card b { color: #fff; font: 900 24px 'Baloo 2', sans-serif; text-shadow: 0 0 2px #3a1400, 1px 1px 0 #3a1400, -1px -1px 0 #3a1400; }
+@keyframes unfIn { from { opacity: 0; } }
+@keyframes unfPop { from { transform: scale(.3); opacity: 0; } }
+.unf-glow { animation: unfGlow .8s ease-in-out 4 !important; position: relative; z-index: 7; }
+@keyframes unfGlow { 50% { filter: drop-shadow(0 0 14px #ffd35a) brightness(1.35); transform: scale(1.12); } }
+/* 9/12 AAA mục 3: chip dẫn đường nổi góc dưới phải */
+.flow-chip { position: absolute; right: calc(16px + var(--sar, 0px)); bottom: 74px; z-index: 50; display: flex; align-items: center; gap: 8px; padding: 8px 10px 8px 18px; border-radius: 24px; border: 2px solid #fff0b0; background: linear-gradient(180deg, #ff6a5a, #c8221a); color: #fff; font: 900 16px 'Baloo 2', sans-serif; box-shadow: 0 0 18px rgba(255, 90, 60, .7); cursor: pointer; animation: flowPulse 1.4s ease-in-out infinite; }
+.flow-chip i { font-style: normal; font-size: 20px; }
+.flow-chip em { font-style: normal; margin-left: 4px; width: 22px; height: 22px; border-radius: 50%; background: rgba(0, 0, 0, .3); font-size: 12px; line-height: 22px; text-align: center; }
+@keyframes flowPulse { 50% { box-shadow: 0 0 28px rgba(255, 160, 80, 1); transform: scale(1.04); } }
+.flow-chip.fc-left { right: auto; left: calc(330px + var(--sal, 0px)); bottom: 14px; }
