@@ -38,7 +38,7 @@ html body #ui .screen.dp9 .dp-res span { background: rgba(10, 22, 56, .9) !impor
 
 /* 3) Tiên Minh: dải chức năng đáy viền vàng */
 html body #ui .screen.tm-screen .tg-dock { background: linear-gradient(180deg, rgba(22, 40, 90, .95), rgba(10, 22, 56, .95)) !important; border: 2px solid #e6b95c !important; border-radius: 18px !important; box-shadow: 0 0 16px rgba(70, 160, 255, .3) !important; }
-html body #ui .screen.tm-screen :is(.tg-act, .tg-mem .tg-row, .tg-card) { background: linear-gradient(90deg, rgba(34, 58, 120, .92), rgba(16, 32, 80, .92)) !important; border: 1.5px solid rgba(230, 185, 92, .65) !important; border-radius: 12px !important; color: #fff !important; }
+html body #ui .screen.tm-screen :is(.tg-act, .tg-card) { border: 1.5px solid rgba(230, 185, 92, .75) !important; border-radius: 12px !important; }
 
 /* 4) Sự Kiện: banner trái viền vàng, ô điểm danh xanh đậm */
 html body #ui .screen.evh9 .evh9-b { border: 2px solid rgba(230, 185, 92, .8) !important; border-radius: 14px !important; box-shadow: 0 0 10px rgba(70, 160, 255, .3) !important; }
@@ -73,7 +73,7 @@ html body .sh5 .sh6-grid { padding-bottom: 50px !important; }
 /* sự kiện: chữ nhắc dưới nút điểm danh không bị đè */
 html body #ui .screen.evh9 .ev6-box .hint { margin-top: 8px !important; position: relative; z-index: 1; }
 /* đội hình: nhãn "Hào quang Phe" có nền tối cho dễ đọc */
-html body #ui .screen.lu6 .lu6-fcs > small, html body #ui .screen.lu6 .lu6-fcs::before { background: rgba(8, 18, 48, .85); border-radius: 8px; padding: 1px 8px; }
+html body #ui .screen.lu4.lu6 .lu6-fcs::before { text-shadow: 0 0 3px #000, 0 1px 2px #000, 0 0 6px rgba(0, 0, 0, .9) !important; }
 /* bản đồ chương: tên chương dài xuống 2 dòng */
 html body #ui .screen.mp6 .mp-ch b, html body #ui .screen.mp6 .mp-ch span { white-space: normal !important; text-overflow: clip !important; line-height: 1.1; }
 /* thanh tài nguyên: nút + không chạm mép phải */
@@ -81,7 +81,6 @@ html body #ui .resbar { padding-right: 10px !important; }
 /* chữ cam sẫm trên nền xanh: tiêu đề hướng dẫn + nút Đổi máy chủ */
 html body .tutor b:first-child { color: #ffd35a !important; -webkit-text-fill-color: #ffd35a; }
 html body #lgSv span { color: #ffd35a !important; -webkit-text-fill-color: #ffd35a; }
-html body #ui .screen.lu4.lu6 .lu6-fcs::before { background: rgba(8, 18, 48, .88) !important; border-radius: 8px !important; padding: 2px 10px !important; width: auto !important; display: block !important; margin: 0 auto 4px !important; text-shadow: 0 1px 2px #000 !important; }
 
 /* ===== 9/12 · Phần B (tham khảo AFK Arena / AFK Journey / Idle Heroes / Legend of Mushroom) ===== */
 html body #ui #hFight { position: relative; }
@@ -91,7 +90,7 @@ html body .result-modal .rs-free { animation: rsFreeGlow 1.4s ease-in-out infini
 /* kết quả chiêu mộ: nút sang Đội Hình */
 html body .pull-modal .pull-team { margin-left: 12px; }
 /* sự kiện tuần: câu hành động + nút luật */
-html body #ui .screen.ew3 .ew-how { position: absolute; left: calc(24px + var(--sal)); right: calc(330px + var(--sar)); bottom: 14px; z-index: 30; text-align: center; padding: 4px 14px; border-radius: 14px; background: rgba(8, 18, 48, .85); border: 1.5px solid rgba(230, 185, 92, .6); color: #fff; font: 700 13px 'Baloo 2', sans-serif; pointer-events: none; }
+html body #ui .screen.ew3 .ew-how { position: absolute; left: calc(430px + var(--sal)); right: calc(330px + var(--sar)); top: 151px; bottom: auto; font-size: 12px !important; z-index: 30; text-align: center; padding: 4px 14px; border-radius: 14px; background: rgba(8, 18, 48, .85); border: 1.5px solid rgba(230, 185, 92, .6); color: #fff; font: 700 13px 'Baloo 2', sans-serif; pointer-events: none; }
 html body #ui .screen.ew3 .ew-how b { color: #ffe27a; }
 html body #ui .screen.ew3.ew-thinhkinh .ew-how { bottom: auto; top: 122px; left: calc(190px + var(--sal)); right: calc(510px + var(--sar)); font-size: 12px; }
 html body #ui .screen.ew3 .ew-q { position: absolute; right: calc(318px + var(--sar)); top: 92px; z-index: 30; width: 30px; height: 30px; border-radius: 50%; border: 2px solid #fff0b0; background: linear-gradient(180deg, #ffe17a, #f0a81a); color: #3a2000; font: 900 17px/26px 'Baloo 2', sans-serif; cursor: pointer; box-shadow: 0 0 10px rgba(255, 200, 60, .6); }
