@@ -100,3 +100,10 @@ html body .modal.ew-modal .ew-rules p { margin: 6px 0; color: #e8f3ff; font-size
 /* 9/12: ngón tay dẫn đường chỉ chéo hướng 10 giờ, nhấp theo hướng ngón tay */
 html body .mq-hand, :root.ui2[data-theme] .mq-hand, :root.ui2[data-theme] .mq-hand.diag { transform-origin: 50% 60% !important; animation: mqTap10 1.1s ease-in-out infinite !important; }
 @keyframes mqTap10 { 0%, 100% { transform: rotate(-55deg) translate(0, 0); } 50% { transform: rotate(-55deg) translate(0, -11px); } }
+/* 9/12: thanh nhiệm vụ chính không cao quá 2 dòng; 3 icon nhanh luôn nằm trên thanh, không đè */
+:root.ui2[data-theme] .home4.h4-v3 .h4-track { max-height: 56px !important; overflow: hidden !important; }
+:root.ui2[data-theme] .home4.h4-v3 .h4-track span { font-size: 13px !important; line-height: 1.15 !important; display: -webkit-box !important; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden !important; }
+html body .home4.h4-v3 > .h4-quick { bottom: 70px !important; }
+:root.ui2[data-theme] .home4.h4-v3 .h4-track em { white-space: nowrap !important; flex: none !important; }
+:root.ui2[data-theme] .home4.h4-v3 .h4-track { width: 340px !important; max-width: 340px !important; }
+:root.ui2[data-theme] .home4.h4-v3 .h4-track em { font-size: 12.5px !important; }
