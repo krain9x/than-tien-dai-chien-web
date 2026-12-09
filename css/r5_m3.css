@@ -84,10 +84,7 @@ html body #lgSv span { color: #ffd35a !important; -webkit-text-fill-color: #ffd3
 html body #ui .screen.lu4.lu6 .lu6-fcs::before { background: rgba(8, 18, 48, .88) !important; border-radius: 8px !important; padding: 2px 10px !important; width: auto !important; display: block !important; margin: 0 auto 4px !important; text-shadow: 0 1px 2px #000 !important; }
 
 /* ===== 9/12 · Phần B (tham khảo AFK Arena / AFK Journey / Idle Heroes / Legend of Mushroom) ===== */
-/* ngón tay chỉ nút khiêu chiến cho người mới */
 html body #ui #hFight { position: relative; }
-html body #ui #hFight .h4-hand { position: absolute; right: 18px; bottom: -6px; font-size: 40px; font-style: normal; z-index: 9; pointer-events: none; filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .6)); animation: h4Tap 1.1s ease-in-out infinite; }
-@keyframes h4Tap { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(-6px, -10px) scale(1.08); } }
 /* màn thắng: nút chiêu mộ miễn phí nổi bật */
 html body .result-modal .rs-free { animation: rsFreeGlow 1.4s ease-in-out infinite; }
 @keyframes rsFreeGlow { 50% { box-shadow: 0 0 22px rgba(255, 215, 90, 1); } }
