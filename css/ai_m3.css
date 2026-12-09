@@ -56,3 +56,18 @@ html body .modal.cp-modal .cp-list::after { display: none !important; }
 html body .coach.pass { pointer-events: none !important; background: none !important; }
 html body .coach.pass .coach-box, html body .coach.pass .coach-btns button { pointer-events: auto !important; }
 html body .coach.pass .coach-hole { box-shadow: 0 0 0 4px #ffd35a, 0 0 26px 8px rgba(255, 211, 90, .8) !important; background: none !important; }
+/* 9/12 Đợt 2: điều kiện sao ở màn kết quả — đạt sáng ✓, chưa đạt mờ ✗; hàng số liệu không mang dấu ✓ */
+html body .result-modal .res-cond li.off { opacity: .55; text-decoration: none; }
+html body .result-modal .res-cond li.off::before { content: '✗' !important; background: linear-gradient(#8a8fa8, #5a5e78) !important; color: #fff !important; }
+html body .result-modal .res-stat2 { display: flex !important; gap: 14px; justify-content: center; margin-top: 4px !important; }
+html body .result-modal .res-stat2 li { background: rgba(10, 22, 56, .7) !important; color: #dff1ff !important; font-size: 13px !important; padding: 2px 12px !important; border-radius: 10px; }
+html body .result-modal .res-stat2 li::before { display: none !important; }
+html body .result-modal #rNext { color: #fff !important; -webkit-text-fill-color: #fff !important; text-shadow: 0 1px 2px rgba(90, 0, 0, .8) !important; }
+/* 9/12 Đợt 2: dòng bộ đếm bảo hiểm ngay trên nút quay */
+html body .gc2-cnt { margin: 4px 0; padding: 3px 12px; border-radius: 12px; background: rgba(10, 22, 56, .85); border: 1.5px solid rgba(230, 185, 92, .6); color: #e8f3ff; font: 700 12.5px 'Baloo 2', sans-serif; text-align: center; }
+html body .gc2-cnt b { color: #ffe27a; font-size: 14px; }
+/* 9/12 Đợt 2: dòng bộ đếm bảo hiểm ngay trên nút quay */
+html body .gc2-cnt { margin: 4px 0; padding: 3px 12px; border-radius: 12px; background: rgba(10, 22, 56, .85); border: 1.5px solid rgba(230, 185, 92, .6); color: #e8f3ff; font: 700 12.5px 'Baloo 2', sans-serif; text-align: center; }
+html body .gc2-cnt b { color: #ffe27a; font-size: 14px; }
+html body .gc2-cnt { background: rgba(255, 246, 220, .92) !important; border: 1.5px solid #c9a24a !important; color: #5a3a10 !important; -webkit-text-fill-color: #5a3a10; }
+html body .gc2-cnt b { color: #b8321a !important; -webkit-text-fill-color: #b8321a; }
